@@ -2,6 +2,24 @@
   "$comment": "看过并否掉的哨兵发现。记「模型 + 发现的那个号」，所以下次真出新版还会再报。否掉必须写理由和当天的证据 —— 否则这份文件就成了静音键。",
   "rows": [
     {
+      "m": "hunyuan-avatar",
+      "found": "HunyuanVideo-Avatar 6",
+      "suffix": "items",
+      "source": "hf-hunyuan-avatar",
+      "decided_at": "2026-11-29",
+      "by": "Codex（用户授权核验）",
+      "why": "今日官方 HF 页面里的原文是 Collection including tencent/HunyuanVideo-Avatar 6 items；6 是集合内项目数，不是模型版本。仅忽略后接 items 的这一误识别，今后真实的 Avatar 6 仍应审阅。"
+    },
+    {
+      "m": "mistral-text",
+      "found": "Large 24.11",
+      "suffix": "pixtral-large-2411",
+      "source": "mistral-models",
+      "decided_at": "2026-11-29",
+      "by": "Codex（用户授权核验）",
+      "why": "当前模型目录的退役列表写的是 Pixtral Large 24.11 pixtral-large-2411；24.11 为旧 Pixtral 型号的年月标记，不是 Mistral Large 4 的后继版本。当前 Large 4 模型卡与生命周期页均已单独核验。"
+    },
+    {
       "m": "grok",
       "found": "grok-4.20",
       "decided_at": "2026-09-10",

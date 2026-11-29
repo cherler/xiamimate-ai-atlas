@@ -1,47 +1,47 @@
 {
- "at": "2026-11-19",
+ "at": "2026-11-29",
  "label": "快讯",
- "more": 5,
+ "more": 6,
  "items": [
   {
-   "id": "tripo-review-2026-11-15",
-   "date": "2026-11-15",
-   "until": "2026-11-22",
-   "headline": "今日补核：Tripo P2-20260801",
+   "id": "gpt-版本更迭-2026-11-29-refresh20261129-0",
+   "date": "2026-11-29",
+   "until": "2026-12-06",
+   "headline": "今日补核：GPT-6.2 Astra / Sol",
    "auto": true,
-   "why": "11-15 是本站核验日期；旧文档迁移使版本哨兵漏检，本轮按新官方型号页补正。",
-   "domain": "threed",
+   "why": "官方发布日为 11-17；本站 11-29 写回，清除旧版本能力继承。",
+   "domain": "text",
    "src": {
-    "name": "Tripo P2 官方型号页",
-    "url": "https://developers.tripo3d.ai/en/models/p2",
+    "name": "OpenAI · GPT-6.2 Astra 模型卡",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
     "tier": "official"
    }
   },
   {
-   "id": "lucy-review-2026-11-15",
-   "date": "2026-11-15",
-   "until": "2026-11-22",
-   "headline": "今日补核：Decart Lucy Lucy 2.6",
+   "id": "qwen-text-版本更迭-2026-11-29-refresh20261129-1",
+   "date": "2026-11-29",
+   "until": "2026-12-06",
+   "headline": "今日补核：Qwen4-Max",
    "auto": true,
-   "why": "本次为来源核验与页面更新日期；未核实的新版本能力保持未知，不继承旧版本结论。",
-   "domain": "video",
+   "why": "核验日为 11-29，所读官方型号页未标发布日期；不把旧开源支线当作当前 Max 权重。",
+   "domain": "text",
    "src": {
-    "name": "Decart · Lucy 2.6 发布",
-    "url": "https://decart.ai/publications/introducing-lucy-2-6",
+    "name": "阿里云百炼 · Qwen4-Max",
+    "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
     "tier": "official"
    }
   },
   {
-   "id": "krea-img-review-2026-11-15",
-   "date": "2026-11-15",
-   "until": "2026-11-22",
-   "headline": "今日补核：Krea 3",
+   "id": "gemini-text-版本更迭-2026-11-29-refresh20261129-2",
+   "date": "2026-11-29",
+   "until": "2026-12-06",
+   "headline": "今日补核：Gemini 4 Carbon、Neon、Hydrogen",
    "auto": true,
-   "why": "本次为来源核验与页面更新日期；未核实的新版本能力保持未知，不继承旧版本结论。",
-   "domain": "image",
+   "why": "官方分别于 11-10、11-12、11-18 发布；依据厂商型号定位选择主力，避免把不同档位混成同一模型。",
+   "domain": "text",
    "src": {
-    "name": "Krea 官方博客",
-    "url": "https://www.krea.ai/blog",
+    "name": "Google · Gemini 4 型号选择",
+    "url": "https://aistudio.google.com/docs/choosing-a-model",
     "tier": "official"
    }
   }

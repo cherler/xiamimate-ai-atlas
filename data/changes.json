@@ -11,6 +11,258 @@
  "$alert_label": "快讯",
  "events": [
   {
+   "id": "gpt-版本更迭-2026-11-29-refresh20261129-0",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "text",
+   "subject": "今日补核：GPT-6.2 Astra / Sol",
+   "models": [
+    "gpt"
+   ],
+   "impact": [
+    "gpt"
+   ],
+   "src": "review-gpt62",
+   "before": "GPT-6 Astra",
+   "after": "主力更新为 GPT-6.2 Astra，重核上下文、工具、视觉、缓存和批量支持。",
+   "why": "官方发布日为 11-17；本站 11-29 写回，清除旧版本能力继承。"
+  },
+  {
+   "id": "qwen-text-版本更迭-2026-11-29-refresh20261129-1",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "text",
+   "subject": "今日补核：Qwen4-Max",
+   "models": [
+    "qwen-text"
+   ],
+   "impact": [
+    "qwen-text"
+   ],
+   "src": "review-qwen4",
+   "before": "3.8-max",
+   "after": "更新为 Qwen4-Max，补齐最大输出和地域差异。",
+   "why": "核验日为 11-29，所读官方型号页未标发布日期；不把旧开源支线当作当前 Max 权重。"
+  },
+  {
+   "id": "gemini-text-版本更迭-2026-11-29-refresh20261129-2",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "text",
+   "subject": "今日补核：Gemini 4 Carbon、Neon、Hydrogen",
+   "models": [
+    "gemini-text"
+   ],
+   "impact": [
+    "gemini-text"
+   ],
+   "src": "review-gemini-choice",
+   "before": "Gemini 4 Argon",
+   "after": "当前主力记 Carbon，同时补齐 Neon / Hydrogen 分支和供给说明。",
+   "why": "官方分别于 11-10、11-12、11-18 发布；依据厂商型号定位选择主力，避免把不同档位混成同一模型。"
+  },
+  {
+   "id": "glm-版本更迭-2026-11-29-refresh20261129-3",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "text",
+   "subject": "今日补核：GLM-5.4 已进入 Coding Plan",
+   "models": [
+    "glm"
+   ],
+   "impact": [
+    "glm"
+   ],
+   "src": "review-glm54",
+   "before": "GLM-5.3",
+   "after": "更新旗舰版本、视觉与推理规格，明确通用 API 尚待开放。",
+   "why": "11-29 是核验日；不以旧 API 文档或旧权重推断新版全面可用。"
+  },
+  {
+   "id": "seedream-版本更迭-2026-11-29-refresh20261129-4",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "image",
+   "subject": "今日补核：Seedream 5.5",
+   "models": [
+    "seedream"
+   ],
+   "impact": [
+    "seedream"
+   ],
+   "src": "review-seedream55-blog",
+   "before": "5.0 Pro",
+   "after": "更新多轮编辑、透明 RGBA、保真与文字渲染证据。",
+   "why": "11-09 已发布，本次补上漏录；旧 Pro 参数上限不自动套到 5.5。"
+  },
+  {
+   "id": "ideogram-版本更迭-2026-11-29-refresh20261129-5",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "image",
+   "subject": "今日补核：Ideogram 4.6",
+   "models": [
+    "ideogram"
+   ],
+   "impact": [
+    "ideogram"
+   ],
+   "src": "review-ideogram46",
+   "before": "4.0",
+   "after": "补齐精确编辑、蒙版、多轮和原生 4K；开放权重仍指旧版。",
+   "why": "官方发布于 11-19；避免将平台里的第三方放大器或旧版开放权重算到新版上。"
+  },
+  {
+   "id": "flux-版本更迭-2026-11-29-refresh20261129-6",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "image",
+   "subject": "今日补核：FLUX 3 Image 与 Klein",
+   "models": [
+    "flux"
+   ],
+   "impact": [
+    "flux"
+   ],
+   "src": "review-bfl-releases",
+   "before": "2-dev",
+   "after": "补齐已上线的第三代图像 API、4K 限制与 Klein 开放权重分支。",
+   "why": "这是对 10 月漏录信息的补正；不把今天写成发布日，也不把视频 FLUX 3 与图像能力混用。"
+  },
+  {
+   "id": "minimax-image-收录范围变化-2026-11-29-refresh20261129-7",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "收录范围变化",
+   "domain": "image",
+   "subject": "今日补收：MiniMax H3-Image",
+   "models": [
+    "minimax-image"
+   ],
+   "impact": [
+    "minimax-image"
+   ],
+   "src": "review-minimax-h3-image",
+   "before": "未收录",
+   "after": "新增到图像扩展层，记录 4K、16 张参考和开放权重。",
+   "why": "图像与视频系列分开收录；发布日早于本次核验日。"
+  },
+  {
+   "id": "kling-image-收录范围变化-2026-11-29-refresh20261129-8",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "收录范围变化",
+   "domain": "image",
+   "subject": "今日补收：Kling Image 4.0",
+   "models": [
+    "kling-image"
+   ],
+   "impact": [
+    "kling-image"
+   ],
+   "src": "kling-api-updates",
+   "before": "未收录",
+   "after": "新增到图像扩展层，与视频 Kling 4.0 区分。",
+   "why": "11-17 为图像 API 上线日；8K 是图像规格，不误写到视频格。"
+  },
+  {
+   "id": "kling-能力面变化-2026-11-29-refresh20261129-9",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "video",
+   "subject": "今日补核：Kling 4.0 视频 4K / HDR",
+   "models": [
+    "kling"
+   ],
+   "impact": [
+    "kling"
+   ],
+   "src": "kling-api-updates",
+   "before": "旧说明仍写 4K 待开放",
+   "after": "4K 已可用；1080p 与 4K 支持 HDR，额外按秒计费。",
+   "why": "官方更新日为 11-19；同步补核 4.0 关键帧控制。"
+  },
+  {
+   "id": "genie-去哪用变化-2026-11-29-refresh20261129-10",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "去哪用变化",
+   "domain": "world",
+   "subject": "今日补核：Genie 4 API 已开放",
+   "models": [
+    "genie"
+   ],
+   "impact": [
+    "genie"
+   ],
+   "src": "gemini-changelog",
+   "before": "仅记产品页与等候名单",
+   "after": "付费 API 已可用，补核实时动作输入及同步音画。",
+   "why": "11-19 为官方 API GA 日期；v1beta 接口标记与模型 GA 状态分别记录。"
+  },
+  {
+   "id": "deepseek-能力面变化-2026-11-29-refresh20261129-11",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "今日补核：DeepSeek 服务端联网搜索",
+   "models": [
+    "deepseek"
+   ],
+   "impact": [
+    "deepseek"
+   ],
+   "src": "deepseek-updates",
+   "before": "仅记独立 Search / Fetch，模型搜索留未知",
+   "after": "deepseek-flash 支持 deepseek_web_search 及深度思考搜索。",
+   "why": "11-13 官方已将搜索并入对话服务；与 10-17 仅开放独立搜索 API 的状态不同。"
+  },
+  {
+   "id": "meshy-能力面变化-2026-11-29-refresh20261129-12",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "threed",
+   "subject": "今日补核：Meshy 四足绑定与绑定前检查",
+   "models": [
+    "meshy"
+   ],
+   "impact": [
+    "meshy"
+   ],
+   "src": "meshy-changelog",
+   "before": "旧记录未包含这两项服务更新",
+   "after": "11-18 增加四足绑定及走/跑动画；11-25 新增 rigging/check，在绑定前返回适用性与问题原因。",
+   "why": "这些是 Meshy 后处理 API 的更新；未据此把 meshy-7.1 的所有绑定、动画能力自动改为已核实。"
+  },
+  {
+   "id": "claude-生命周期（停服 / 非主力）-2026-11-29-refresh20261129-13",
+   "date": "2026-11-29",
+   "side": "ours",
+   "kind": "生命周期（停服 / 非主力）",
+   "domain": "text",
+   "subject": "今日补核：Claude 旧型号迁移日程",
+   "models": [
+    "claude"
+   ],
+   "impact": [
+    "claude"
+   ],
+   "src": "claude-deprecations",
+   "before": "未登记最新退役通知",
+   "after": "Opus 4.5 于 11-23 弃用、计划 2027-01-22 退役；Sonnet 4.5 计划 2026-11-30 退役。Fable 5.2 当前主力不变。",
+   "why": "截至 11-29，明日的退役不能写成已经停服；提醒仍使用旧型号的集成准备迁移。"
+  },
+  {
    "id": "tripo-review-2026-11-15",
    "date": "2026-11-15",
    "side": "ours",
@@ -1431,6 +1683,60 @@
    "date": "2026-09-23",
    "side": "world",
    "kind": "新模型"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "ours",
+   "impact": [
+    "scribe"
+   ],
+   "id": "scribe-version-refresh20261129",
+   "kind": "版本更迭",
+   "domain": "sound",
+   "subject": "今日补核：Scribe v3 与 v3 Live",
+   "models": [
+    "scribe"
+   ],
+   "src": "review-scribe3-release",
+   "before": "v2",
+   "after": "录音转写更新至 v3，实时能力单独标注 v3 Live，重核语种、说话人和时间戳。",
+   "why": "官方 API 已于 11-09 上线；旧 v2 / v2 Realtime 仍可用，不把换代误记为停服。"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "ours",
+   "impact": [
+    "mistral-text"
+   ],
+   "id": "mistral-version-refresh20261129",
+   "kind": "版本更迭",
+   "domain": "text",
+   "subject": "今日补核：Mistral Large 4",
+   "models": [
+    "mistral-text"
+   ],
+   "src": "review-mistral4",
+   "before": "Medium 3.5",
+   "after": "补上 Large 4 当前旗舰，确认 1M 上下文、多模态、函数调用、结构化输出、缓存、批量和权重入口。",
+   "why": "这是 11-29 的漏录修正；生命周期页列明当前版发布于 10-29，预览版与正式版状态分别记录。"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "ours",
+   "impact": [
+    "openai-tts"
+   ],
+   "id": "openai-tts-lifecycle-refresh20261129",
+   "kind": "生命周期（停服 / 非主力）",
+   "domain": "sound",
+   "subject": "GPT-4o mini TTS 已进入弃用期，计划 2027-01-06 停服",
+   "models": [
+    "openai-tts"
+   ],
+   "src": "openai-tts",
+   "before": "仍作为活跃语音合成型号展示",
+   "after": "标注弃用状态、未来停服日与迁移到 Realtime API 的接入差异。",
+   "why": "11-29 核验官方 TTS 文档；当前还未停服，且新推荐型号不支持旧 /v1/audio/speech 接口，不能直接替换模型名。"
   }
  ]
 }

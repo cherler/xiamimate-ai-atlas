@@ -1,57 +1,49 @@
-# 版本哨兵 · 2026-11-19
+# 版本哨兵 · 2026-11-29
 
-扫 136 个模型：**有更新的一代 3** · 口径存疑 0 · 牌子摘了 27 · 比不了 55
+扫 138 个模型：**有更新的一代 0** · 口径存疑 0 · 牌子摘了 30 · 比不了 54
 
 > 这份只回答一件事：**一格署的那个源上，今天有没有出现比我们记的更新的版本号？**
 > 报出来的不是「世界变了」，是「**我们抓到了但没写回**」—— 这两件事的严重程度不一样。
 
-## 有更新的一代（3）—— 这一摞要写回 atlas.json
-
-- **GPT**（gpt）库里记 `GPT-6 Astra`（核于 2026-09-10），而 `openai-models` 的快照（2026-11-19）上写着 **GPT-6.2**
-  > caching Overview Models Agents Tools Audio voice Production API reference Docs Models Home Get started Quickstart Using GPT-6.2 Key concepts API credits for ChatGPT subscribers Core concepts Responses API Decisions API Conversation state Background mode Streaming WebSocket mode Mid-turn steering Multi-agent Webhooks Fi
-
-- **Qwen**（qwen-text）库里记 `3.8-max`（核于 2026-08-11），而 `bailian-models-zh` 的快照（2026-11-18）上写着 **qwen4**
-  > 阿里云百炼提供千问及第三方模型服务，覆盖文本、图像、音频、视频等多种模态。 文本 [图标] 文本生成 [图标] [图标] qwen4-max 复杂推理与编程 [图标] qwen3.7-plus 性能、速度与成本均衡 [图标] qwen3.8-flash 快速且低成本 [图标] deepseek-v4-pro-0813 文本生成 [图标] deepseek-v4.1-flash 文本生成 [图标] kimi/kimi-k3 文本生成 [图标] kimi-k3 文本生成 [图标] glm-5.3 文本生成 [图标] ZH
-
-- **Seedream**（seedream）库里记 `5.0 Pro`（核于 2026-08-11），而 `seedream-page` 的快照（2026-11-18）上写着 **Seedream 5.5**
-  > at idea. Advancing the frontier of intelligence, in service of humanity Join ByteDance Seed Models Seed2.1 Seedance 2.5 Seedream 5.5 SeedRealtime Seed Audio 1.0 Seed GR-RL Learn More Publications Seed Edge Seed STEM Fellows Program Seed Campus Recruitment Transparency Copyright© 2026 Bytedance Seed Disclaimer Contact u
-
-## 机器自查 · 牌子摘了（27）—— **不用你拍板**
+## 机器自查 · 牌子摘了（30）—— **不用你拍板**
 
 > 「在这个源上找不到我们记的版本号」有两种成因，脚本分不开：
 > **版本串本来就不是数字型号**（`650M` / `7B` / `2b/5b` / `glm-4-voice` 这类，占绝大多数），
 > 或者**页面改版把它挪走了**。前者是这支脚本够不着，后者才是问题。
 > 所以这一摞只存不催 —— 真出了新一代，上面那一摞会喊。
 
-- **AnySplat**（anysplat）记的是 `v1`，`hf-anysplat`（2026-11-06）上没有这个号
+- **AnySplat**（anysplat）记的是 `v1`，`hf-anysplat`（2026-11-29）上没有这个号
 - **Aurora**（aurora）记的是 `1`，`sci-aurora-gh`（2026-11-07）上没有这个号
-- **CogVideoX**（cogvideox）记的是 `2b/5b`，`hf-cogvideox`（2026-11-07）上没有这个号
+- **CogVideoX**（cogvideox）记的是 `2b/5b`，`hf-cogvideox`（2026-11-29）上没有这个号
 - **Doubao**（doubao）记的是 `Seed-2.1 Pro`，`doubao-force-2026`（2026-11-10）上没有这个号
 - **ESM-2**（esm）记的是 `650M`，`sci-esm2-card`（2026-11-13）上没有这个号
 - **FLUX 3**（flux-video）记的是 `3`，`bfl-flux3`（2026-11-07）上没有这个号
-- **GLM Voice**（glm-voice）记的是 `glm-4-voice`，`glm-voice-doc`（2026-11-18）上没有这个号
+- **GLM Voice**（glm-voice）记的是 `glm-4-voice`，`glm-voice-doc`（2026-11-29）上没有这个号
 - **GNoME**（gnome）记的是 `1`，`sci-gnome-gh`（2026-11-07）上没有这个号
 - **MiniMax Hailuo**（hailuo）记的是 `H3`，`minimax-release-notes`（2026-11-16）上没有这个号
-- **HunyuanVideo-Avatar**（hunyuan-avatar）记的是 `1.0`，`hf-hunyuan-avatar`（2026-11-07）上没有这个号
+- **HunyuanVideo-Avatar**（hunyuan-avatar）记的是 `1.0`，`hf-hunyuan-avatar`（2026-11-29）上没有这个号
 - **Hunyuan3D**（hunyuan3d）记的是 `3.1`，`replicate-hunyuan3d-31`（2026-11-07）上没有这个号
-- **LivePortrait**（liveportrait）记的是 `1.0`，`hf-liveportrait`（2026-11-07）上没有这个号
-- **MAGI**（magi）记的是 `2 Preview`，`hf-magi`（2026-11-07）上没有这个号
+- **InstantMesh**（instantmesh）记的是 `v1`，`hf-instantmesh`（2026-11-29）上没有这个号
+- **LivePortrait**（liveportrait）记的是 `1.0`，`hf-liveportrait`（2026-11-29）上没有这个号
+- **MAGI**（magi）记的是 `2 Preview`，`hf-magi`（2026-11-29）上没有这个号
 - **MatterGen**（mattergen）记的是 `1`，`sci-mattergen-gh`（2026-11-07）上没有这个号
-- **MiniMax Speech**（mm-speech）记的是 `speech-2.8-hd`，`minimax-api-overview`（2026-11-16）上没有这个号
+- **MiniMax H3 Image**（minimax-image）记的是 `H3-Image`，`review-minimax-h3-image`（2026-11-29）上没有这个号
+- **MiniMax Speech**（mm-speech）记的是 `speech-2.8-hd`，`minimax-api-overview`（2026-11-29）上没有这个号
+- **MuseTalk**（musetalk）记的是 `1.0`，`hf-musetalk`（2026-11-29）上没有这个号
 - **NeuralGCM**（neuralgcm）记的是 `1`，`sci-neuralgcm-gh`（2026-11-07）上没有这个号
-- **GPT TTS**（openai-tts）记的是 `GPT-4o mini TTS`，`openai-models`（2026-11-19）上没有这个号
+- **GPT TTS**（openai-tts）记的是 `GPT-4o mini TTS`，`openai-tts`（2026-11-29）上没有这个号
 - **OpenVLA**（openvla）记的是 `7B`，`openvla-gh`（2026-11-07）上没有这个号
 - **PixVerse**（pixverse）记的是 `V6`，`pixverse-v6`（2026-10-10）上没有这个号
-- **Qwen Omni**（qwen-omni）记的是 `3.5-omni-plus`，`bailian-websearch`（2026-11-18）上没有这个号
+- **Qwen Omni**（qwen-omni）记的是 `3.5-omni-plus`，`bailian-websearch`（2026-11-29）上没有这个号
 - **Qwen3-ASR**（qwen3-asr）记的是 `1.7B`，`hf-qwen3-asr`（2026-11-07）上没有这个号
-- **Rodin**（rodin）记的是 `Gen-2.5`，`rodin-api-docs`（2026-11-08）上没有这个号
-- **Runway Gen**（runway）记的是 `Gen-4.5`，`runway-changelog`（2026-11-18）上没有这个号
-- **ElevenLabs Scribe**（scribe）记的是 `v2`，`elevenlabs-models`（2026-11-07）上没有这个号
-- **Seed GR-3**（seed-gr3）记的是 `GR-3`，`seed-models`（2026-11-18）上没有这个号
-- **SPAR3D**（spar3d）记的是 `Stable Point Aware 3D`，`stability-spar3d`（2026-11-07）上没有这个号
+- **Rodin**（rodin）记的是 `Gen-2.5`，`rodin-api-docs`（2026-11-29）上没有这个号
+- **Runway Gen**（runway）记的是 `Gen-4.5`，`runway-changelog`（2026-11-29）上没有这个号
+- **ElevenLabs Scribe**（scribe）记的是 `v3`，`review-scribe3-release`（2026-11-29）上没有这个号
+- **Seed GR-3**（seed-gr3）记的是 `GR-3`，`seed-models`（2026-11-29）上没有这个号
+- **SPAR3D**（spar3d）记的是 `Stable Point Aware 3D`，`stability-spar3d`（2026-11-29）上没有这个号
 - **Meta V-JEPA**（vjepa）记的是 `V-JEPA 2`，`vjepa2-blog`（2026-11-12）上没有这个号
 
-## 比不了（55）
+## 比不了（54）
 
 > **比不了不等于没问题**，只等于这支脚本够不着。列出来是为了不假装全站都盯住了。
 
@@ -68,7 +60,6 @@
 - mochi —— 没署 version_src，这家也没有标 good_for: version 的源
 - allegro —— 没署 version_src，这家也没有标 good_for: version 的源
 - open-sora —— 没署 version_src，这家也没有标 good_for: version 的源
-- flux —— hf-lineage 都没有可比对的正文（没快照，或只有 json/atom 的 items）
 - z-image —— hf-lineage 都没有可比对的正文（没快照，或只有 json/atom 的 items）
 - hunyuan-image —— hf-lineage 都没有可比对的正文（没快照，或只有 json/atom 的 items）
 - sd —— 没署 version_src，这家也没有标 good_for: version 的源

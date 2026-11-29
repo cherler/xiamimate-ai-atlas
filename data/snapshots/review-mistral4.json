@@ -1,0 +1,10 @@
+{
+  "url": "https://docs.mistral.ai/models/mistral-large",
+  "kind": "spa",
+  "fetched_at": "2026-11-29",
+  "digest": "afb56d819b067ccd",
+  "items": [],
+  "text": "MODELS MISTRAL LARGE 4 Try in Playground Read blog Mistral Large 4 MISTRAL ECOSYSTEM OPEN-WEIGHT GA Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages. v26.10 mistral-large-4-0 mistral-large INFO Speed Performance Input Output CONTEXT Context 1M PRICE i USD ($) EUR (€) Input (/M Tokens) $0.7 Cached input (/M Tokens) $0.07 Output (/M Tokens) $2.1 Features and weights Features Weights Structured Outputs Function Calling Document QnA Prefix Chat Completions Batching Agents & Conversations Built-In Tools (Connectors)  MODELS MISTRAL LARGE 4 Try in Playground Read blog Mistral Large 4 MISTRAL ECOSYSTEM OPEN-WEIGHT GA Open-weight hybrid instruct-and-reasoning MoE with multimodal input; unifies instruction, reasoning, and agentic capabilities in a single model, state-of-the-art among open weights on cybersecurity, finance, and manufacturing, natively fluent in 160+ languages. v26.10 mistral-large-4-0 mistral-large INFO Speed Performance Input Output CONTEXT Context 1M PRICE i USD ($) EUR (€) Input (/M Tokens) $0.7 Cached input (/M Tokens) $0.07 Output (/M Tokens) $2.1 Features and weights Features Weights Weights Licence Parameters (B) Active (B) ≈ GPU RAM at bf16 - fp4 (GB) Vision encoder Context size (tokens) Weights Mistral Ecosystem Open Weight License 1050 52 N/A i 1.6 1M Weights https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B Mistral Ecosystem Open Weight License https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/LICENSE",
+  "full_len": 1678,
+  "truncated": false
+}

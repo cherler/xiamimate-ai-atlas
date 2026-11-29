@@ -2010,7 +2010,7 @@
   {
    "id": "anthropic-models",
    "tier": "S",
-   "kind": "html",
+   "kind": "spa",
    "vendor": "claude",
    "name": "Anthropic 官方文档 · 模型总览",
    "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
@@ -2832,7 +2832,7 @@
   {
    "id": "claude-deprecations",
    "tier": "S",
-   "kind": "html",
+   "kind": "spa",
    "vendor": "claude",
    "name": "Anthropic · Model deprecations",
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
@@ -6606,6 +6606,231 @@
    "good_for": [
     "version",
     "capability"
+   ]
+  },
+  {
+   "id": "review-gpt62",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "gpt",
+   "name": "OpenAI · GPT-6.2 Astra 模型卡",
+   "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-qwen4",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "qwen-text",
+   "name": "阿里云百炼 · Qwen4-Max",
+   "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ],
+   "lang": "zh-CN"
+  },
+  {
+   "id": "review-gemini-carbon",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "gemini-text",
+   "name": "Google · Gemini 4 Carbon",
+   "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-gemini-choice",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "gemini-text",
+   "name": "Google · Gemini 4 型号选择",
+   "url": "https://aistudio.google.com/docs/choosing-a-model",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-glm54",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "glm",
+   "name": "Z.ai · GLM-5.4",
+   "url": "https://docs.z.ai/guides/llm/glm-5.4",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-seedream55",
+   "tier": "S",
+   "kind": "html",
+   "vendor": "seedream",
+   "name": "ByteDance Seed · Seedream 5.5",
+   "url": "https://seed.bytedance.com/en/seedream5_5",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-seedream55-blog",
+   "tier": "S",
+   "kind": "html",
+   "vendor": "seedream",
+   "name": "ByteDance Seed · Seedream 5.5 发布说明",
+   "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-genie4-api",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "genie",
+   "name": "Google · Genie 4 交互世界 API",
+   "url": "https://aistudio.google.com/docs/genie",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-minimax-h3-image",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "minimax-image",
+   "name": "MiniMax · H3-Image 发布说明",
+   "url": "https://www.minimax.io/blog/minimax-h3-image",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-ideogram46",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "ideogram",
+   "name": "Ideogram · 4.6 官方模型页",
+   "url": "https://ideogram.ai/models/4.6",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-flux3-image",
+   "tier": "S",
+   "kind": "html",
+   "vendor": "flux",
+   "name": "Black Forest Labs · FLUX 3 Image",
+   "url": "https://docs.bfl.ai/flux_3/flux3_image_overview",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-bfl-releases",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "flux,flux-video",
+   "name": "Black Forest Labs · 发布说明",
+   "url": "https://docs.bfl.ai/release-notes",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-flux3-api",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "flux",
+   "name": "Black Forest Labs · FLUX 3 图像 API",
+   "url": "https://docs.bfl.ai/api-reference/utility/generate-an-image-with-flux-3",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-scribe3-release",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "scribe",
+   "name": "ElevenLabs · Scribe v3 API 发布记录",
+   "url": "https://elevenlabs.io/docs/changelog/2026/11/9",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-mistral4",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "mistral-text",
+   "name": "Mistral · Large 4 当前模型卡",
+   "url": "https://docs.mistral.ai/models/mistral-large",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
+   ]
+  },
+  {
+   "id": "review-mistral4-lifecycle",
+   "tier": "S",
+   "kind": "spa",
+   "vendor": "mistral-text",
+   "name": "Mistral · Large 4 官方生命周期",
+   "url": "https://legal.mistral.ai/ai-governance/models/mistral-large-4/",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "lineage"
    ]
   }
  ],
