@@ -8,6 +8,24 @@
     <language>zh-CN</language>
     <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>【快讯】Midjourney 从待核补齐到 V8.2：确认 V8.2、补录 V8.1/V8.2 谱系和 10 项能力，并标明 Edit Model 支线。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#midjourney-verified-followup20261205</link>
+      <guid isPermaLink="false">midjourney-verified-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>快讯</category>
+      <category>midjourney</category>
+      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：Midjourney 从待核补齐到 V8.2&lt;/p&gt;&lt;p&gt;&lt;b&gt;Midjourney 从待核补齐到 V8.2&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：因官方文档抓取失败，版本仍显示待核&lt;/p&gt;&lt;p&gt;现在：确认 V8.2、补录 V8.1/V8.2 谱系和 10 项能力，并标明 Edit Model 支线。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方帮助文档已可读取；同时修正 V6/V6.1/V7 的历史发布日期。&lt;/p&gt;&lt;p&gt;影响：midjourney&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version&quot;&gt;Midjourney · 版本与兼容表&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【快讯】PixVerse 文档换址，补记 V6 Max 档位差异：更新为当前官方链接；补录 10-22 的 Max 分支，保留 V6 的参考与延长范围。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#pixverse-docs-max-followup20261205</link>
+      <guid isPermaLink="false">pixverse-docs-max-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>快讯</category>
+      <category>pixverse</category>
+      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：PixVerse 文档换址，补记 V6 Max 档位差异&lt;/p&gt;&lt;p&gt;&lt;b&gt;PixVerse 文档换址，补记 V6 Max 档位差异&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：能力矩阵与 Fusion 旧链接返回 404，未记录 Max 的限制&lt;/p&gt;&lt;p&gt;现在：更新为当前官方链接；补录 10-22 的 Max 分支，保留 V6 的参考与延长范围。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;Max 并不覆盖 V6 的全部功能，不能把旧结论自动转给更长的版本名。&lt;/p&gt;&lt;p&gt;影响：pixverse&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.platform.pixverse.ai/model-capability-map-2394982m0&quot;&gt;PixVerse · 官方能力矩阵&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>【快讯】MiniMax M4 已提供 API，权重仍待发布：更新为 M4，重核思考、1M 上下文、视觉、工具与缓存；官方及百炼入口同步更新。</title>
       <link>https://cherler.github.io/xiamimate-ai-atlas/changes#minimax-text-m4-refresh20261205</link>
       <guid isPermaLink="false">minimax-text-m4-refresh20261205</guid>
@@ -17,22 +35,100 @@
       <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：MiniMax M4 已提供 API，权重仍待发布&lt;/p&gt;&lt;p&gt;&lt;b&gt;MiniMax M4 已提供 API，权重仍待发布&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：主力记录仍为 M3.1 Flash&lt;/p&gt;&lt;p&gt;现在：更新为 M4，重核思考、1M 上下文、视觉、工具与缓存；官方及百炼入口同步更新。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-03 发布；将已可用 API 与尚未交付的权重分开，避免误导自部署选择。&lt;/p&gt;&lt;p&gt;影响：minimax-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.minimax.io/docs/guides/text-generation&quot;&gt;MiniMax · M4 模型与调用指南&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>【快讯】FLUX 3.1 Image：4K 编辑与原生蒙版：3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。</title>
+      <title>Claude Fable 5.2 补齐四项工具与结构化能力：四项均按当前工具文档补证；电脑操作明确新工具集与自备执行环境。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#claude-tool-proof-followup20261205</link>
+      <guid isPermaLink="false">claude-tool-proof-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>claude</category>
+      <description>&lt;p&gt;&lt;b&gt;Claude Fable 5.2 补齐四项工具与结构化能力&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：JSON、搜索、代码执行、电脑操作仍引用 5.1 并标待重核&lt;/p&gt;&lt;p&gt;现在：四项均按当前工具文档补证；电脑操作明确新工具集与自备执行环境。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;把旧版本占位更新为已核的 5.2，避免把模型发出电脑动作误认为平台替用户托管桌面。&lt;/p&gt;&lt;p&gt;影响：claude&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool&quot;&gt;Claude · Computer Use 工具与型号兼容&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MiniMax M4：图片和视频输入不包含音频输入：按官方兼容 API 限制改为不支持音频输入；视频必须有视频轨。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#minimax-text-audio-boundary-followup20261205</link>
+      <guid isPermaLink="false">minimax-text-audio-boundary-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>minimax-text</category>
+      <description>&lt;p&gt;&lt;b&gt;MiniMax M4：图片和视频输入不包含音频输入&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：音频输入标未知&lt;/p&gt;&lt;p&gt;现在：按官方兼容 API 限制改为不支持音频输入；视频必须有视频轨。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方文档给出明确否定证据，不能把原生多模态宣传等同于支持所有输入模态。&lt;/p&gt;&lt;p&gt;影响：minimax-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.minimax.io/docs/api-reference/text-openai-api&quot;&gt;MiniMax · OpenAI 兼容 API 与输入限制&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nano Banana 2.1 补齐局部修改与风格迁移：按 2.1 代码示例恢复语义蒙版与风格迁移，绑定当前型号。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-image-editing-proof-followup20261205</link>
+      <guid isPermaLink="false">gemini-image-editing-proof-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gemini-image</category>
+      <description>&lt;p&gt;&lt;b&gt;Nano Banana 2.1 补齐局部修改与风格迁移&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：两格仍挂在 Nano Banana 2 的旧版本证据&lt;/p&gt;&lt;p&gt;现在：按 2.1 代码示例恢复语义蒙版与风格迁移，绑定当前型号。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;语义蒙版与二值蒙版有区别，4K 生成也不自动等于独立放大能力。&lt;/p&gt;&lt;p&gt;影响：gemini-image&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/image-generation&quot;&gt;Google · Gemini API 图像生成官方文档&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Lyria 3.5 补齐多语言歌词：官方当前指南明确歌词跟随提示语言，补为支持。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#lyria-languages-followup20261205</link>
+      <guid isPermaLink="false">lyria-languages-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>lyria</category>
+      <description>&lt;p&gt;&lt;b&gt;Lyria 3.5 补齐多语言歌词&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：多语言演唱仍为未知&lt;/p&gt;&lt;p&gt;现在：官方当前指南明确歌词跟随提示语言，补为支持。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;不从单个示例推断全部语言质量一致，也不宣称官方未给出的语言总数。&lt;/p&gt;&lt;p&gt;影响：lyria&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/music-generation&quot;&gt;Gemini API · Music generation（Lyria 3）&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini 3.8 Flash TTS 补齐长篇旁白能力：确认多分钟旁白和长篇多轮稳定性，同时写明输入/输出 token 上限。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-tts-longform-followup20261205</link>
+      <guid isPermaLink="false">gemini-tts-longform-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gemini-tts</category>
+      <description>&lt;p&gt;&lt;b&gt;Gemini 3.8 Flash TTS 补齐长篇旁白能力&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：长文本一格仍待核&lt;/p&gt;&lt;p&gt;现在：确认多分钟旁白和长篇多轮稳定性，同时写明输入/输出 token 上限。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本格涵盖 long-form；不把它扩写成官方未证明的百万字异步队列。&lt;/p&gt;&lt;p&gt;影响：gemini-tts&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts&quot;&gt;Google · Gemini 3.8 Flash TTS 模型卡&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Meshy 7.5 补齐后处理能力和调用限制：四项补为支持并标独立任务；注明无纹理、4K 几何排除和 38 万三角面绑定上限。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#meshy-postprocess-proof-followup20261205</link>
+      <guid isPermaLink="false">meshy-postprocess-proof-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>meshy</category>
+      <description>&lt;p&gt;&lt;b&gt;Meshy 7.5 补齐后处理能力和调用限制&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：网格编辑、绑定、动画、可打印性检查均为未知&lt;/p&gt;&lt;p&gt;现在：四项补为支持并标独立任务；注明无纹理、4K 几何排除和 38 万三角面绑定上限。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;同时修正网页端与 API 发布日期；不能用最新高模直接套用所有后处理接口。&lt;/p&gt;&lt;p&gt;影响：meshy&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.meshy.ai/en/api/v2/model-edit&quot;&gt;Meshy · Model Edit API v2&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tripo H3.5 补齐分块输出与 GLB 交付：确认 generate_parts 可编辑分块和所链接端点的 GLB 输出；写明分块与贴图/PBR 互斥。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#tripo-parts-format-followup20261205</link>
+      <guid isPermaLink="false">tripo-parts-format-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>tripo</category>
+      <description>&lt;p&gt;&lt;b&gt;Tripo H3.5 补齐分块输出与 GLB 交付&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：网格编辑与导出格式仍为未知&lt;/p&gt;&lt;p&gt;现在：确认 generate_parts 可编辑分块和所链接端点的 GLB 输出；写明分块与贴图/PBR 互斥。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;分块生成、后续网格编辑与绑定动画是不同步骤，不将未核的后处理一起标为支持。&lt;/p&gt;&lt;p&gt;影响：tripo&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://developers.tripo3d.ai/en/models/v3-5&quot;&gt;Tripo · H3.5 Preview 模型卡&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>LTX 2.5 视频编辑找到官方适配器证据：补入官方 Day-to-Night IC-LoRA，明确适配器、约 4 秒片长和受限权重访问。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#ltx-day-night-followup20261205</link>
+      <guid isPermaLink="false">ltx-day-night-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ltx</category>
+      <description>&lt;p&gt;&lt;b&gt;LTX 2.5 视频编辑找到官方适配器证据&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：视频编辑一格仍为未知&lt;/p&gt;&lt;p&gt;现在：补入官方 Day-to-Night IC-LoRA，明确适配器、约 4 秒片长和受限权重访问。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这证明特定重打光工作流，不等于基础模型支持任意视频修改。&lt;/p&gt;&lt;p&gt;影响：ltx&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Day-To-Night&quot;&gt;LTX 2.5 · Day-to-Night IC-LoRA 模型卡&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Veo 3.1：Gemini API 预览已关，云平台正式版仍在：补记 10-22 关闭的 Preview 入口，同时列出 Google Cloud 仍可用的正式型号。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#veo-preview-shutdown-followup20261205</link>
+      <guid isPermaLink="false">veo-preview-shutdown-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>veo</category>
+      <description>&lt;p&gt;&lt;b&gt;Veo 3.1：Gemini API 预览已关，云平台正式版仍在&lt;/b&gt; · 去哪用变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：旧说明仍建议从 Gemini API 使用 Veo 3.1&lt;/p&gt;&lt;p&gt;现在：补记 10-22 关闭的 Preview 入口，同时列出 Google Cloud 仍可用的正式型号。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;停用范围按平台与具体型号区分；第三方平台是否迁移到新后端仍需各平台证据。&lt;/p&gt;&lt;p&gt;影响：veo&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/video&quot;&gt;Google · 视频生成总览（两个模型如何取舍）&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Genie 4 补记状态一致性与结束会话边界：用 Genie 4 文档说明滚动视觉范围，持久性继续待核；补上 complete/cancel 才能终止生成的边界。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#genie-persistence-boundary-followup20261205</link>
+      <guid isPermaLink="false">genie-persistence-boundary-followup20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>genie</category>
+      <description>&lt;p&gt;&lt;b&gt;Genie 4 补记状态一致性与结束会话边界&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：持久性仍引用 Genie 3；缺少结束生成提示&lt;/p&gt;&lt;p&gt;现在：用 Genie 4 文档说明滚动视觉范围，持久性继续待核；补上 complete/cancel 才能终止生成的边界。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;实时可操作不等于稳定三维状态，断开传输也不等于服务器已停止计费。&lt;/p&gt;&lt;p&gt;影响：genie&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/genie&quot;&gt;Google · Genie 4 交互世界 API&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>FLUX 3.1 Image：4K 编辑与原生蒙版：3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。</title>
       <link>https://cherler.github.io/xiamimate-ai-atlas/changes#flux-31-refresh20261205</link>
       <guid isPermaLink="false">flux-31-refresh20261205</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>快讯</category>
       <category>flux</category>
-      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：FLUX 3.1 Image：4K 编辑与原生蒙版&lt;/p&gt;&lt;p&gt;&lt;b&gt;FLUX 3.1 Image：4K 编辑与原生蒙版&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：3 Image 带图编辑上限 4MP，局部控制主要依赖边界框&lt;/p&gt;&lt;p&gt;现在：3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-03 发布。能否保留未修改区域与可编辑尺寸，会直接影响图像工作流选择。&lt;/p&gt;&lt;p&gt;影响：flux&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.bfl.ai/release-notes&quot;&gt;Black Forest Labs · 发布说明&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;FLUX 3.1 Image：4K 编辑与原生蒙版&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：3 Image 带图编辑上限 4MP，局部控制主要依赖边界框&lt;/p&gt;&lt;p&gt;现在：3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-03 发布。能否保留未修改区域与可编辑尺寸，会直接影响图像工作流选择。&lt;/p&gt;&lt;p&gt;影响：flux&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.bfl.ai/release-notes&quot;&gt;Black Forest Labs · 发布说明&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>【快讯】Meshy 7.5 成为默认，增加低模与多图 4K：更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。</title>
+      <title>Meshy 7.5 成为默认，增加低模与多图 4K：更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。</title>
       <link>https://cherler.github.io/xiamimate-ai-atlas/changes#meshy-75-refresh20261205</link>
       <guid isPermaLink="false">meshy-75-refresh20261205</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>快讯</category>
       <category>meshy</category>
-      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：Meshy 7.5 成为默认，增加低模与多图 4K&lt;/p&gt;&lt;p&gt;&lt;b&gt;Meshy 7.5 成为默认，增加低模与多图 4K&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：主力记录 7.1&lt;/p&gt;&lt;p&gt;现在：更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-04 发布。要固定旧结果需明确指定 7.1；更大的网格不代表绑定接口面数上限同步放宽。&lt;/p&gt;&lt;p&gt;影响：meshy&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.meshy.ai/en/api/changelog&quot;&gt;Meshy · API 更新日志&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;Meshy 7.5 成为默认，增加低模与多图 4K&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：主力记录 7.1&lt;/p&gt;&lt;p&gt;现在：更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-04 为 API 接入日期；网页端 11-24 开始推出、11-27 全量。要固定旧结果需明确指定 7.1；生成面数增加不代表绑定接口上限放宽。&lt;/p&gt;&lt;p&gt;影响：meshy&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.meshy.ai/en/api/changelog&quot;&gt;Meshy · API 更新日志&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Meshy 新增网格编辑与视频动作提取接口：12-03 Model Edit 可按提示词与选中面修改无纹理模型；12-04 Video to Motion 将动作视频转为 GLB 动作片段，再交给 Animation。</title>
@@ -313,102 +409,6 @@
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <category>genie</category>
       <description>&lt;p&gt;&lt;b&gt;今日补核：Google Genie Genie 4&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Genie 3&lt;/p&gt;&lt;p&gt;现在：Genie 4。已核对当前官方产品页，支持实时自然语言创建及改变环境。未来应用与当前开放能力须区分。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本次为来源核验与页面更新日期；未核实的新版本能力保持未知，不继承旧版本结论。&lt;/p&gt;&lt;p&gt;影响：genie&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://deepmind.google/models/genie/&quot;&gt;Google DeepMind · Genie 4&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>今日补核：Gemini Omni 1.2 Flash：1.2 Flash。官方 11-05 发布：最长 15 秒生成，首尾帧 3–10 秒；每次续接 3–10 秒，总长至 30 秒，最多 6 张参考图。1.1 请求将于 12-03 自动路由至 1.2。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-omni-review-2026-11-15</link>
-      <guid isPermaLink="false">gemini-omni-review-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <category>gemini-omni</category>
-      <description>&lt;p&gt;&lt;b&gt;今日补核：Gemini Omni 1.2 Flash&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：1.1 Flash&lt;/p&gt;&lt;p&gt;现在：1.2 Flash。官方 11-05 发布：最长 15 秒生成，首尾帧 3–10 秒；每次续接 3–10 秒，总长至 30 秒，最多 6 张参考图。1.1 请求将于 12-03 自动路由至 1.2。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本次为来源核验与页面更新日期；未核实的新版本能力保持未知，不继承旧版本结论。&lt;/p&gt;&lt;p&gt;影响：gemini-omni&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/changelog&quot;&gt;Gemini API · Release notes&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>今日补核：Claude Fable 5.2：Fable 5.2。官方于 2026-11-09 发布；核验日为 11-15。1M 上下文、128K 输出，Adaptive thinking 常开。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#claude-review-2026-11-15</link>
-      <guid isPermaLink="false">claude-review-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <category>claude</category>
-      <description>&lt;p&gt;&lt;b&gt;今日补核：Claude Fable 5.2&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Fable 5.1&lt;/p&gt;&lt;p&gt;现在：Fable 5.2。官方于 2026-11-09 发布；核验日为 11-15。1M 上下文、128K 输出，Adaptive thinking 常开。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本次为来源核验与页面更新日期；未核实的新版本能力保持未知，不继承旧版本结论。&lt;/p&gt;&lt;p&gt;影响：claude&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.claude.com/docs/en/about-claude/models/overview&quot;&gt;Anthropic 官方文档 · 模型总览&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tripo API V2：官方公告：2026-10-01 起不再更新与支持，2026-11-01 起 V2 端点全部停止接收请求</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#tripo-v2-eol-2026-11-01</link>
-      <guid isPermaLink="false">tripo-v2-eol-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <category>tripo</category>
-      <description>&lt;p&gt;&lt;b&gt;Tripo API V2&lt;/b&gt; · 生命周期&lt;/p&gt;&lt;p&gt;此前：V2 端点照常服务，且&lt;b&gt;不传参数时默认调的就是 V2 时代的 v2.5-20250123&lt;/b&gt;&lt;/p&gt;&lt;p&gt;现在：官方公告：2026-10-01 起不再更新与支持，2026-11-01 起 V2 端点全部停止接收请求&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;默认值踩的正是要停的那一支&lt;/b&gt; —— 没显式指定 model_version 的调用会跟着一起断&lt;/p&gt;&lt;p&gt;影响：tripo&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.tripo3d.ai/docs/generation&quot;&gt;Tripo · Generation 端点文档&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MiniMax M3.1 Flash：2026-10-19 官方支持列表与调用示例已使用 M3.1-Flash，不再沿用此前 Preview 的限定渠道描述。M3 仍正常提供；新版权重开放情况未确认。思考默认 max 且不能关闭。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#minimax-text-review-2026-10-19</link>
-      <guid isPermaLink="false">minimax-text-review-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>minimax-text</category>
-      <description>&lt;p&gt;&lt;b&gt;MiniMax M3.1 Flash&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：M3；M3.1-Flash-Preview 曾限定渠道提供。&lt;/p&gt;&lt;p&gt;现在：2026-10-19 官方支持列表与调用示例已使用 M3.1-Flash，不再沿用此前 Preview 的限定渠道描述。M3 仍正常提供；新版权重开放情况未确认。思考默认 max 且不能关闭。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是今天核到的当前支持列表变化，未把核实日冒充官方发布日期。&lt;/p&gt;&lt;p&gt;影响：minimax-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.minimax.cn/docs/guides/text-generation.md&quot;&gt;MiniMax · M3.1 Flash 模型调用&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>深度求索：V4.1 Flash-1017。deepseek-flash 已指向 1017 更新，价格和调用方法不变；Pro 仍是 V4-Pro-0813。Search / Fetch 是独立 API，不据此宣称模型内置搜索。旧 V4.1 权重不能证明 1017 检查点已发布。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#deepseek-review-2026-10-19</link>
-      <guid isPermaLink="false">deepseek-review-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>deepseek</category>
-      <description>&lt;p&gt;&lt;b&gt;深度求索&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：V4.1&lt;/p&gt;&lt;p&gt;现在：V4.1 Flash-1017。deepseek-flash 已指向 1017 更新，价格和调用方法不变；Pro 仍是 V4-Pro-0813。Search / Fetch 是独立 API，不据此宣称模型内置搜索。旧 V4.1 权重不能证明 1017 检查点已发布。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本站于 2026-10-19 补核；官方发布日期为 2026-10-17。&lt;/p&gt;&lt;p&gt;影响：deepseek&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://api-docs.deepseek.com/updates/&quot;&gt;DeepSeek 官方文档 · 更新日志&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini TTS：3.8 Flash TTS。旗舰创意语音档为 3.8 Flash TTS，130 种语言；Flash-Lite 是独立的低延迟档位。支持预设音色、音色设计与需授权的声音复刻，默认单次输出改为 WAV。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-tts-review-2026-10-19</link>
-      <guid isPermaLink="false">gemini-tts-review-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>gemini-tts</category>
-      <description>&lt;p&gt;&lt;b&gt;Gemini TTS&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：3.1 Flash TTS Preview&lt;/p&gt;&lt;p&gt;现在：3.8 Flash TTS。旗舰创意语音档为 3.8 Flash TTS，130 种语言；Flash-Lite 是独立的低延迟档位。支持预设音色、音色设计与需授权的声音复刻，默认单次输出改为 WAV。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本站于 2026-10-19 补核；官方发布日期为 2026-09-22。&lt;/p&gt;&lt;p&gt;影响：gemini-tts&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/changelog&quot;&gt;Gemini API · Release notes&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Vidu Q：Q4 Preview。Q4 为预览版。当前确认图生视频与参考生视频，支持音画同出、最高 4K 和 15 张参考图；端点时长为 3–16 秒（概览页另写 1–16 秒，以实际端点为准）。Q3 的其他能力不自动继承。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#vidu-q-review-2026-10-19</link>
-      <guid isPermaLink="false">vidu-q-review-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>vidu-q</category>
-      <description>&lt;p&gt;&lt;b&gt;Vidu Q&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Q3&lt;/p&gt;&lt;p&gt;现在：Q4 Preview。Q4 为预览版。当前确认图生视频与参考生视频，支持音画同出、最高 4K 和 15 张参考图；端点时长为 3–16 秒（概览页另写 1–16 秒，以实际端点为准）。Q3 的其他能力不自动继承。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本站于 2026-10-19 补核；官方发布日期为 2026-10-07。&lt;/p&gt;&lt;p&gt;影响：vidu-q&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.vidu.com/docs/api-reference/updates&quot;&gt;Vidu 平台 · 更新日志&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Grok Voice：3.0。grok-voice-latest 已指向 3.0，2.0 已弃用；官方说明价格和 API 调用方式不变。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#grok-voice-review-2026-10-19</link>
-      <guid isPermaLink="false">grok-voice-review-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>grok-voice</category>
-      <description>&lt;p&gt;&lt;b&gt;Grok Voice&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：think-fast-2.0&lt;/p&gt;&lt;p&gt;现在：3.0。grok-voice-latest 已指向 3.0，2.0 已弃用；官方说明价格和 API 调用方式不变。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本站于 2026-10-19 补核；官方发布日期为 2026-10-14。&lt;/p&gt;&lt;p&gt;影响：grok-voice&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.x.ai/developers/release-notes&quot;&gt;xAI · API Release Notes&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini：Gemini 4 Argon。旗舰推理模型转为 Gemini 4 Argon；3.8 Flash 仍是独立档位。长输出可达 1M token，显式缓存不支持，Computer Use 仍为 Preview。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-text-review-2026-10-19</link>
-      <guid isPermaLink="false">gemini-text-review-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
-      <category>gemini-text</category>
-      <description>&lt;p&gt;&lt;b&gt;Gemini&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Gemini 3.8 Flash&lt;/p&gt;&lt;p&gt;现在：Gemini 4 Argon。旗舰推理模型转为 Gemini 4 Argon；3.8 Flash 仍是独立档位。长输出可达 1M token，显式缓存不支持，Computer Use 仍为 Preview。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;本站于 2026-10-19 补核；官方发布日期为 2026-10-13。&lt;/p&gt;&lt;p&gt;影响：gemini-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/changelog&quot;&gt;Gemini API · Release notes&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini Omni 1.1 Flash：今天回查当前型号的官方正文和代码示例，补齐文生视频、图生视频、角色参考、多参考、原生音频和视频转视频。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#omni-evidence-2026-10-10</link>
-      <guid isPermaLink="false">omni-evidence-2026-10-10</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <category>gemini-omni</category>
-      <description>&lt;p&gt;&lt;b&gt;Gemini Omni 1.1 Flash&lt;/b&gt; · capability（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：版本已更新到 1.1 Flash，但六个能力格仍显示未知。&lt;/p&gt;&lt;p&gt;现在：今天回查当前型号的官方正文和代码示例，补齐文生视频、图生视频、角色参考、多参考、原生音频和视频转视频。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是本站今天补齐的证据，不是今天发布新模型；每格都已绑定 1.1 Flash，旧版能力没有直接继承。&lt;/p&gt;&lt;p&gt;影响：gemini-omni&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/omni&quot;&gt;Google · Gemini Omni Flash 官方文档&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Qwen3-ASR 1.7B：官方模型卡明确 1.7B 支持 30 种语言及 22 种中文方言，并统一支持流式与离线识别。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#qwen-asr-evidence-2026-10-10</link>
-      <guid isPermaLink="false">qwen-asr-evidence-2026-10-10</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <category>qwen3-asr</category>
-      <description>&lt;p&gt;&lt;b&gt;Qwen3-ASR 1.7B&lt;/b&gt; · capability（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：多语种和实时识别两格尚未核实。&lt;/p&gt;&lt;p&gt;现在：官方模型卡明确 1.7B 支持 30 种语言及 22 种中文方言，并统一支持流式与离线识别。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;选型时能确认语种与流式支持；没有把独立强制对齐器的时间戳能力算进 ASR 本体。&lt;/p&gt;&lt;p&gt;影响：qwen3-asr&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/Qwen/Qwen3-ASR-1.7B&quot;&gt;阿里官方 · Qwen3-ASR 模型卡&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hallo-Live：今天按 Hallo-Live 官方模型卡补齐文本驱动与流式音视频生成；官方报告在两张 H200 上达到 20.38 FPS、0.94 秒延迟。</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#hallo-live-evidence-2026-10-10</link>
-      <guid isPermaLink="false">hallo-live-evidence-2026-10-10</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-      <category>hallo2</category>
-      <description>&lt;p&gt;&lt;b&gt;Hallo-Live&lt;/b&gt; · capability（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：文本驱动和实时生成仍引用旧版 Hallo2 的未核实说明。&lt;/p&gt;&lt;p&gt;现在：今天按 Hallo-Live 官方模型卡补齐文本驱动与流式音视频生成；官方报告在两张 H200 上达到 20.38 FPS、0.94 秒延迟。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;可据此确认输入与输出方式；性能数字保留硬件条件，不外推到普通显卡。&lt;/p&gt;&lt;p&gt;影响：hallo2&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/fudan-generative-ai/Hallo-Live&quot;&gt;HF · 复旦 Hallo-Live&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

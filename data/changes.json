@@ -11,6 +11,222 @@
  "$alert_label": "快讯",
  "events": [
   {
+   "id": "midjourney-verified-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "image",
+   "subject": "Midjourney 从待核补齐到 V8.2",
+   "models": [
+    "midjourney"
+   ],
+   "impact": [
+    "midjourney"
+   ],
+   "src": "review-mj-version",
+   "before": "因官方文档抓取失败，版本仍显示待核",
+   "after": "确认 V8.2、补录 V8.1/V8.2 谱系和 10 项能力，并标明 Edit Model 支线。",
+   "why": "官方帮助文档已可读取；同时修正 V6/V6.1/V7 的历史发布日期。"
+  },
+  {
+   "id": "claude-tool-proof-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "Claude Fable 5.2 补齐四项工具与结构化能力",
+   "models": [
+    "claude"
+   ],
+   "impact": [
+    "claude"
+   ],
+   "src": "review-claude-computer",
+   "before": "JSON、搜索、代码执行、电脑操作仍引用 5.1 并标待重核",
+   "after": "四项均按当前工具文档补证；电脑操作明确新工具集与自备执行环境。",
+   "why": "把旧版本占位更新为已核的 5.2，避免把模型发出电脑动作误认为平台替用户托管桌面。"
+  },
+  {
+   "id": "minimax-text-audio-boundary-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "MiniMax M4：图片和视频输入不包含音频输入",
+   "models": [
+    "minimax-text"
+   ],
+   "impact": [
+    "minimax-text"
+   ],
+   "src": "review-minimax-openai",
+   "before": "音频输入标未知",
+   "after": "按官方兼容 API 限制改为不支持音频输入；视频必须有视频轨。",
+   "why": "官方文档给出明确否定证据，不能把原生多模态宣传等同于支持所有输入模态。"
+  },
+  {
+   "id": "gemini-image-editing-proof-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "image",
+   "subject": "Nano Banana 2.1 补齐局部修改与风格迁移",
+   "models": [
+    "gemini-image"
+   ],
+   "impact": [
+    "gemini-image"
+   ],
+   "src": "gemini-image-docs",
+   "before": "两格仍挂在 Nano Banana 2 的旧版本证据",
+   "after": "按 2.1 代码示例恢复语义蒙版与风格迁移，绑定当前型号。",
+   "why": "语义蒙版与二值蒙版有区别，4K 生成也不自动等于独立放大能力。"
+  },
+  {
+   "id": "lyria-languages-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "sound",
+   "subject": "Lyria 3.5 补齐多语言歌词",
+   "models": [
+    "lyria"
+   ],
+   "impact": [
+    "lyria"
+   ],
+   "src": "gemini-music",
+   "before": "多语言演唱仍为未知",
+   "after": "官方当前指南明确歌词跟随提示语言，补为支持。",
+   "why": "不从单个示例推断全部语言质量一致，也不宣称官方未给出的语言总数。"
+  },
+  {
+   "id": "gemini-tts-longform-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "sound",
+   "subject": "Gemini 3.8 Flash TTS 补齐长篇旁白能力",
+   "models": [
+    "gemini-tts"
+   ],
+   "impact": [
+    "gemini-tts"
+   ],
+   "src": "gemini-tts38",
+   "before": "长文本一格仍待核",
+   "after": "确认多分钟旁白和长篇多轮稳定性，同时写明输入/输出 token 上限。",
+   "why": "本格涵盖 long-form；不把它扩写成官方未证明的百万字异步队列。"
+  },
+  {
+   "id": "meshy-postprocess-proof-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "threed",
+   "subject": "Meshy 7.5 补齐后处理能力和调用限制",
+   "models": [
+    "meshy"
+   ],
+   "impact": [
+    "meshy"
+   ],
+   "src": "review-meshy-edit",
+   "before": "网格编辑、绑定、动画、可打印性检查均为未知",
+   "after": "四项补为支持并标独立任务；注明无纹理、4K 几何排除和 38 万三角面绑定上限。",
+   "why": "同时修正网页端与 API 发布日期；不能用最新高模直接套用所有后处理接口。"
+  },
+  {
+   "id": "tripo-parts-format-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "threed",
+   "subject": "Tripo H3.5 补齐分块输出与 GLB 交付",
+   "models": [
+    "tripo"
+   ],
+   "impact": [
+    "tripo"
+   ],
+   "src": "review-tripo-h35",
+   "before": "网格编辑与导出格式仍为未知",
+   "after": "确认 generate_parts 可编辑分块和所链接端点的 GLB 输出；写明分块与贴图/PBR 互斥。",
+   "why": "分块生成、后续网格编辑与绑定动画是不同步骤，不将未核的后处理一起标为支持。"
+  },
+  {
+   "id": "ltx-day-night-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "video",
+   "subject": "LTX 2.5 视频编辑找到官方适配器证据",
+   "models": [
+    "ltx"
+   ],
+   "impact": [
+    "ltx"
+   ],
+   "src": "review-ltx-day-night",
+   "before": "视频编辑一格仍为未知",
+   "after": "补入官方 Day-to-Night IC-LoRA，明确适配器、约 4 秒片长和受限权重访问。",
+   "why": "这证明特定重打光工作流，不等于基础模型支持任意视频修改。"
+  },
+  {
+   "id": "pixverse-docs-max-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "video",
+   "subject": "PixVerse 文档换址，补记 V6 Max 档位差异",
+   "models": [
+    "pixverse"
+   ],
+   "impact": [
+    "pixverse"
+   ],
+   "src": "pixverse-caps",
+   "before": "能力矩阵与 Fusion 旧链接返回 404，未记录 Max 的限制",
+   "after": "更新为当前官方链接；补录 10-22 的 Max 分支，保留 V6 的参考与延长范围。",
+   "why": "Max 并不覆盖 V6 的全部功能，不能把旧结论自动转给更长的版本名。"
+  },
+  {
+   "id": "veo-preview-shutdown-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "去哪用变化",
+   "domain": "video",
+   "subject": "Veo 3.1：Gemini API 预览已关，云平台正式版仍在",
+   "models": [
+    "veo"
+   ],
+   "impact": [
+    "veo"
+   ],
+   "src": "google-video-docs",
+   "before": "旧说明仍建议从 Gemini API 使用 Veo 3.1",
+   "after": "补记 10-22 关闭的 Preview 入口，同时列出 Google Cloud 仍可用的正式型号。",
+   "why": "停用范围按平台与具体型号区分；第三方平台是否迁移到新后端仍需各平台证据。"
+  },
+  {
+   "id": "genie-persistence-boundary-followup20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "world",
+   "subject": "Genie 4 补记状态一致性与结束会话边界",
+   "models": [
+    "genie"
+   ],
+   "impact": [
+    "genie"
+   ],
+   "src": "review-genie4-api",
+   "before": "持久性仍引用 Genie 3；缺少结束生成提示",
+   "after": "用 Genie 4 文档说明滚动视觉范围，持久性继续待核；补上 complete/cancel 才能终止生成的边界。",
+   "why": "实时可操作不等于稳定三维状态，断开传输也不等于服务器已停止计费。"
+  },
+  {
    "id": "minimax-text-m4-refresh20261205",
    "date": "2026-12-05",
    "side": "ours",
@@ -62,7 +278,7 @@
    "src": "meshy-changelog",
    "before": "主力记录 7.1",
    "after": "更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。",
-   "why": "官方 12-04 发布。要固定旧结果需明确指定 7.1；更大的网格不代表绑定接口面数上限同步放宽。"
+   "why": "官方 12-04 为 API 接入日期；网页端 11-24 开始推出、11-27 全量。要固定旧结果需明确指定 7.1；生成面数增加不代表绑定接口上限放宽。"
   },
   {
    "id": "meshy-edit-motion-refresh20261205",

@@ -974,7 +974,8 @@
     "application-resource",
     "openweights",
     "version"
-   ]
+   ],
+   "note": " 2026-12-05：未筛选组织的通用目录不是任何单一型号的直接证据；未列出某模型不能证明未开放权重。本轮请求超时，保留旧快照。"
   },
   {
    "id": "vacetools-gh",
@@ -1943,7 +1944,7 @@
     "version",
     "capability"
    ],
-   "note": "**官方一手源，能抓。**之前只登记了被 Cloudflare 挡住的 docs.midjourney.com，就以为 Midjourney 整家抓不到、把版本年表退到了 Wikipedia —— **一个域名挡住不等于这家挡住**。"
+   "note": "2026-12-05 更新日志跳转到访问码页面，未尝试绕过；版本与能力改核公开帮助文档 review-mj-version / review-mj-edit / review-mj-editor。旧快照保留历史证据。"
   },
   {
    "id": "aa-t2i",
@@ -4706,13 +4707,13 @@
    "kind": "html",
    "vendor": "pixverse",
    "name": "PixVerse · 官方能力矩阵",
-   "url": "https://docs.platform.pixverse.ai/capability-matrix-2144288m0.md",
+   "url": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
    "refresh_days": 14,
    "good_for": [
     "capability",
     "version"
    ],
-   "note": "**厂商自己出的能力对照表**（C1 / V6 / Legacy 三列），这一卷里少见的直接可逐格核的源"
+   "note": "2026-12-05 旧文档 https://docs.platform.pixverse.ai/capability-matrix-2144288m0.md 返回 404，改用官方当前文档。"
   },
   {
    "id": "pixverse-v6",
@@ -4726,7 +4727,7 @@
     "capability",
     "version"
    ],
-   "note": "逐能力的端点、时长、分辨率、参数表"
+   "note": "2026-12-05 原型号页返回 404；保留历史快照，当前版本判断使用 pixverse-caps，Fusion 使用 pixverse-fusion。旧音频结论尚未在新型号页逐项复核，不将旧快照标为今天的新证据。"
   },
   {
    "id": "pixverse-fusion",
@@ -4734,13 +4735,13 @@
    "kind": "html",
    "vendor": "pixverse",
    "name": "PixVerse · Fusion（多参考图生视频）文档",
-   "url": "https://docs.platform.pixverse.ai/fusionreference-to-video-1339253m0.md",
+   "url": "https://docs.platform.pixverse.ai/reference-to-video-fusion-43051214e0",
    "refresh_days": 14,
    "good_for": [
     "capability",
     "version"
    ],
-   "note": "多主体 + 背景的参考合成"
+   "note": "2026-12-05 旧文档 https://docs.platform.pixverse.ai/fusionreference-to-video-1339253m0.md 返回 404，改用官方当前文档。"
   },
   {
    "id": "hf-cogvideox",
@@ -5987,7 +5988,7 @@
     "version",
     "opensource"
    ],
-   "note": "**原来是 `hf-text-org` / `hf-image-org` / `hf-sound-org` 三个 id，2026-09-19 合成一个。** 三个的 `url` 完全相同（`https://huggingface.co/api/models`，没有任何 query 参数），实测三份快照内容一致 —— 名字里的「文本 / 出图 / 声音」是假的，同一个接口一天抓三遍，还让引文按引了哪个 id 显示出不同的出处名。合并后引用一律指到这里。"
+   "note": "**原来是 `hf-text-org` / `hf-image-org` / `hf-sound-org` 三个 id，2026-09-19 合成一个。** 三个的 `url` 完全相同（`https://huggingface.co/api/models`，没有任何 query 参数），实测三份快照内容一致 —— 名字里的「文本 / 出图 / 声音」是假的，同一个接口一天抓三遍，还让引文按引了哪个 id 显示出不同的出处名。合并后引用一律指到这里。 2026-12-05：未筛选组织的通用目录不是任何单一型号的直接证据；未列出某模型不能证明未开放权重。本轮请求超时，保留旧快照。"
   },
   {
    "id": "gh-gptsovits-cn",
@@ -7057,6 +7058,306 @@
     "api"
    ],
    "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-claude-code",
+   "vendor": "claude",
+   "name": "Claude · Code Execution 工具",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-claude-computer",
+   "vendor": "claude",
+   "name": "Claude · Computer Use 工具与型号兼容",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-claude-json",
+   "vendor": "claude",
+   "name": "Claude · 结构化输出",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-claude-release",
+   "vendor": "claude",
+   "name": "Claude · Platform 发布记录",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-claude-search",
+   "vendor": "claude",
+   "name": "Claude · Web Search 工具",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-ltx-day-night",
+   "vendor": "ltx",
+   "name": "LTX 2.5 · Day-to-Night IC-LoRA 模型卡",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Day-To-Night",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-ltx-hf-page",
+   "vendor": "ltx",
+   "name": "Lightricks · 官方 Hugging Face 组织页",
+   "url": "https://huggingface.co/Lightricks",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-meshy-anim",
+   "vendor": "meshy",
+   "name": "Meshy · Animation API v2",
+   "url": "https://docs.meshy.ai/en/api/v2/animation",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-meshy-edit",
+   "vendor": "meshy",
+   "name": "Meshy · Model Edit API v2",
+   "url": "https://docs.meshy.ai/en/api/v2/model-edit",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-meshy-launch",
+   "vendor": "meshy",
+   "name": "Meshy · 7.5 网页端发布公告",
+   "url": "https://www.meshy.ai/blog/meshy-7-5-launch",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-meshy-print",
+   "vendor": "meshy",
+   "name": "Meshy · Analyze Printability API v2",
+   "url": "https://docs.meshy.ai/en/api/v2/analyze-printability",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-meshy-rig",
+   "vendor": "meshy",
+   "name": "Meshy · Rigging API v2",
+   "url": "https://docs.meshy.ai/en/api/v2/rigging",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-minimax-openai",
+   "vendor": "minimax-text",
+   "name": "MiniMax · OpenAI 兼容 API 与输入限制",
+   "url": "https://platform.minimax.io/docs/api-reference/text-openai-api",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-mj-edit",
+   "vendor": "midjourney",
+   "name": "Midjourney · Edit Model",
+   "url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-mj-editor",
+   "vendor": "midjourney",
+   "name": "Midjourney · Editor 操作与边界",
+   "url": "https://docs.midjourney.com/hc/en-us/articles/32764383466893-Editor",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-mj-version",
+   "vendor": "midjourney",
+   "name": "Midjourney · 版本与兼容表",
+   "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-pixverse-log",
+   "vendor": "pixverse",
+   "name": "PixVerse · 当前官方更新日志",
+   "url": "https://docs.platform.pixverse.ai/changelog-2394996m0",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-pixverse-text",
+   "vendor": "pixverse",
+   "name": "PixVerse · Text to Video 当前端点",
+   "url": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-tripo-generation",
+   "vendor": "tripo",
+   "name": "Tripo · H 系列生成端点与输出",
+   "url": "https://developers.tripo3d.ai/en/docs/generation-text-to-model/standard",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
+  },
+  {
+   "id": "review-veo-ga",
+   "vendor": "veo",
+   "name": "Google Cloud · Veo 3.1 正式型号与生命周期",
+   "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
+   "kind": "html",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 用户要求继续补核；一次性维护，不启用本地监控。"
   }
  ],
  "$missing": [

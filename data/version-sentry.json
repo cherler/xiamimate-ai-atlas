@@ -3,7 +3,7 @@
   "n": 0,
   "n_unclear": 0,
   "n_missing": 31,
-  "n_skipped": 54,
+  "n_skipped": 53,
   "rows": [
     {
       "kind": "牌子摘了",
@@ -188,6 +188,18 @@
     },
     {
       "kind": "牌子摘了",
+      "m": "midjourney",
+      "family": "Midjourney",
+      "zh": "Midjourney",
+      "cur": "V8.2",
+      "cur_as_of": "2026-12-05",
+      "found": null,
+      "src": "review-mj-version",
+      "src_at": "2026-12-05T06:11:13.535Z",
+      "evidence": ""
+    },
+    {
+      "kind": "牌子摘了",
       "m": "minimax-image",
       "family": "MiniMax H3 Image",
       "zh": "MiniMax H3 图像",
@@ -252,17 +264,6 @@
       "found": null,
       "src": "openvla-gh",
       "src_at": "2026-11-07",
-      "evidence": ""
-    },
-    {
-      "kind": "牌子摘了",
-      "m": "pixverse",
-      "family": "PixVerse",
-      "cur": "V6",
-      "cur_as_of": "2026-08-14",
-      "found": null,
-      "src": "pixverse-v6",
-      "src_at": "2026-10-10",
       "evidence": ""
     },
     {
@@ -424,10 +425,6 @@
     },
     {
       "m": "kolors",
-      "why": "版本串「待核」里没有数字，比不了"
-    },
-    {
-      "m": "midjourney",
       "why": "版本串「待核」里没有数字，比不了"
     },
     {

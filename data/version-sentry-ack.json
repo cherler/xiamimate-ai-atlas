@@ -58,6 +58,42 @@
       "decided_at": "2026-11-15",
       "by": "Codex",
       "why": "这是 2025-10-28 发布的 Hailuo 2.3 URL slug，不能将去掉小数点的 23 作为 H3 的后继版本。"
+    },
+    {
+      "m": "claude",
+      "found": "Claude 17",
+      "suffix": "member tools",
+      "source": "review-claude-computer",
+      "why": "当前官方正文 gives Claude 17 member tools；17 是工具数量，非 Claude 型号。",
+      "decided_at": "2026-12-05",
+      "by": "Codex（用户授权补核）"
+    },
+    {
+      "m": "gemini-text",
+      "found": "gemini-25",
+      "suffix": "-flash",
+      "source": "gemini-models",
+      "why": "正文是 Gemini 2.5 Flash 小节的 HTML 锚点 id=gemini-25-flash；不是 Gemini 25，且小节明确已弃用。",
+      "decided_at": "2026-12-05",
+      "by": "Codex（用户授权补核）"
+    },
+    {
+      "m": "midjourney",
+      "found": "Midjourney 42",
+      "suffix": "languages",
+      "source": "wiki-midjourney",
+      "why": "旧维基快照显示 Midjourney 42 languages，42 是语言版本数量；当前官方版本页明确默认 V8.2。",
+      "decided_at": "2026-12-05",
+      "by": "Codex（用户授权补核）"
+    },
+    {
+      "m": "gemini-text",
+      "found": "gemini-25",
+      "suffix": "-pro",
+      "source": "gemini-models",
+      "decided_at": "2026-12-05",
+      "by": "Codex（用户授权补核）",
+      "why": "官方模型页 Gemini 2.5 Pro 的 HTML 锚点 gemini-25-pro 被当成 Gemini 25；小节明确为已弃用的 2.5 Pro。"
     }
   ]
 }

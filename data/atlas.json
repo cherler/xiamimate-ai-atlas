@@ -1,8 +1,9 @@
 {
-  "version": "1.8.5",
+  "version": "1.8.6",
   "generated_at": "2026-12-05",
   "note": "2026-11-29 完成本轮官方资料核验：更新文本、图像与语音主力版本，补收图像模型，核实视频、世界模型、搜索与生命周期变化。每个格子的 as_of 表示各自核验日期；未核到新版证据的格子保留未知。由 Agent 根据用户授权整理，非本站实测成绩。",
   "changelog": [
+    "v1.8.6（2026-12-05）未核条目补证：确认 Midjourney V8.2 与 Edit Model；补齐 Claude 工具、Nano Banana 编辑、Lyria 多语言、Gemini TTS 长篇、Meshy 后处理、Tripo 分块与 LTX 视频重打光。修正 Veo 预览入口停用、Meshy 网页/API 发布日期与 PixVerse Max 档位边界；仍缺直接证据的能力继续待核。",
     "v1.8.5（2026-12-05）官方信息更新：MiniMax M4、FLUX 3.1 Image、Meshy 7.5 与 Tripo H3.5 Preview；新增 Gemini 4 Live/Translate、GPT-Live-1.1，修正 Realtime 证据范围。同步 GLM-5.4 API、Claude/Qwen 缓存与平台型号、Gemini SSD 缓存和迁移日期、Meshy API v2。未核实的能力仍为未知，核验日与发布日期分开。",
     "v1.8.4（2026-11-29）官方资料更新：GPT-6.2 Astra、Qwen4-Max、Gemini 4 Carbon/Neon/Hydrogen、GLM-5.4、Seedream 5.5、Ideogram 4.6、FLUX 3 Image/Klein、Scribe v3/Live、Mistral Large 4；新增 MiniMax H3-Image 与 Kling Image 4.0，补核 Genie 4 API、Kling 4K/HDR、DeepSeek 搜索和 GPT-4o mini TTS 迁移提示。发布日期与本站核验日分开记录。",
     "v1.8.3 字节 Seed 三条收进扩展层：SeedRealtime（实时语音轨第 4 家）、Seed GR-3（动作策略轨此前九家无字节）、Protenix（生物轨此前无中国厂商）。**Seed Audio 1.0 没收** —— 它自述「面向完整声音场景 / 影视级音频创作」，比音乐生成轨的定义（给定描述或歌词产出音乐）宽一层，硬塞进 music 是错档、另开一条轨又会造出一整列假的 ⬜，所以留在候选单上等口径。",
@@ -3477,9 +3478,9 @@
       "zh": "Veo",
       "org": "google",
       "version": "3.1",
-      "version_as_of": "2025-10",
+      "version_as_of": "2026-12-05",
       "status": "superseded",
-      "status_note": "官方总览页原话：「Use Gemini Omni Flash as your default model for video generation. Use Veo 3.1 for specific capabilities like scene extension, last-frame control, or integration with legacy pipelines」—— 厂商自己把它定位成「特定能力与老管线」用",
+      "status_note": "Gemini API 的 Veo 3.1 Preview（含 Fast/Lite Preview）已于 2026-10-22 关闭。Google Cloud 仍提供 veo-3.1-generate-001 / fast-generate-001 正式型号；不能把某一入口停用记成整个模型停服。新项目按官方建议评估 Gemini Omni 1.2 Flash。",
       "tier": "core",
       "domain": "video",
       "reach_cn": "blocked",
@@ -3490,8 +3491,8 @@
       "arch_quote": null,
       "arch_note": null,
       "arch_basis": "common",
-      "version_src": "gemini-changelog",
-      "version_quote": "谱系最新一代「3.1」（2025-10-15）：Released Veo 3.1 and 3.1 Fast models in public preview"
+      "version_src": "review-veo-ga",
+      "version_quote": "veo-3.1-generate-001"
     },
     {
       "id": "sora",
@@ -3914,13 +3915,15 @@
       "family": "Midjourney",
       "zh": "Midjourney",
       "org": "midjourney",
-      "version": "待核",
-      "version_as_of": "2026-08-11",
+      "version": "V8.2",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "extended",
       "domain": "image",
       "weights": "closed",
-      "status_note": "⚠️ **版本没核到。** docs.midjourney.com 对采集器连续两次返回 **HTTP 403**。**拿不到就记拿不到** —— 这是我们的缺口，不是对方不透明。（同类情形：可图的 API 文档回 446）"
+      "status_note": "官方公开版本文档已确认 V8.2 于 2026-07-24 成为默认。文字生成与 Edit Model 分开记录：后者兼容 V8.1/V8.2，支持指令编辑、最多 4 图参考、局部重绘和扩图。更新日志需访问码，但公开帮助文档可核。",
+      "version_src": "review-mj-version",
+      "version_quote": "The current default Midjourney version is V8.2."
     },
     {
       "id": "ideogram",
@@ -4721,7 +4724,7 @@
       "weights": "closed",
       "version_src": "meshy-changelog",
       "version_quote": "Added Meshy 7.5 to Image to 3D, Multi-Image to 3D, and Text to 3D",
-      "lineage_note": "7.1 → 7.5（12-04）；几何代号与贴图代号分开记录。",
+      "lineage_note": "7.5 网页端 11-24 开始推出、11-27 全量；12-04 为 API 接入日期。几何代号与贴图代号分开。",
       "reach_cn": "unknown",
       "reach_note": "还没测",
       "class": "asset",
@@ -4733,7 +4736,7 @@
         "meshy-7.5",
         "Meshy 7.5"
       ],
-      "status_note": "12-04 发布 Meshy 7.5，latest/省略型号已切到 7.5；基础计费与 7.1 相同。新增低模附加输出与多图 4K 几何细节，GLB 常增大到原来的 2–3 倍。7.5 是几何型号，贴图型号需另选；API v2 已正式可用。"
+      "status_note": "Meshy 7.5 网页端 11-24 开始推出、11-27 面向全部注册用户；API 于 12-04 接入并成为 latest。新增低模附加输出与多图 4K 几何细节；网格编辑、绑定、动画与可打印性检查属于独立任务，各有输入限制。几何代号与贴图代号分开。"
     },
     {
       "id": "rodin",
@@ -4871,18 +4874,19 @@
       "family": "PixVerse",
       "org": "pixverse",
       "version": "V6",
-      "version_as_of": "2026-08-14",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "core",
       "domain": "video",
       "weights": "closed",
       "zh_none": true,
-      "version_src": "pixverse-v6",
-      "version_quote": "Feature Comparison",
+      "version_src": "pixverse-caps",
+      "version_quote": "V6 PixVerse V6 Video generation, video references, and extension.",
       "lineage_note": "⚠️ 谱系还没采：官网只讲当前三条线（V6 / C1 / R1），历史版本（v3.5、v4、v5.5…）散在文档与更新记录里，下一轮补",
       "reach_cn": "unknown",
       "reach_note": "还没测",
-      "note": "2026-08-14 从 AA 榜的候选里收进来的（Elo 1078）。**官方有一张能力矩阵**（C1 / V6 / Legacy 三列），逐格核验的成本比大多数闭源厂商低得多。⚠️ 同门还有 **C1（电影级）与 R1（实时交互世界）** 两条线没收：C1 是同一轨的另一档，R1 按规则一补充要先判它是不是世界模型。"
+      "note": "12-05 已迁移官方能力矩阵与 Fusion 文档。V6 Max、C1 和 V6 是功能范围不同的档位；V6 Omni 参考视频最多 2 段、总长不超过 15 秒，图参考最多 10 张。",
+      "status_note": "当前保留 V6 多功能支线。10-22 文档新增 V6 Max（文生/图生和可选原生音频），但能力表明确 Max 不支持首尾帧、多主体参考与续写；这些仍需选 V6，不能只按版本名较新替换。"
     },
     {
       "id": "magi",
@@ -5346,9 +5350,9 @@
       "zh_none": true,
       "version_src": "review-genie4",
       "version_quote": "Genie 4 is our most realistic and interactive world model yet.",
-      "note": "11-19 Genie 4 已在 Interactions API（v1beta）GA，需付费层；实时 24 fps、16:9 视频与 48 kHz 立体声。可用键盘动作和中途文字控制；不再仅记等候名单。",
+      "note": "11-19 Genie 4 已在 Interactions API（v1beta）GA，需付费层；实时 24 fps、16:9 视频与 48 kHz 立体声。可用键盘动作和中途文字控制；不再仅记等候名单。 当前文档提示回头后建筑可能变化；关闭浏览器只断开连接，结束生成和计费需显式 complete() 或 cancel()。",
       "lineage_note": "⚠️ **官方明写有前两代，但我们拿不到它们的发布日，所以没有建节点。** Genie 3 的博客里写着：「Last year we introduced the first foundation world models with **Genie 1 and Genie 2**, which could generate new environments for agents.」—— 这一句坐实了这两代存在，**但那篇博客本身没有可提取的日期**，DeepMind 也没有为 Genie 放出权重或仓库。**按纪律：没有出处的日期不填**（宁可树上少两个节点，也不放两个我们编的日期）。",
-      "status_note": "11-19 Genie 4 已在 Interactions API（v1beta）GA，需付费层；实时 24 fps、16:9 视频与 48 kHz 立体声。可用键盘动作和中途文字控制；不再仅记等候名单。"
+      "status_note": "11-19 Genie 4 已在 Interactions API（v1beta）GA，需付费层；实时 24 fps、16:9 视频与 48 kHz 立体声。可用键盘动作和中途文字控制；不再仅记等候名单。 当前文档提示回头后建筑可能变化；关闭浏览器只断开连接，结束生成和计费需显式 complete() 或 cancel()。"
     },
     {
       "id": "marble",
@@ -7524,7 +7528,7 @@
     },
     "pixverse-caps": {
       "name": "PixVerse · 官方能力矩阵",
-      "url": "https://docs.platform.pixverse.ai/capability-matrix-2144288m0.md",
+      "url": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
       "tier": "official"
     },
     "pixverse-v6": {
@@ -7534,7 +7538,7 @@
     },
     "pixverse-fusion": {
       "name": "PixVerse · Fusion（多参考图生视频）文档",
-      "url": "https://docs.platform.pixverse.ai/fusionreference-to-video-1339253m0.md",
+      "url": "https://docs.platform.pixverse.ai/reference-to-video-fusion-43051214e0",
       "tier": "official"
     },
     "hf-cogvideox": {
@@ -8305,6 +8309,106 @@
     "review-tripo-h35": {
       "name": "Tripo · H3.5 Preview 模型卡",
       "url": "https://developers.tripo3d.ai/en/models/v3-5",
+      "tier": "official"
+    },
+    "review-claude-code": {
+      "name": "Claude · Code Execution 工具",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+      "tier": "official"
+    },
+    "review-claude-computer": {
+      "name": "Claude · Computer Use 工具与型号兼容",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+      "tier": "official"
+    },
+    "review-claude-json": {
+      "name": "Claude · 结构化输出",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "tier": "official"
+    },
+    "review-claude-release": {
+      "name": "Claude · Platform 发布记录",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "tier": "official"
+    },
+    "review-claude-search": {
+      "name": "Claude · Web Search 工具",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+      "tier": "official"
+    },
+    "review-ltx-day-night": {
+      "name": "LTX 2.5 · Day-to-Night IC-LoRA 模型卡",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Day-To-Night",
+      "tier": "official"
+    },
+    "review-ltx-hf-page": {
+      "name": "Lightricks · 官方 Hugging Face 组织页",
+      "url": "https://huggingface.co/Lightricks",
+      "tier": "official"
+    },
+    "review-meshy-anim": {
+      "name": "Meshy · Animation API v2",
+      "url": "https://docs.meshy.ai/en/api/v2/animation",
+      "tier": "official"
+    },
+    "review-meshy-edit": {
+      "name": "Meshy · Model Edit API v2",
+      "url": "https://docs.meshy.ai/en/api/v2/model-edit",
+      "tier": "official"
+    },
+    "review-meshy-launch": {
+      "name": "Meshy · 7.5 网页端发布公告",
+      "url": "https://www.meshy.ai/blog/meshy-7-5-launch",
+      "tier": "official"
+    },
+    "review-meshy-print": {
+      "name": "Meshy · Analyze Printability API v2",
+      "url": "https://docs.meshy.ai/en/api/v2/analyze-printability",
+      "tier": "official"
+    },
+    "review-meshy-rig": {
+      "name": "Meshy · Rigging API v2",
+      "url": "https://docs.meshy.ai/en/api/v2/rigging",
+      "tier": "official"
+    },
+    "review-minimax-openai": {
+      "name": "MiniMax · OpenAI 兼容 API 与输入限制",
+      "url": "https://platform.minimax.io/docs/api-reference/text-openai-api",
+      "tier": "official"
+    },
+    "review-mj-edit": {
+      "name": "Midjourney · Edit Model",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797-Edit-Model",
+      "tier": "official"
+    },
+    "review-mj-editor": {
+      "name": "Midjourney · Editor 操作与边界",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32764383466893-Editor",
+      "tier": "official"
+    },
+    "review-mj-version": {
+      "name": "Midjourney · 版本与兼容表",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "tier": "official"
+    },
+    "review-pixverse-log": {
+      "name": "PixVerse · 当前官方更新日志",
+      "url": "https://docs.platform.pixverse.ai/changelog-2394996m0",
+      "tier": "official"
+    },
+    "review-pixverse-text": {
+      "name": "PixVerse · Text to Video 当前端点",
+      "url": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+      "tier": "official"
+    },
+    "review-tripo-generation": {
+      "name": "Tripo · H 系列生成端点与输出",
+      "url": "https://developers.tripo3d.ai/en/docs/generation-text-to-model/standard",
+      "tier": "official"
+    },
+    "review-veo-ga": {
+      "name": "Google Cloud · Veo 3.1 正式型号与生命周期",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/veo/3-1-generate",
       "tier": "official"
     }
   },
@@ -9537,12 +9641,13 @@
     {
       "m": "gemini-image",
       "c": "i-inpaint",
-      "state": "unknown",
-      "verified_for": "2（gemini-3.1-flash-image）",
+      "state": "yes",
+      "verified_for": "2.1（gemini-nano-banana-2.1）",
       "src": "gemini-image-docs",
-      "note": "⚠️ 2026-10-10 已更新到 2.1（gemini-nano-banana-2.1），此格尚未核到新版的直接证据，显示未知；原核验版本 2（gemini-3.1-flash-image）。旧记录：官方原文：「Inpainting (semantic masking)」",
-      "recheck": "2.1（gemini-nano-banana-2.1）",
-      "as_of": "2026-10-10"
+      "quote": "Conversationally define a \"mask\" to edit a specific part of an image while leaving the rest untouched.",
+      "note": "官方示例明确使用 gemini-nano-banana-2.1，支持语义蒙版局部修改；不声称独立二值 mask 参数。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "gemini-image",
@@ -9577,12 +9682,13 @@
     {
       "m": "gemini-image",
       "c": "i-styleref",
-      "state": "unknown",
-      "verified_for": "2（gemini-3.1-flash-image）",
+      "state": "yes",
+      "verified_for": "2.1（gemini-nano-banana-2.1）",
       "src": "gemini-image-docs",
-      "note": "⚠️ 2026-10-10 已更新到 2.1（gemini-nano-banana-2.1），此格尚未核到新版的直接证据，显示未知；原核验版本 2（gemini-3.1-flash-image）。旧记录：官方原文：「Style transfer」",
-      "recheck": "2.1（gemini-nano-banana-2.1）",
-      "as_of": "2026-10-10"
+      "quote": "Provide an image and ask the model to recreate its content in a different artistic style.",
+      "note": "当前 2.1 示例确认风格迁移：输入图片并指定目标艺术风格；不外推专用风格强度参数。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "gemini-image",
@@ -10731,46 +10837,46 @@
     {
       "m": "claude",
       "c": "t-json",
-      "state": "unknown",
-      "verified_for": "Fable 5.1",
-      "src": "anthropic-features",
-      "note": "2026-11-15 已升级 Fable 5.2，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "Fable 5.2"
+      "state": "yes",
+      "verified_for": "Fable 5.2",
+      "src": "review-claude-json",
+      "quote": "JSON outputs (`output_config.format`)",
+      "note": "官方当前文档标明全部型号支持；用 output_config.format 约束 JSON，strict 工具输入另有开关。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "claude",
       "c": "t-search",
-      "state": "unknown",
-      "verified_for": "Fable 5.1",
-      "src": "anthropic-features",
-      "note": "2026-11-15 已升级 Fable 5.2，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "Fable 5.2"
+      "state": "yes",
+      "verified_for": "Fable 5.2",
+      "src": "review-claude-search",
+      "quote": "The web search tool gives Claude direct access to real-time web content",
+      "note": "当前全部型号支持服务端 Web Search；入口和云平台限制按工具页核对。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "claude",
       "c": "t-code",
-      "state": "unknown",
-      "verified_for": "Fable 5.1",
-      "src": "anthropic-features",
-      "note": "2026-11-15 已升级 Fable 5.2，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "Fable 5.2"
+      "state": "yes",
+      "verified_for": "Fable 5.2",
+      "src": "review-claude-code",
+      "quote": "The code execution tool allows Claude to run Bash commands and manipulate files",
+      "note": "当前全部型号支持 API 对话内代码沙箱；可执行 Bash/Python，不只是生成代码文本。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "claude",
       "c": "t-computer",
-      "state": "unknown",
-      "verified_for": "Fable 5.1",
-      "src": "anthropic-features",
-      "note": "2026-11-15 已升级 Fable 5.2，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "Fable 5.2"
+      "state": "yes",
+      "verified_for": "Fable 5.2",
+      "src": "review-claude-computer",
+      "quote": "Claude Fable 5.2, Fable 5.1, Fable 5",
+      "note": "Fable 5.2 兼容 computer_toolset_20260801；动作由调用方环境执行，不是托管桌面。旧 computer_20251124 除 Bedrock 外会返回 400。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "claude",
@@ -11765,10 +11871,13 @@
     {
       "m": "minimax-text",
       "c": "t-audio",
-      "state": "unknown",
+      "state": "no",
       "verified_for": "M4",
+      "src": "review-minimax-openai",
+      "quote": "audio input is not currently supported",
+      "note": "当前 OpenAI 兼容 Chat Completions 可接图片/视频，明确尚不支持音频输入；不以视频带音轨推断理解音频。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "native"
     },
     {
       "m": "minimax-text",
@@ -12597,11 +12706,13 @@
     {
       "m": "gemini-tts",
       "c": "s-long",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "3.8 Flash TTS",
-      "as_of": "2026-10-19",
-      "note": "当前模型卡不足以确认本项；长篇多轮稳定性不等于异步长文本接口，旧 3.1 的流式能力不直接继承。",
-      "src": "gemini-tts38"
+      "src": "gemini-tts38",
+      "quote": "multi-minute narrations without voice drift",
+      "note": "当前型号明确支持多分钟旁白和长篇多轮稳定性；API 输入上限 8,192、输出 16,384 token，不等于无限长异步批任务。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "gemini-tts",
@@ -13618,10 +13729,14 @@
     {
       "m": "ltx",
       "c": "v2v",
-      "state": "unknown",
-      "verified_for": "2.5",
-      "as_of": "2026-08-13",
-      "note": "官方文档里没有「拿一段视频进去、改完再出来」这一路的端点或参数。⚠️ **别和图生视频（i2v）混**：那是给一张静态图；也别和「视频延长」混：那是接着往后长，不是改已有的内容。—— 读完没找到，不是没读。"
+      "state": "yes",
+      "verified_for": "2.5 + Day-to-Night IC-LoRA",
+      "src": "review-ltx-day-night",
+      "quote": "re-renders a daytime video as the same shot at night",
+      "note": "官方 LTX 2.5 Day-to-Night IC-LoRA 可将白天视频重绘为同镜头夜景；需加载适配器，推荐约 4 秒/97 帧，长片可能漂移，下载仍受模型访问许可约束。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "2.5 + Day-to-Night IC-LoRA"
     },
     {
       "m": "hunyuan3d",
@@ -13826,10 +13941,13 @@
     {
       "m": "tripo",
       "c": "d-edit",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "Generate editable segmented parts",
+      "note": "H3.5 的 generate_parts 原生生成可编辑分块，必须 texture=false、pbr=false；本格只确认部件拆分，不外推任意网格指令编辑。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "native"
     },
     {
       "m": "tripo",
@@ -13858,10 +13976,13 @@
     {
       "m": "tripo",
       "c": "d-format",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "H3.5 Preview",
+      "src": "review-tripo-generation",
+      "quote": "https://cdn.tripo3d.ai/output/model_pbr.glb",
+      "note": "H3.5 模型卡直接链接 H 系列生成端点，其任务输出 model_url 为 GLB；只确认 GLB 交付，不把较旧示例中的 quad/FBX 能力套给 H3.5。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "native"
     },
     {
       "m": "tripo",
@@ -13948,26 +14069,35 @@
     {
       "m": "meshy",
       "c": "d-edit",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "7.5",
+      "src": "review-meshy-edit",
+      "quote": "made with `meshy-6` or a Meshy 7 model, such as `meshy-7.1` or `latest`",
+      "note": "独立 Model Edit 任务可接 7.5/latest 的无纹理图生/多图生模型；不能用 geometry_resolution=4k 或一次完成的 Text to 3D 任务 ID。最多 400 万面、400 万顶点、128 MiB 几何；编辑前须满足来源与封闭性要求。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "separate-task"
     },
     {
       "m": "meshy",
       "c": "d-rig",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "7.5",
+      "src": "review-meshy-rig",
+      "quote": "The model can have at most 380,000 triangles",
+      "note": "独立 Rigging 支持双足人形或四足角色，成功生成任务可作为输入；7.5 高模需先 Remesh，最多 38 万三角面，朝向 +Z。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "separate-task"
     },
     {
       "m": "meshy",
       "c": "d-anim",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "7.5",
+      "src": "review-meshy-anim",
+      "quote": "Make a rigged character move.",
+      "note": "独立 Animation 任务接成功的 Rigging 任务，再选动作库或 Text/Video to Motion；不是 7.5 生成一步自带动画，动作另计费。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "separate-task"
     },
     {
       "m": "meshy",
@@ -13991,10 +14121,13 @@
     {
       "m": "meshy",
       "c": "d-print",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "7.5",
+      "src": "review-meshy-print",
+      "quote": "The model must come from Meshy 6 or a newer Meshy model",
+      "note": "独立 Analyze Printability 任务支持 7.5 生成模型，检查孔洞、非流形和薄壁；检查免费且不修改网格，修复需另一个任务。",
       "as_of": "2026-12-05",
-      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
+      "via": "separate-task"
     },
     {
       "m": "meshy",
@@ -14611,8 +14744,9 @@
       "state": "yes",
       "verified_for": "V6",
       "src": "pixverse-fusion",
-      "note": "Fusion 文档：「generate a video based on **multiple reference images**. These reference images can include **subjects and backgrounds**」；V6 文档标「Reference-to-Video (Fusion) ✅（video_refrences is available）」",
-      "as_of": "2026-08-14",
+      "quote": "V6 Omni supports up to 10 image references.",
+      "note": "V6 Omni 最多 10 张图参考；视频参考要求 model=v6、reference_mode=omni、duration=0，最多 2 段且总长不超过 15 秒。",
+      "as_of": "2026-12-05",
       "via": "native"
     },
     {
@@ -16261,11 +16395,11 @@
       "m": "genie",
       "c": "w-persist",
       "state": "unknown",
-      "verified_for": "Genie 3",
-      "src": "genie3-blog",
-      "as_of": "2026-11-15",
-      "note": "2026-11-15 已升级 Genie 4，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "recheck": "Genie 4"
+      "verified_for": "Genie 4",
+      "src": "review-genie4-api",
+      "quote": "maintains a rolling visual horizon rather than a persistent 3D mesh.",
+      "note": "已核 Genie 4 当前文档：回头数秒后建筑可能重排，采用滚动视觉范围；尚不能确认此前 Genie 3 宣称的数分钟一致性，不继承旧结论。",
+      "as_of": "2026-12-05"
     },
     {
       "m": "genie",
@@ -17113,10 +17247,13 @@
     {
       "m": "lyria",
       "c": "s-m-multilang",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "3.5",
-      "as_of": "2026-09-10",
-      "note": "文档里没有语言清单，也没有多语种的说法。⚠️ 它的限制一节写得很细（SynthID 水印、艺人嗓音与受版权歌词被挡、单轮不可迭代编辑、结果不确定），**但那和语言无关** —— 别把「限制写得细」当成「能力写得全」。"
+      "src": "gemini-music",
+      "quote": "Lyria 3.5 generates lyrics in the language of your prompt.",
+      "note": "按提示语言生成歌词，并调整演唱风格和发音；官方提供法语示例，未据此编造支持语言总数。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "mm-music",
@@ -17990,6 +18127,124 @@
       "verified_for": "1.1",
       "as_of": "2026-12-05",
       "note": "尚未取得当前型号在这一项的直接证据。"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-t2i",
+      "state": "yes",
+      "verified_for": "V8.2",
+      "src": "review-mj-version",
+      "quote": "The current default Midjourney version is V8.2.",
+      "note": "当前默认 V8.2，通过 Imagine bar 输入提示词生成。",
+      "as_of": "2026-12-05",
+      "via": "native"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-i2i",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-edit",
+      "quote": "Make changes to an existing image using written instructions.",
+      "note": "由兼容 V8.1/V8.2 的 Edit Model 接收已有图像，不沿用旧 V7 的编辑实现。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-edit",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-edit",
+      "quote": "Make changes to an existing image using written instructions.",
+      "note": "Edit Model 按文字指令修改已有图像。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-inpaint",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-edit",
+      "quote": "change specific areas of an image (inpainting)",
+      "note": "通过 Editor 与 Edit Model 擦除选区后重绘；属于编辑支线。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-outpaint",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-edit",
+      "quote": "expand its canvas beyond the original frame (outpainting)",
+      "note": "通过 Edit Model 扩展画布；不沿用 V7 借 V6.1 处理的旧说明。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-multiref",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-edit",
+      "quote": "Generate new images using up to 4 reference images",
+      "note": "Edit Model 最多 4 张参考图，替代原 Omni Reference / Character Reference。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-styleref",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-edit",
+      "quote": "You can use Moodboards, Personalization, and Style References to help guide the new look.",
+      "note": "Edit Model 可配合风格参考与 Moodboards；不表示所有旧版参数仍兼容。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-canvas",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-editor",
+      "quote": "move your image around the canvas",
+      "note": "Editor 提供画布移动、缩放、旋转和比例调整；编辑由 Edit Model 完成。",
+      "as_of": "2026-12-05",
+      "via": "separate-task",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-multiturn",
+      "state": "yes",
+      "verified_for": "Edit Model（V8.1/V8.2）",
+      "src": "review-mj-editor",
+      "quote": "From here you can keep editing",
+      "note": "可在 Editor 继续编辑当前结果；这里记录交互式连续编辑，不声称 API 自动保存聊天历史。",
+      "as_of": "2026-12-05",
+      "via": "separate-task",
+      "sibling": "Edit Model（V8.1/V8.2）"
+    },
+    {
+      "m": "midjourney",
+      "c": "i-upscale",
+      "state": "yes",
+      "verified_for": "V8.2",
+      "src": "review-mj-version",
+      "quote": "Upscalers",
+      "note": "V8.1/V8.2 兼容表确认 SD 图像可放大；原生 HD 为 2048px，不标为 4K。",
+      "as_of": "2026-12-05",
+      "via": "separate-task"
     }
   ],
   "$aliases_why": "各家给同一个能力起不同的名字。**Kling 管角色参考叫 Element，我按 Character Reference 去找，找不到就标了「官方没说」—— 假阴性。** 采集时必须用整组别名去匹配，不能只用我们自己的叫法。这是原方案 §36 Entity Resolution 在能力维度上的对应物。\n\n`alias_bit_us` 标在**真把我们坑过的那一项**上（角色参考）。别名多不等于叫法分歧大：「首尾帧」也有 8 条别名，但全是 start/end frame 的描述性变体，谁都猜得到；而 Element / Ingredients / cameo 是厂商自造词，**不知道就永远搜不到**。选例子要选后者，靠数别名条数是挑不出来的 —— 所以标在数据里，不用启发式猜。",
@@ -19295,6 +19550,38 @@
       "quote": "Use gpt-live-1.1 in your API requests.",
       "as_of": "2026-12-05",
       "note": "Live 会话模型；按时长计费，后端调用独立计费。"
+    },
+    {
+      "p": "google-ai",
+      "m": "veo",
+      "listed": "veo-3.1-generate-preview / fast / lite preview",
+      "status": "gone",
+      "src": "google-video-docs",
+      "quote": "has been shut down",
+      "match": "same",
+      "access_type": "api",
+      "region": "以官方支持地域为准",
+      "plan": "paid",
+      "valid_from": "unknown",
+      "valid_to": "2026-10-22",
+      "as_of": "2026-12-05",
+      "note": "仅 Gemini API Preview 入口已关闭，正式云平台型号另列。"
+    },
+    {
+      "p": "vertex",
+      "m": "veo",
+      "listed": "veo-3.1-generate-001 / veo-3.1-fast-generate-001",
+      "status": "available",
+      "src": "review-veo-ga",
+      "quote": "veo-3.1-generate-001",
+      "match": "same",
+      "access_type": "api",
+      "region": "以官方支持地域为准",
+      "plan": "paid",
+      "valid_from": "unknown",
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "官方云平台当前仍列 GA；generate 与 fast 的参考/输出分辨率能力不完全一致。"
     }
   ],
   "$availability": "§9.3 明确要求「✓ 不能只是布尔值」。这里每格带：上架的**具体版本名**、状态、原文引用、来源。**最有用的一列是 match** —— 平台上架的常常不是当前主力版本（Replicate 上是 Hailuo 2.3 与初代 ltx-video，APIYI 上是 Seedance 2.0）。只答「有没有」会让人以为能用上当前版本的能力，那是错的。另外两类要标出来：coming-soon（还不能用）与上游已停服（平台还挂着不代表还能用多久）。\n\n补齐 §9.3 要求的五个字段。**能从平台属性推出来的才推**（access_type 由 platform.kind2、region 由 platform.region），**推不出来的一律 unknown，不许猜** —— plan / valid_from / valid_to 三项目前全是 unknown，那是事实不是遗漏。",
@@ -20549,22 +20836,22 @@
       "id": "midjourney-V6-这一代起大幅改善提示词跟随",
       "m": "midjourney",
       "version": "V6",
-      "date": "2023-12-21",
+      "date": "2023-12-20",
       "added": "这一代起大幅改善提示词跟随",
-      "src": "wiki-midjourney",
-      "quote": "V6 December 21, 2023",
-      "note": "日期取「公开可查到它的第一天」（官方公告日），不是内部完成日 —— 演化树只用来看先后，月内误差在图上看不出来。负责人 2026-08-11 定的口径。",
+      "src": "review-mj-version",
+      "quote": "V6 was released on December 20, 2023",
+      "note": "2026-12-05 依据官方版本页修正发布日期；原记录日期多了一天。",
       "cap_skip": "效果或速度的改善，能力轴上没有对应项（轴记的是「能不能做」，不是「做得多好」）"
     },
     {
       "id": "midjourney-V6.1-画质与细节一致性迭代",
       "m": "midjourney",
       "version": "V6.1",
-      "date": "2024-07-31",
+      "date": "2024-07-30",
       "added": "画质与细节一致性迭代",
-      "src": "wiki-midjourney",
-      "quote": "V6.1 July 31, 2024",
-      "note": "日期取「公开可查到它的第一天」（官方公告日），不是内部完成日 —— 演化树只用来看先后，月内误差在图上看不出来。负责人 2026-08-11 定的口径。",
+      "src": "review-mj-version",
+      "quote": "V6.1 was released on July 30, 2024",
+      "note": "2026-12-05 依据官方版本页修正发布日期；原记录日期多了一天。",
       "parent": "midjourney-V6-这一代起大幅改善提示词跟随",
       "cap_skip": "效果或速度的改善，能力轴上没有对应项（轴记的是「能不能做」，不是「做得多好」）"
     },
@@ -20572,11 +20859,11 @@
       "id": "midjourney-V7-Draft Mode 与 Omni Reference",
       "m": "midjourney",
       "version": "V7",
-      "date": "2025-04-04",
+      "date": "2025-04-03",
       "added": "Draft Mode 与 Omni Reference",
-      "src": "wiki-midjourney",
-      "quote": "V7 April 4, 2025",
-      "note": "日期取「公开可查到它的第一天」（官方公告日），不是内部完成日 —— 演化树只用来看先后，月内误差在图上看不出来。负责人 2026-08-11 定的口径。",
+      "src": "review-mj-version",
+      "quote": "V7 was released on April 3, 2025",
+      "note": "2026-12-05 依据官方版本页修正发布日期；原记录日期多了一天。",
       "parent": "midjourney-V6.1-画质与细节一致性迭代",
       "cap": "i-multiref"
     },
@@ -25240,11 +25527,11 @@
       "id": "meshy-7.5-review20261205",
       "m": "meshy",
       "version": "7.5",
-      "date": "2026-12-04",
-      "src": "meshy-changelog",
-      "quote": "Added Meshy 7.5",
+      "date": "2026-11-24",
+      "src": "review-meshy-launch",
+      "quote": "Meshy 7.5 began rolling out on November 24, 2026",
       "added": "基础高模与多视图质量更新，新增低模附加输出和多图 4K 几何。",
-      "note": "latest 已切换；基础价格不变，低模附加输出另收费。",
+      "note": "11-24 网页端开始推出，11-27 全量；API 于 12-04 加入。上一轮把 API 上线日当作整个版本发布日期，现按官方公告修正。",
       "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
     },
     {
@@ -25290,6 +25577,41 @@
       "added": "改善多语发音、口音一致性与转写；支持后端委派。",
       "note": "12-05 补录，发布日为 11-19。",
       "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
+    },
+    {
+      "id": "midjourney-V8.1-followup20261205",
+      "m": "midjourney",
+      "version": "V8.1",
+      "date": "2026-04-14",
+      "src": "review-mj-version",
+      "quote": "V8.1 released on April 14, 2026",
+      "added": "原生 2K 与更快生成；6 月 10 日至 7 月 23 日为默认。",
+      "note": "发布日与成为默认的日期分开。",
+      "cap_skip": "本轮补核官方版本与功能，不把今天的核验当作功能首次发布。",
+      "parent": "midjourney-V8 Alpha-出图快约 5 倍 + 原生 2K（--hd）"
+    },
+    {
+      "id": "midjourney-V8.2-followup20261205",
+      "m": "midjourney",
+      "version": "V8.2",
+      "date": "2026-07-24",
+      "src": "review-mj-version",
+      "quote": "V8.2 released as the default version on July 24, 2026.",
+      "added": "改进审美、画质与个性化，接入 Edit Model。",
+      "note": "12-05 补核；不是今天发布。",
+      "cap_skip": "本轮补核官方版本与功能，不把今天的核验当作功能首次发布。",
+      "parent": "midjourney-V8.1-followup20261205"
+    },
+    {
+      "id": "pixverse-V6-Max-followup20261205",
+      "m": "pixverse",
+      "version": "V6 Max",
+      "date": "2026-10-22",
+      "src": "review-pixverse-log",
+      "quote": "2026-10-22 | Added V6-max support for Text-to-Video and Image-to-Video.",
+      "added": "新增文生与图生 Max 档位。",
+      "note": "按当前能力表为独立档位；不继承 V6 的首尾帧、参考和延长能力。",
+      "cap_skip": "本轮补核官方版本与功能，不把今天的核验当作功能首次发布。"
     }
   ],
   "$versions": "版本谱系（演进图的数据）。**演进的主体是模型，不是能力。**\n\n原来那张演进图每行是一项能力、横轴是「我们能证明的最早时间」、粗细是几家支持。\n读者看完只得到「动作复刻 2025-12 出现、6/9 支持」—— 那是一次数据库查询的可视化，不涨知识。\n而且它得靠图注免责（「不是业界首次出现」）：**一张需要图注免责的图，说明它量错了东西。**\n\n这份数据画的是**厂商自己发布的版本和日期**，所以不需要免责。每条必须回答：\n**这一代新增了什么。** 只有版本号没有 added 的节点没有价值，不收。\n\n两个最好的来源，都不是「新闻」：\n  · **官方 Hugging Face 组织** —— 模型名本身就编码了能力与代际\n    （Wan2.1-FLF2V＝首尾帧、Wan2.2-S2V＝语音驱动、LTX 的 IC-LoRA-Ingredients＝角色参考），\n    发布时间由 HF API 给出，比任何新闻稿都准。\n  · **官方 API 更新日志** —— 可灵那份 31k 字符里有 170 条带日期的条目。\n\n覆盖不全是事实：万相和可灵能画出完整谱系，Runway/Vidu/Seedance 只有近期几个点，\nVeo/Sora/海螺/LTX 还没有。**图上要标出哪几条线是完整的、哪几条只是片段** ——\n画一条只有两个点的线却不说明，读者会以为这家两年只更新过两次。\n\n`cap` 把版本节点挂到能力 id 上，图上「点一项能力，看各家谁先谁后」靠它。\n**对不上的一律留空并写明理由（cap_skip），不硬凑** —— 硬凑一个 id，纵向那一刀就切错了。\n典型：Wan 的 S2V 是「语音驱动」，不等于我们轴上的「对口型」，两件事不合并；\n「换代」节点本身也不是新增单项能力。\n\n`id` + `parent` 把平铺记录变成**真的树**。分叉是真实存在的：\nWan2.1 底座上同时长出 FLF2V（首尾帧）和 VACE（统一编辑）两个变体，\nWan2.2 是换代接在 2.1 后面，Animate-2 又接在 Animate 后面。\n\n**没有父节点的就让它当根，不许为了让树好看硬接一条边** ——\nRunway 的 Aleph 是编辑线，不是 Gen 的后代，它自己是一棵树。\n\n⚠️ **日期必须取 HF 的 `createdAt`，不能取 `lastModified`。**\n第一版取错了字段，把「最后修改」当成了发布日期：Wan2.2 记成 2025-08-07（实际 2025-07-18）、\nAnimate 记成 2025-11-05（实际 2025-09-11）——**差了两个月**。\n仓库发布后还会被反复更新，两个字段根本不是一回事。\n这类错最阴：日期看着合理、图也画得出来，但整条时间线是歪的。\n\n覆盖不足要**写在数据里**，不是靠图上一句话糊过去：\n模型的 `lineage_note` 解释为什么它的节点少（太新 / 官方记录只回溯到某时）。\n校验 R58 强制：**核心模型少于 3 个节点却没写理由，就是错**。\n「我们没采到」和「它本来就没有」是两回事，读者有权知道是哪一种。",

@@ -1,8 +1,36 @@
 {
  "at": "2026-12-05",
  "label": "快讯",
- "more": 10,
+ "more": 12,
  "items": [
+  {
+   "id": "midjourney-verified-followup20261205",
+   "date": "2026-12-05",
+   "until": "2026-12-12",
+   "headline": "Midjourney 从待核补齐到 V8.2",
+   "auto": true,
+   "why": "官方帮助文档已可读取；同时修正 V6/V6.1/V7 的历史发布日期。",
+   "domain": "image",
+   "src": {
+    "name": "Midjourney · 版本与兼容表",
+    "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+    "tier": "official"
+   }
+  },
+  {
+   "id": "pixverse-docs-max-followup20261205",
+   "date": "2026-12-05",
+   "until": "2026-12-12",
+   "headline": "PixVerse 文档换址，补记 V6 Max 档位差异",
+   "auto": true,
+   "why": "Max 并不覆盖 V6 的全部功能，不能把旧结论自动转给更长的版本名。",
+   "domain": "video",
+   "src": {
+    "name": "PixVerse · 官方能力矩阵",
+    "url": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
+    "tier": "official"
+   }
+  },
   {
    "id": "minimax-text-m4-refresh20261205",
    "date": "2026-12-05",
@@ -14,34 +42,6 @@
    "src": {
     "name": "MiniMax · M4 模型与调用指南",
     "url": "https://platform.minimax.io/docs/guides/text-generation",
-    "tier": "official"
-   }
-  },
-  {
-   "id": "flux-31-refresh20261205",
-   "date": "2026-12-05",
-   "until": "2026-12-12",
-   "headline": "FLUX 3.1 Image：4K 编辑与原生蒙版",
-   "auto": true,
-   "why": "官方 12-03 发布。能否保留未修改区域与可编辑尺寸，会直接影响图像工作流选择。",
-   "domain": "image",
-   "src": {
-    "name": "Black Forest Labs · 发布说明",
-    "url": "https://docs.bfl.ai/release-notes",
-    "tier": "official"
-   }
-  },
-  {
-   "id": "meshy-75-refresh20261205",
-   "date": "2026-12-05",
-   "until": "2026-12-12",
-   "headline": "Meshy 7.5 成为默认，增加低模与多图 4K",
-   "auto": true,
-   "why": "官方 12-04 发布。要固定旧结果需明确指定 7.1；更大的网格不代表绑定接口面数上限同步放宽。",
-   "domain": "threed",
-   "src": {
-    "name": "Meshy · API 更新日志",
-    "url": "https://docs.meshy.ai/en/api/changelog",
     "tier": "official"
    }
   }

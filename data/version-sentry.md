@@ -1,6 +1,6 @@
 # 版本哨兵 · 2026-12-05
 
-扫 140 个模型：**有更新的一代 0** · 口径存疑 0 · 牌子摘了 31 · 比不了 54
+扫 140 个模型：**有更新的一代 0** · 口径存疑 0 · 牌子摘了 31 · 比不了 53
 
 > 这份只回答一件事：**一格署的那个源上，今天有没有出现比我们记的更新的版本号？**
 > 报出来的不是「世界变了」，是「**我们抓到了但没写回**」—— 这两件事的严重程度不一样。
@@ -28,13 +28,13 @@
 - **LivePortrait**（liveportrait）记的是 `1.0`，`hf-liveportrait`（2026-12-05）上没有这个号
 - **MAGI**（magi）记的是 `2 Preview`，`hf-magi`（2026-12-05）上没有这个号
 - **MatterGen**（mattergen）记的是 `1`，`sci-mattergen-gh`（2026-11-07）上没有这个号
+- **Midjourney**（midjourney）记的是 `V8.2`，`review-mj-version`（2026-12-05T06:11:13.535Z）上没有这个号
 - **MiniMax H3 Image**（minimax-image）记的是 `H3-Image`，`review-minimax-h3-image`（2026-12-05）上没有这个号
 - **MiniMax Speech**（mm-speech）记的是 `speech-2.8-hd`，`minimax-api-overview`（2026-12-05）上没有这个号
 - **MuseTalk**（musetalk）记的是 `1.0`，`hf-musetalk`（2026-12-05）上没有这个号
 - **NeuralGCM**（neuralgcm）记的是 `1`，`sci-neuralgcm-gh`（2026-11-07）上没有这个号
 - **GPT TTS**（openai-tts）记的是 `GPT-4o mini TTS`，`openai-tts`（2026-12-05）上没有这个号
 - **OpenVLA**（openvla）记的是 `7B`，`openvla-gh`（2026-11-07）上没有这个号
-- **PixVerse**（pixverse）记的是 `V6`，`pixverse-v6`（2026-10-10）上没有这个号
 - **Qwen Omni**（qwen-omni）记的是 `3.5-omni-plus`，`bailian-websearch`（2026-12-05）上没有这个号
 - **Qwen3-ASR**（qwen3-asr）记的是 `1.7B`，`hf-qwen3-asr`（2026-11-07）上没有这个号
 - **Rodin**（rodin）记的是 `Gen-2.5`，`rodin-api-docs`（2026-12-05）上没有这个号
@@ -44,7 +44,7 @@
 - **SPAR3D**（spar3d）记的是 `Stable Point Aware 3D`，`stability-spar3d`（2026-12-05）上没有这个号
 - **Meta V-JEPA**（vjepa）记的是 `V-JEPA 2`，`vjepa2-blog`（2026-11-12）上没有这个号
 
-## 比不了（54）
+## 比不了（53）
 
 > **比不了不等于没问题**，只等于这支脚本够不着。列出来是为了不假装全站都盯住了。
 
@@ -65,7 +65,6 @@
 - hunyuan-image —— hf-lineage 都没有可比对的正文（没快照，或只有 json/atom 的 items）
 - sd —— 没署 version_src，这家也没有标 good_for: version 的源
 - kolors —— 版本串「待核」里没有数字，比不了
-- midjourney —— 版本串「待核」里没有数字，比不了
 - hidream —— 没署 version_src，这家也没有标 good_for: version 的源
 - ernie-image —— 没署 version_src，这家也没有标 good_for: version 的源
 - ovis-image —— 没署 version_src，这家也没有标 good_for: version 的源

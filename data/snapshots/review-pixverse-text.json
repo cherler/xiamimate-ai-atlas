@@ -1,0 +1,15 @@
+{
+  "url": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+  "kind": "html",
+  "fetched_at": "2026-12-05T06:06:55.946Z",
+  "capture_method": "official_web_text",
+  "text": "Copy Page PixVerse Platform Docs * Get Started * Billing and Usage * Quick Start * Contact Us * Privacy and Data Protection * Model Capability Map * What Is PixVerse AI? * API * Preparation * Start Here * Concurrency Rules * Query Task Status * Error Codes * Error Details * FAQ * Webhook Callbacks * Upload Image * Upload Media (Video and Audio) * Verify Uploaded Audio * Get Effect Template List * Get TTS Speaker List * Get Restyle Effect List * Query Task Status * Get Account Balance * Usage Deduction Query * Create Custom Voice * Delete Custom Voice * Core Capabilities * Text-to-Video POST * Image-to-Video and Video Templates POST * First and Last Frame Video POST * Reference-to-Video (Fusion)POST * Multi-Transition Video POST * Video Extend POST * Video Expand POST * Image Template Generation POST * Get Image Generation Result GET * Solutions * Video Upscale * Video Restyle * Lipsync * Image Avatar * Select Video Mask * Sound Effect * Subject Replacement (Swap) * Motion Control (Mimic) * One-click Real Estate Video * One-click VibeMV * Pricing * PixVerse API Pricing * Changelog * Changelog # Text-to-Video POST /openapi/v2/video/text/generate Generate a video from a text prompt. ## Request Header Params Generate Code ### * * * Body Params application/json Required Generate Code ### * * * Examples ## Responses 🟢200 OK application/json Request processed. ErrCode=0 indicates business success; a nonzero ErrCode indicates failure, even with HTTP 200. Body application/json Generate Code ### * * * Request Example Shell [Input]Minimal request (replace resource IDs)[Input]Complete scenario (replace resource IDs)[Input]Complete scenario (replace resource IDs) `curl --location 'https://app-api.pixverse.ai/openapi/v2/video/text/generate' \\ --header 'API-KEY: your-api-key' \\ --header 'Ai-trace-id: 550e8400-e29b-41d4-a716-446655440000' \\ --header 'Content-Type: application/json' \\ --data '{ \"model\": \"v6-max\", \"prompt\": \"A blue glass marble rolls across a clean white table\", \"duration\": 1, \"quality\": \"360p\", \"aspect_ratio\": \"1:1\" }'` Response Example [Input]Illustrative accepted task; poll to completion `{ \"ErrCode\": 0, \"ErrMsg\": \"Success\", \"Resp\": { \"video_id\": 123456789, \"credits\": 10 } }` Previous Delete Custom VoiceNext Image-to-Video and Video Templates",
+  "items": [],
+  "truncated": false,
+  "coverage": {
+    "captured_lines": 127,
+    "total_lines": 127
+  },
+  "resolved_url": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+  "digest": "66fd02b8f11157fc"
+}
