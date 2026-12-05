@@ -10,7 +10,9 @@
     if (window.frameElement?.classList.contains("home-album") && new URLSearchParams(location.search).get("view") === "home")
       document.documentElement.classList.add("in-site");
   </script>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/brand/favicon-32.png?v=brand-20261205" type="image/png" sizes="32x32">
+  <link rel="icon" href="./favicon.svg?v=brand-20261205" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png?v=brand-20261205" sizes="180x180">
   <link rel="preload" as="image" href="./model-rivals/deepseek.webp">
   <link rel="stylesheet" href="./model-giants/album.css">
   <script defer src="./model-giants/catalog.js"></script>
@@ -20,7 +22,7 @@
 <body>
   <header class="mast">
     <div class="mast-inner">
-      <span class="brand"><img src="./favicon.svg" width="29" height="29" alt="">虾米看 AI</span>
+      <span class="brand"><img src="./assets/brand/mark-on-dark.svg?v=brand-20261205" width="34" height="34" alt="">虾米看 AI</span>
       <span class="imprint-type">模型拟化卡牌</span>
       <a class="view-link" id="view-link" href="#collection"><span class="squares" aria-hidden="true"></span><span id="view-label">整套卡牌</span></a>
       <a class="library-link" id="library-link" href="./#atlas-library" hidden>资料 Atlas <span aria-hidden="true">↓</span></a>

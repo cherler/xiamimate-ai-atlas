@@ -37,7 +37,14 @@ export const metadata: Metadata = {
    * 「谁和谁有关系」，看不出是谁家的。首页用 default，与姊妹站同格式。
    */
   title: { default: BRAND.tab, template: `%s｜${BRAND.short}` },
-  icons: { icon: BRAND.icon, shortcut: BRAND.icon, apple: BRAND.icon },
+  icons: {
+    icon: [
+      { url: BRAND.icon32, type: "image/png", sizes: "32x32" },
+      { url: BRAND.icon, type: "image/svg+xml", sizes: "any" },
+    ],
+    shortcut: BRAND.icon32,
+    apple: { url: BRAND.touchIcon, type: "image/png", sizes: "180x180" },
+  },
   description: DESC,
   openGraph: {
     title: "9 个 AI 视频模型 × 11 项能力，谁能做什么",

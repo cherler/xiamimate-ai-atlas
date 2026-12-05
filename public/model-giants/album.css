@@ -147,7 +147,7 @@ h1 { font-family: var(--serif); font-size: clamp(42px, 4.9vw, 72px); line-height
 }
 @media (max-width: 680px) {
   .mast-inner, main { width: min(calc(100% - 28px), 590px); }
-  .mast-inner { min-height: 50px; gap: 12px; }.brand { font-size: 14px; }.brand img { width: 23px; height: 23px; }
+  .mast-inner { min-height: 50px; gap: 12px; }.brand { font-size: 14px; }.brand img { width: 28px; height: 28px; }
   .imprint-type { padding-left: 10px; font-size: 11px; }.view-link { gap: 6px; font-size: 12px; }
   .exhibit { display: flex; flex-direction: column; gap: 0; padding: 18px 0 22px; align-items: stretch; }
   .intro { display: contents; }.intro h1 { order: 0; font-size: clamp(30px,7.6vw,40px); }
