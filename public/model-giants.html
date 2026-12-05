@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14252b">
+  <meta name="description" content="虾米看 AI 的模型巨像卡册。选一家公司的模型版本，翻开它的巨物原画和模型概况。">
+  <title>模型巨像 · 虾米看 AI</title>
+  <script>
+    if (window.frameElement?.classList.contains("home-album") && new URLSearchParams(location.search).get("view") === "home")
+      document.documentElement.classList.add("in-site");
+  </script>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="./model-rivals/deepseek.webp">
+  <link rel="stylesheet" href="./model-giants/album.css">
+  <script defer src="./model-giants/catalog.js"></script>
+  <script defer src="./model-giants/motion.js"></script>
+  <script defer src="./model-giants/album.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <span class="brand"><img src="./favicon.svg" width="29" height="29" alt="">虾米看 AI</span>
+      <span class="imprint-type">模型拟化卡牌</span>
+      <a class="view-link" id="view-link" href="#collection"><span class="squares" aria-hidden="true"></span><span id="view-label">整套卡牌</span></a>
+      <a class="library-link" id="library-link" href="./#atlas-library" hidden>资料 Atlas <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="exhibit" id="exhibit" aria-label="巨像展台">
+      <div class="intro">
+        <h1>模型巨像</h1>
+        <div class="edition-set">
+          <h2 id="edition-company">深度求索</h2>
+          <nav class="editions" id="editions" aria-label="选择模型版本"></nav>
+        </div>
+        <div class="actions">
+          <button class="action flip" id="flip" type="button"><span class="flip-mark" aria-hidden="true"></span><span id="flip-label">翻看概况</span></button>
+          <a class="action save" id="save" href="./model-giants/cards/deepseek-front.jpg" download="DeepSeek V4.1-Flash-1017-卡面.jpg"><span aria-hidden="true">↓</span><span id="save-label">保存卡面</span></a>
+          <button class="action motion" id="motion" type="button" aria-label="暂停卡面动效" title="暂停卡面动效" hidden><span aria-hidden="true"></span></button>
+        </div>
+        <a class="source-link" id="source" target="_blank" rel="noopener noreferrer" hidden>官方模型资料 ↗</a>
+      </div>
+      <div class="stage" id="stage" role="group" aria-label="当前巨像，左右方向键可切换"></div>
+      <nav class="selector" id="selector" aria-label="选择模型公司"></nav>
+    </section>
+    <section class="collection" id="collection" aria-labelledby="collection-title" hidden>
+      <h1 id="collection-title" tabindex="-1">整套卡牌</h1>
+      <div class="wall" id="wall"></div>
+    </section>
+    <p class="sr-only" id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <noscript>
+      <style>.exhibit,.view-link{display:none}</style>
+      <section class="collection"><h1>模型巨像</h1><div class="wall fallback">
+        <a href="./model-giants/cards/deepseek-back.jpg"><img src="./model-giants/cards/deepseek-front.jpg" alt="DeepSeek V4.1-Flash-1017，打开模型概况"></a>
+        <a href="./model-giants/cards/deepseek-r1-back.jpg"><img src="./model-giants/cards/deepseek-r1-front.jpg" alt="DeepSeek-R1，打开模型概况"></a>
+        <a href="./model-giants/cards/gpt-back.jpg"><img src="./model-giants/cards/gpt-front.jpg" alt="GPT-6.2 Astra，打开模型概况"></a>
+        <a href="./model-giants/cards/gpt-4o-back.jpg"><img src="./model-giants/cards/gpt-4o-front.jpg" alt="GPT-4o，打开模型概况"></a>
+        <a href="./model-giants/cards/gemini-back.jpg"><img src="./model-giants/cards/gemini-front.jpg" alt="Gemini 4 Carbon，打开模型概况"></a>
+        <a href="./model-giants/cards/gemini-25-flash-back.jpg"><img src="./model-giants/cards/gemini-25-flash-front.jpg" alt="Gemini 2.5 Flash，打开模型概况"></a>
+        <a href="./model-giants/cards/claude-back.jpg"><img src="./model-giants/cards/claude-front.jpg" alt="Claude Opus 5.5，打开模型概况"></a>
+        <a href="./model-giants/cards/claude-35-sonnet-back.jpg"><img src="./model-giants/cards/claude-35-sonnet-front.jpg" alt="Claude 3.5 Sonnet，打开模型概况"></a>
+        <a href="./model-giants/cards/kimi-back.jpg"><img src="./model-giants/cards/kimi-front.jpg" alt="Kimi K3.1 Pro，打开模型概况"></a>
+        <a href="./model-giants/cards/kimi-k2-5-back.jpg"><img src="./model-giants/cards/kimi-k2-5-front.jpg" alt="Kimi K2.5，打开模型概况"></a>
+        <a href="./model-giants/cards/qwen-back.jpg"><img src="./model-giants/cards/qwen-front.jpg" alt="Qwen4-35B-A3B，打开模型概况"></a>
+        <a href="./model-giants/cards/qwen25-coder-back.jpg"><img src="./model-giants/cards/qwen25-coder-front.jpg" alt="Qwen2.5-Coder-32B-Instruct，打开模型概况"></a>
+      </div></section>
+    </noscript>
+  </main>
+</body>
+</html>

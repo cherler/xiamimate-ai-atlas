@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>模型巨像 · 虾米看 AI</title>
+  <script>
+    const earlier = new Map([
+      ["pattern", "gpt"], ["documents", "gemini"], ["terminal", "claude"], ["code", "claude"],
+      ["archive", "deepseek"], ["app", "deepseek"], ["gallery", "collection"]
+    ]);
+    const target = earlier.get(location.hash.slice(1)) || "deepseek";
+    location.replace("./model-giants.html#" + target);
+  </script>
+</head>
+<body><a href="./model-giants.html">打开模型巨像卡册</a></body>
+</html>

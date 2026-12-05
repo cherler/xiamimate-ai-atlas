@@ -47,23 +47,27 @@ type FlashItem = {
   src?: { url: string; name: string; tier: string };
 };
 
+const items = (alerts.items ?? []) as FlashItem[];
+const sig = items.map((a) => a.id).join("|");
+
+// The homepage places this banner inside the library. Delegate to the document
+// so moving between the homepage and an Atlas page can replace the banner.
+export function FlashBehavior() {
+  if (!items.length) return null;
+  return <script dangerouslySetInnerHTML={{ __html:
+    `(function(){try{document.documentElement.classList.toggle('flash-closed',localStorage.getItem('atlas:flash:closed')===${JSON.stringify(sig)});}catch(e){}` +
+    `document.addEventListener('click',function(e){var t=e.target.closest?.('#flashbar button[data-flash]');if(!t)return;` +
+    `var on=t.dataset.flash==='close';document.documentElement.classList.toggle('flash-closed',on);` +
+    `try{on?localStorage.setItem('atlas:flash:closed',t.closest('#flashbar').dataset.sig):localStorage.removeItem('atlas:flash:closed');}catch(e){}});})();`
+  }} />;
+}
+
 export default function Flash() {
-  const items = (alerts.items ?? []) as FlashItem[];
   const more = (alerts as { more?: number }).more ?? 0;
   if (!items.length) return null;
   const label = alerts.label ?? "快讯";
-  const sig = items.map((a) => a.id).join("|");
 
   return (
-    <>
-      <script
-        dangerouslySetInnerHTML={{
-          __html:
-            `(function(){try{var s=${JSON.stringify(sig)};` +
-            `if(localStorage.getItem('atlas:flash:closed')===s)` +
-            `document.documentElement.classList.add('flash-closed');}catch(e){}})();`,
-        }}
-      />
       <div id="flashbar" className="border-b border-rule bg-chip-warm/50" data-sig={sig}>
         {/* 收起后的那一条：只留标签、条数和一个展开按钮，一行高。 */}
         <div className="fl-min mx-auto max-w-[1240px] px-4 py-1.5 flex items-center gap-3">
@@ -135,17 +139,5 @@ export default function Flash() {
           </div>
         </div>
       </div>
-      <script
-        dangerouslySetInnerHTML={{
-          __html:
-            `(function(){var b=document.getElementById('flashbar');if(!b)return;` +
-            `b.addEventListener('click',function(e){var t=e.target.closest('[data-flash]');if(!t)return;` +
-            `var on=t.dataset.flash==='close';` +
-            `document.documentElement.classList.toggle('flash-closed',on);` +
-            `try{on?localStorage.setItem('atlas:flash:closed',b.dataset.sig)` +
-            `:localStorage.removeItem('atlas:flash:closed');}catch(err){}});})();`,
-        }}
-      />
-    </>
   );
 }

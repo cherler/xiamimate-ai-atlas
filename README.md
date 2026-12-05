@@ -1,10 +1,8 @@
-# 虾米看 AI · AI 能力地图
+# 虾米看 AI · 模型巨像与资料 Atlas
 
 > **使用许可：个人与其他获准的非商业用途可使用、修改和分享；商业使用需另行授权。** [许可证](LICENSE) · [中文说明、历史版本与第三方范围](LICENSING.md)
 
-**从具体任务出发，看清 AI 能做什么，以及依据在哪里。**
-
-把模型、能力、适用场景、版本与信息来源放在一张可以逐项查看的地图上。无论你在选工具、做产品，还是跟进技术变化，都可以沿着能力找到原始依据。
+首页先展示模型巨像卡册。选择公司和版本，点卡面翻看模型概况，也可以保存正反面。往下是资料 Atlas，按方向查模型能力、适用场景和官方依据。
 
 [在线浏览](https://cherler.github.io/xiamimate-ai-atlas/) · [视频演示](https://cherler.github.io/xiamimate-ai-atlas/promo/) · [更新记录](https://cherler.github.io/xiamimate-ai-atlas/changes/) · [文档导航](docs/README.md)
 

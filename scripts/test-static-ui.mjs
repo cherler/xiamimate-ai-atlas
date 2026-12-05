@@ -7,7 +7,7 @@ import { chromium } from "playwright";
 import { BASE_PATH, REPOSITORY, STANDALONE, stripBasePath } from "../site.config.mjs";
 
 const root = resolve("out");
-const mime = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".txt": "text/plain", ".xml": "application/xml", ".woff2": "font/woff2" };
+const mime = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".txt": "text/plain", ".xml": "application/xml", ".woff2": "font/woff2" };
 const server = createServer((req, res) => {
   const pathname = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
   if (BASE_PATH && pathname !== BASE_PATH && pathname !== `${BASE_PATH}.txt` && !pathname.startsWith(`${BASE_PATH}/`)) {
@@ -43,7 +43,7 @@ try {
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: 900 });
     for (const [path, expected] of [
-      ["/", "先选一个方向"], ["/video/", "AI 视频"], ["/image/", "AI 图像"],
+      ["/", "资料 Atlas"], ["/video/", "AI 视频"], ["/image/", "AI 图像"],
       ["/text/", "AI 文本"], ["/sound/", "AI 声音"], ["/threed/", "AI 3D"],
       ["/avatar/", "AI 数字人"], ["/embodied/", "具身"], ["/world/", "世界"],
       ["/science/", "科学"], ["/model/wan/", "阿里巴巴"],
@@ -53,6 +53,38 @@ try {
       assert.equal(response.status(), 200, path);
       assert((await page.locator("main").innerText()).includes(expected), `${path}: wrong page content`);
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${path}: horizontal overflow at ${width}px`);
+      if (path === "/") {
+        const album = page.frameLocator("iframe.home-album");
+        await album.locator(".piece[data-slot=current][data-face=front]").waitFor();
+        assert((await page.locator("iframe.home-album").boundingBox()).y < 100, "Album must lead the homepage");
+        await album.locator("#selector [data-family=kimi]").click();
+        await album.locator("#editions [data-card=kimi-k2-5]").click();
+        await album.locator("#flip").click();
+        await album.locator('.piece[data-card="kimi-k2-5"][data-face=back]').waitFor();
+        assert((await album.locator(".piece[data-slot=current] .back").innerText()).includes("用法举例"));
+        await album.locator("#view-link").click();
+        assert.equal(await album.locator("#wall .wall-card").count(), 12);
+        await album.locator("#wall .wall-card").last().click();
+        await album.locator('.piece[data-card="qwen25-coder"][data-slot=current]').waitFor();
+        await album.locator("#library-link").click();
+        await page.waitForURL(url => url.hash === "#atlas-library");
+        assert(await page.locator("[data-domain-card]").count() >= 9);
+        await page.locator('a[href="#model-giants"]').click();
+        await page.waitForFunction(() => location.hash === "#model-giants" && scrollY < 10);
+        const volume = page.locator("[data-domain-card]").first();
+        const volumeUrl = await volume.getAttribute("href");
+        await volume.click();
+        await page.waitForURL(url => url.pathname === volumeUrl);
+        await page.locator("nav[data-nav=global] button[aria-haspopup=menu]").click();
+        await page.getByRole("menuitem", { name: /首页.*模型巨像/ }).click();
+        await album.locator(".piece[data-slot=current]").waitFor();
+        const banner = page.locator("#flashbar");
+        if (await banner.count()) {
+          await banner.getByRole("button", { name: "收起快讯" }).click();
+          await banner.getByRole("button", { name: "展开" }).click();
+          assert(await banner.getByRole("button", { name: "收起快讯" }).isVisible());
+        }
+      }
     }
     const all = await page.locator("main article").count();
     const filter = page.getByRole("group", { name: "按方向筛选变化" }).getByRole("button", { name: /^AI 视频 / });

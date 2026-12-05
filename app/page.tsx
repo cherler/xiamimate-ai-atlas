@@ -2,56 +2,31 @@ import { sitePath } from "@/site.config.mjs";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { atlas, domainModels, tracksOf } from "@/lib/atlas";
+import { BRAND } from "@/lib/brand";
 import Share from "@/components/Share";
 
-/**
- * `/atlas` 根路径 = **方向选择页**。
- *
- * 每个方向都带自己的前缀（`/atlas/video`、`/atlas/image`），包括第一个 ——
- * 负责人 2026-08-11 定。**不让第一个方向霸占根路径**：那会让它看起来是「主体」、
- * 后来的都是附属品，加第三个方向时这个不对称立刻变成负担（根到底属于谁？）。
- *
- * 静态导出没有服务端重定向，所以这里不是跳转，是一页真正的入口 ——
- * 它顺带回答了一个之前没地方回答的问题：**这个站到底covers 几个方向、各自做到哪一步了。**
- */
+const title = "模型巨像 · " + BRAND.short;
+const description = "翻看不同公司、不同版本的 AI 模型巨像卡牌。资料 Atlas 收录各方向的能力、模型与官方来源。";
+const cover = sitePath("/model-giants/cover.jpg");
+
 export const metadata: Metadata = {
-  title: "AI 能力核验 —— 谁能做什么，每一格都带官方原文",
-  description: "按方向分卷：AI 视频、AI 图像。能力矩阵、演化谱系、公司关系、应用路线，每条事实都带厂商官方来源与核验日期。",
+  title: { absolute: title },
+  description,
+  openGraph: {
+    title, description, url: sitePath("/"), siteName: BRAND.full, locale: "zh_CN", type: "website",
+    images: [{ url: cover, width: 1200, height: 675, alt: "DeepSeek、Kimi 与 Gemini 的巨像卡牌" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: [cover] },
 };
 
-export default function Pick() {
+export default function AtlasDirectory() {
   return (
-    <main data-page="home" className="max-w-[1000px] mx-auto px-6 py-12">
-      <header className="flex items-end gap-4 border-b-[2.5px] border-ink pb-3">
-        <h1 className="text-[38px] leading-[1.05] font-bold tracking-[-.01em]">
-          先选一个方向
-          <span className="block text-[15px] leading-[1.3] font-normal text-muted mt-2">
-            每个方向一套独立的能力轴 —— 硬并成一张表会把两边都讲错
-          </span>
-        </h1>
-        {/* 右上角，和其余各页同一个位置 —— 一个每页都在别处的按钮，等于每页都要重新找 */}
-        <div className="ml-auto whitespace-nowrap">
-          <Share og={sitePath("/og/index-16x9.png")} title="虾米看AI · AI 能力核验" />
-        </div>
+    <div className="max-w-[1000px] mx-auto px-6 pt-7 pb-12">
+      <header className="flex items-end justify-between gap-4 border-b border-rule pb-3">
+        <h3 className="text-[21px] font-bold">按方向浏览</h3>
+        <Share og={cover} title={title} imageCaption="1200×675，模型巨像卡册封面" />
       </header>
 
-      {/**
-        * **九张卡要一屏放得下。** 负责人 2026-08-15：「首页现在 9 个方向一页
-        * 已经无法完全展示了。」
-        *
-        * 原来是单列 `flex-col` + `py-5` + 26px 标题 —— 四个方向时刚好，
-        * 九个就顶到两屏半。**这不是审美问题**：首页第一句话是「先选一个方向」，
-        * 而选择项要滚动才能看全，那句话就落空了。
-        *
-        * 改成栅格：手机两列、桌面三列 —— 桌面九张正好三行，实测 1440×900 与
-        * 1280×800 都是 9/9 在首屏内（最后一张底部 553px）。
-        *
-        * ⚠️ **手机上没有硬凑一屏。** 单列时只放得下 5 张，但要九张全进一屏，
-        * 字号得压到读不动 —— **「一屏看完」是为了让人好选，不是目的本身**。
-        * 两列是折中：一屏 6 张，再滚一点点就看全。
-        * 卡内从「一行挤下所有东西 + flex-wrap」改成上下两段：
-        * 窄列里 flex-wrap 会让每张卡高度不一，栅格就参差不齐了。
-        */}
       <div className="mt-6 grid grid-cols-2 lg:grid-cols-3 gap-2.5 sm:gap-3">
         {atlas.domains.map((d) => {
           const ms = domainModels(d.id);
@@ -85,16 +60,6 @@ export default function Pick() {
         <Link href="/method" className="underline ml-1 hover:text-ink">口径 →</Link>
       </p>
 
-      {/**
-        * 专项入口：**横着切的那一层，站在九卷之上**。
-        *
-        * 九卷是按「模型产出什么」纵切的，专项是按「人要做成一件什么事」横切的 ——
-        * 做一条视频要跨图像（分镜）、声音（配音）、数字人、视频四卷。
-        * **正因为它跨卷，它不能挂在任何一卷下面**，只能和方向卡并列。
-        *
-        * 放在方向卡之后而不是之前：进站第一句话仍然是「先选一个方向」。
-        * 已经知道自己要做什么的人才需要专项，那是第二个问题。
-        */}
       {atlas.topics.length > 0 && (
         <section className="mt-9">
           <h2 className="text-[13px] tracking-[0.14em] text-muted font-bold mb-2.5">
@@ -122,14 +87,6 @@ export default function Pick() {
         </section>
       )}
 
-      {/**
-        * 公共页入口。**和四个方向首页那一排完全一样、顺序也一样** ——
-        * 负责人 2026-08-12 提：这几条应该在首页也能看到。
-        *
-        * 为什么值得在这里再放一遍：这一页是**进站第一屏**，而它原来只有四个方向卡片，
-        * 一个还没决定看哪个方向的人，从这里出不去别的地方。
-        * 顺序不变（/basics 打头）：连 FP8 是什么都不知道的人，后面三条对他都用不上。
-        */}
       <nav className="mt-10 border-t-[.5px] border-rule pt-3 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-muted">
         {[
           ["/basics", "看不懂那些词？先看这里"],
@@ -143,6 +100,6 @@ export default function Pick() {
           <Link key={href} href={href} className="hover:text-ink underline">{zh} →</Link>
         ))}
       </nav>
-    </main>
+    </div>
   );
 }

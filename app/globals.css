@@ -254,3 +254,10 @@ html .topbar.xm-embedded-chrome { z-index: 40; }
 .fl-min { display: none; }
 html.flash-closed .fl-full { display: none; }
 html.flash-closed .fl-min { display: flex; }
+.home-album {
+  display: block;
+  width: 100%;
+  height: clamp(510px, 95svh, 830px);
+  border: 0;
+  background: #142129;
+}

@@ -29,7 +29,9 @@ import { useEffect, useState } from "react";
  * 「按钮在、图 404」——而线上刚刚才修掉一个「404 返回 200 首页」的坑，
  * 那种错一旦发生，用户下载到的是一个后缀叫 .png 的 HTML。
  */
-export default function Share({ og, title }: { og?: string; title?: string }) {
+export default function Share({ og, title, imageCaption = "1200×675，图上带来源与核验日" }: {
+  og?: string; title?: string; imageCaption?: string;
+}) {
   const [open, setOpen] = useState(false);
   const [said, setSaid] = useState("");
   const [canNative, setCanNative] = useState(false);
@@ -82,7 +84,7 @@ export default function Share({ og, title }: { og?: string; title?: string }) {
               className="block w-full rounded-lg px-2.5 py-1.5 text-left text-[13.5px] hover:bg-rule/40"
             >
               存这一页的图
-              <span className="block text-[11.5px] text-muted">1200×675，图上带来源与核验日</span>
+              <span className="block text-[11.5px] text-muted">{imageCaption}</span>
             </a>
           )}
           {said && <div className="px-2.5 pb-1 pt-1.5 text-[12px] text-yes">{said}</div>}

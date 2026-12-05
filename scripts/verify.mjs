@@ -78,7 +78,7 @@ const ROUTES = [
    * 改成按卡量：**一张方向卡不许超过 40 个中文字** —— 这才是这一页真正的纪律
    *（进站第一屏，每卷只给一句话）。卡外的那段脚注仍受 `also` 与人眼盯着。
    */
-  { path: "/", must: "先选一个方向", zh: 40, per: "[data-domain-card]", built: true, also: ["AI 视频", "AI 图像"] },
+  { path: "/", must: "资料 Atlas", zh: 40, per: "[data-domain-card]", built: true, also: ["模型巨像", "AI 视频", "AI 图像"] },
   // ── 两个方向各一套。**同一份代码渲染，路由表也照抄一遍** ——
   // 抄一遍才能证明「换方向不改前端」；只测一个方向等于没测这件事。
   { path: "/video", must: "AI 视频", zh: 900, built: true },

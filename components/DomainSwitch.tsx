@@ -113,7 +113,11 @@ export default function DomainSwitch({
             }`}>
             <span className={home ? "text-yes-ink" : "text-unknown"}>{home ? "●" : "○"}</span>
             首页
-            <span className="ml-auto text-[11px] text-muted">先选一个方向</span>
+            <span className="ml-auto text-[11px] text-muted">模型巨像</span>
+          </Link>
+          <Link href="/#atlas-library" role="menuitem" onClick={() => setOpen(false)}
+            className="block px-3 py-1.5 text-[13px] text-muted hover:bg-rule/30">
+            资料 Atlas
           </Link>
 
           {atlas.domains.map((d) => {
