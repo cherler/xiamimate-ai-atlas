@@ -1,10 +1,10 @@
 {
   "url": "https://platform.tripo3d.ai/docs/generation",
   "kind": "spa",
-  "fetched_at": "2026-11-29",
-  "digest": "5db85075a2fc119a",
+  "fetched_at": "2026-12-05",
+  "digest": "5e67636a2383d68f",
   "items": [],
-  "text": "3D GENERATION API Build End-to-End AI 3D Workflows with Tripo API Power 3D generation, processing, rigging, and animation with a single API. Get Started Get Started POST /v3/generation/text-to-model 200 OK import requests url = \"https://openapi.tripo3d.ai/v3/generation/text-to-model\" headers = { \"Content-Type\": \"application/json\", \"Authorization\": \"Bearer {api_key}\" } payload = { \"prompt\": \"A cat wearing a spacesuit\", \"model\": \"v3.1-20260211\", \"texture\": True, \"pbr\": True, \"texture_quality\": \"detailed\" }",
+  "text": "3D GENERATION API Build End-to-End AI 3D Workflows with Tripo API Power 3D generation, processing, rigging, and animation with a single API. Get Started Get Started POST /v3/generation/text-to-model 200 OK import requests url = \"https://openapi.tripo3d.ai/v3/generation/text-to-model\" headers = { \"Content-Type\": \"application/json\", \"Authorization\": \"Bearer {api_key}\" } payload = { \"prompt\": \"A cat wearing a spacesuit\", \"model\": \"v3.5-20261108\", \"texture\": True, \"pbr\": True, \"texture_quality\": \"detailed\" }",
   "full_len": 509,
   "truncated": false
 }

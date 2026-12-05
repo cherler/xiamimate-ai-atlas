@@ -6,33 +6,153 @@
     <atom:link href="https://cherler.github.io/xiamimate-ai-atlas/changes.xml" rel="self" type="application/rss+xml"/>
     <description>AI 视频模型的版本、停服、价格与能力变化。每条带 Before / After / 为什么重要，以及厂商官方来源。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
-      <title>【快讯】今日补核：GPT-6.2 Astra / Sol：主力更新为 GPT-6.2 Astra，重核上下文、工具、视觉、缓存和批量支持。</title>
+      <title>【快讯】MiniMax M4 已提供 API，权重仍待发布：更新为 M4，重核思考、1M 上下文、视觉、工具与缓存；官方及百炼入口同步更新。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#minimax-text-m4-refresh20261205</link>
+      <guid isPermaLink="false">minimax-text-m4-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>快讯</category>
+      <category>minimax-text</category>
+      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：MiniMax M4 已提供 API，权重仍待发布&lt;/p&gt;&lt;p&gt;&lt;b&gt;MiniMax M4 已提供 API，权重仍待发布&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：主力记录仍为 M3.1 Flash&lt;/p&gt;&lt;p&gt;现在：更新为 M4，重核思考、1M 上下文、视觉、工具与缓存；官方及百炼入口同步更新。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-03 发布；将已可用 API 与尚未交付的权重分开，避免误导自部署选择。&lt;/p&gt;&lt;p&gt;影响：minimax-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.minimax.io/docs/guides/text-generation&quot;&gt;MiniMax · M4 模型与调用指南&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【快讯】FLUX 3.1 Image：4K 编辑与原生蒙版：3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#flux-31-refresh20261205</link>
+      <guid isPermaLink="false">flux-31-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>快讯</category>
+      <category>flux</category>
+      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：FLUX 3.1 Image：4K 编辑与原生蒙版&lt;/p&gt;&lt;p&gt;&lt;b&gt;FLUX 3.1 Image：4K 编辑与原生蒙版&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：3 Image 带图编辑上限 4MP，局部控制主要依赖边界框&lt;/p&gt;&lt;p&gt;现在：3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-03 发布。能否保留未修改区域与可编辑尺寸，会直接影响图像工作流选择。&lt;/p&gt;&lt;p&gt;影响：flux&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.bfl.ai/release-notes&quot;&gt;Black Forest Labs · 发布说明&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【快讯】Meshy 7.5 成为默认，增加低模与多图 4K：更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#meshy-75-refresh20261205</link>
+      <guid isPermaLink="false">meshy-75-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>快讯</category>
+      <category>meshy</category>
+      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-12）：Meshy 7.5 成为默认，增加低模与多图 4K&lt;/p&gt;&lt;p&gt;&lt;b&gt;Meshy 7.5 成为默认，增加低模与多图 4K&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：主力记录 7.1&lt;/p&gt;&lt;p&gt;现在：更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-04 发布。要固定旧结果需明确指定 7.1；更大的网格不代表绑定接口面数上限同步放宽。&lt;/p&gt;&lt;p&gt;影响：meshy&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.meshy.ai/en/api/changelog&quot;&gt;Meshy · API 更新日志&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Meshy 新增网格编辑与视频动作提取接口：12-03 Model Edit 可按提示词与选中面修改无纹理模型；12-04 Video to Motion 将动作视频转为 GLB 动作片段，再交给 Animation。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#meshy-edit-motion-refresh20261205</link>
+      <guid isPermaLink="false">meshy-edit-motion-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>meshy</category>
+      <description>&lt;p&gt;&lt;b&gt;Meshy 新增网格编辑与视频动作提取接口&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：未记录本周新增的平台后处理接口&lt;/p&gt;&lt;p&gt;现在：12-03 Model Edit 可按提示词与选中面修改无纹理模型；12-04 Video to Motion 将动作视频转为 GLB 动作片段，再交给 Animation。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是平台独立任务，分别按任务或视频秒数计费，不填成 Meshy 7.5 单次生成的原生编辑或动画能力。&lt;/p&gt;&lt;p&gt;影响：meshy&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.meshy.ai/en/api/changelog&quot;&gt;Meshy · API 更新日志&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Meshy API v2 正式上线，v1 迁移日期明确：v1 自 2027-01-15 起停止新增功能；有 v2 对应的 v1 端点及旧 Text to 3D preview/refine 将于 2027-03-15 停用。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#meshy-api-v2-refresh20261205</link>
+      <guid isPermaLink="false">meshy-api-v2-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>meshy</category>
+      <description>&lt;p&gt;&lt;b&gt;Meshy API v2 正式上线，v1 迁移日期明确&lt;/b&gt; · 生命周期（停服 / 非主力）（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：旧接口与 preview/refine 工作流仍被使用&lt;/p&gt;&lt;p&gt;现在：v1 自 2027-01-15 起停止新增功能；有 v2 对应的 v1 端点及旧 Text to 3D preview/refine 将于 2027-03-15 停用。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;12-02 公告。另需区分：meshy-7 几何型号在 2026-12-31 退役，meshy-7 贴图型号继续可用；截至今天不能把这些未来日期写成已停服。&lt;/p&gt;&lt;p&gt;影响：meshy&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.meshy.ai/en/api/changelog&quot;&gt;Meshy · API 更新日志&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>补核 Tripo H3.5：旗舰仍为 Preview：按官网当前旗舰定位更新为 H3.5 Preview，重核输入、面数、PBR 和 UV；其他支线保留明确标注。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#tripo-h35-refresh20261205</link>
+      <guid isPermaLink="false">tripo-h35-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>tripo</category>
+      <description>&lt;p&gt;&lt;b&gt;补核 Tripo H3.5：旗舰仍为 Preview&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：当前行追踪 P2，H 系列记录落后&lt;/p&gt;&lt;p&gt;现在：按官网当前旗舰定位更新为 H3.5 Preview，重核输入、面数、PBR 和 UV；其他支线保留明确标注。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是今天的补录，未将型号快照日期当作官方发布日；预览状态会影响生产接入判断。&lt;/p&gt;&lt;p&gt;影响：tripo&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://developers.tripo3d.ai/en/models/v3-5&quot;&gt;Tripo · H3.5 Preview 模型卡&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>新增 Gemini 4 Live 与独立翻译分支：新增实时语音扩展行，记录工具调用模式、WSS 与 4 Live Translate 的适用范围。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-live-live-refresh20261205</link>
+      <guid isPermaLink="false">gemini-live-live-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gemini-live</category>
+      <description>&lt;p&gt;&lt;b&gt;新增 Gemini 4 Live 与独立翻译分支&lt;/b&gt; · 收录范围变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：尚未单列 Gemini 实时语音产品线&lt;/p&gt;&lt;p&gt;现在：新增实时语音扩展行，记录工具调用模式、WSS 与 4 Live Translate 的适用范围。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方 12-02 发布；实时语音、TTS 与纯文本模型分开，避免把同门能力混用。&lt;/p&gt;&lt;p&gt;影响：gemini-live&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/changelog&quot;&gt;Google · Gemini API 更新日志（AI Studio）&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>补收 GPT-Live-1.1，全双工与后端委派分开说明：新增 GPT-Live-1.1；同步校正 GPT Realtime 2.1 的证据边界。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gpt-live-live11-refresh20261205</link>
+      <guid isPermaLink="false">gpt-live-live11-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gpt-live</category>
+      <description>&lt;p&gt;&lt;b&gt;补收 GPT-Live-1.1，全双工与后端委派分开说明&lt;/b&gt; · 收录范围变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：未单列 GPT-Live；旧 Realtime 行混有翻译与全双工描述&lt;/p&gt;&lt;p&gt;现在：新增 GPT-Live-1.1；同步校正 GPT Realtime 2.1 的证据边界。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;11-19 已发布，今天补录。两套 API 的会话、计费与后端结构不同，不能将工具或翻译能力互相套用。&lt;/p&gt;&lt;p&gt;影响：gpt-live&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://developers.openai.com/api/docs/models/gpt-live-1.1&quot;&gt;OpenAI · GPT-Live-1.1 模型卡&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini 4 缓存新增最长 12 小时加密 SSD：12-04 起可持久缓存逐出前缀，无额外存储费；ZDR 例外维持仅内存。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-text-durable-cache-refresh20261205</link>
+      <guid isPermaLink="false">gemini-text-durable-cache-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gemini-text</category>
+      <description>&lt;p&gt;&lt;b&gt;Gemini 4 缓存新增最长 12 小时加密 SSD&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：只记录隐式缓存支持，未说明持久保存规则&lt;/p&gt;&lt;p&gt;现在：12-04 起可持久缓存逐出前缀，无额外存储费；ZDR 例外维持仅内存。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这会影响数据保留判断。Interactions 的 store=False 只关闭会话保存，不关闭包括 SSD 在内的隐式缓存。&lt;/p&gt;&lt;p&gt;影响：gemini-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/changelog&quot;&gt;Google · Gemini API 更新日志（AI Studio）&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini Interactions 可在会话中更新指令与工具：12-03 Public Preview：Carbon/Neon/Hydrogen 可通过 v1beta 中途更新系统指令与函数工具，保留提示缓存。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-text-mid-conversation-refresh20261205</link>
+      <guid isPermaLink="false">gemini-text-mid-conversation-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gemini-text</category>
+      <description>&lt;p&gt;&lt;b&gt;Gemini Interactions 可在会话中更新指令与工具&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：未记录中途更新系统指令的接口能力&lt;/p&gt;&lt;p&gt;现在：12-03 Public Preview：Carbon/Neon/Hydrogen 可通过 v1beta 中途更新系统指令与函数工具，保留提示缓存。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是 API 层能力更新，不记成新模型；新增/移除工具与对话步骤需遵守 Interactions 的约束。&lt;/p&gt;&lt;p&gt;影响：gemini-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/changelog&quot;&gt;Google · Gemini API 更新日志（AI Studio）&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini Argon 将于 12 月 15 日自动路由至 Carbon：Argon 已弃用，12-15 起不可在 AI Studio 选择，API 自动路由 Carbon；2.5 Pro/Flash 自 12-01 起分别路由 3.8 Flash/3.5 Flash-Lite。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-text-argon-migration-refresh20261205</link>
+      <guid isPermaLink="false">gemini-text-argon-migration-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>gemini-text</category>
+      <description>&lt;p&gt;&lt;b&gt;Gemini Argon 将于 12 月 15 日自动路由至 Carbon&lt;/b&gt; · 生命周期（停服 / 非主力）（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Argon 退役与旧版自动路由提示未更新&lt;/p&gt;&lt;p&gt;现在：Argon 已弃用，12-15 起不可在 AI Studio 选择，API 自动路由 Carbon；2.5 Pro/Flash 自 12-01 起分别路由 3.8 Flash/3.5 Flash-Lite。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;不能把未来的 Argon 切换写成已经停服。Carbon 单价相同但可能使用更多思考 token，需复查输出预算、延迟和超时。&lt;/p&gt;&lt;p&gt;影响：gemini-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/changelog&quot;&gt;Google · Gemini API 更新日志（AI Studio）&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GLM-5.4 通用 Model API 已有正式接入说明：通用 API 改为 available，补核型号与调用限制。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#glm-api-refresh20261205</link>
+      <guid isPermaLink="false">glm-api-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>glm</category>
+      <description>&lt;p&gt;&lt;b&gt;GLM-5.4 通用 Model API 已有正式接入说明&lt;/b&gt; · 去哪用变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：仅确认 Coding Plan，通用 API 标记 coming-soon&lt;/p&gt;&lt;p&gt;现在：通用 API 改为 available，补核型号与调用限制。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;12-05 核验了当前模型页；页面未给该接入变更的确切上线日，不将核验日当作发布日。&lt;/p&gt;&lt;p&gt;影响：glm&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://docs.z.ai/guides/llm/glm-5.4&quot;&gt;Z.ai · GLM-5.4&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4-Max 缓存补齐协议与 TTL 范围：补齐 Chat Completions、Responses、Anthropic Messages 的显式缓存与 5m/1h TTL。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#qwen-text-cache-ttl-refresh20261205</link>
+      <guid isPermaLink="false">qwen-text-cache-ttl-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>qwen-text</category>
+      <description>&lt;p&gt;&lt;b&gt;Qwen4-Max 缓存补齐协议与 TTL 范围&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：仅记录支持显式/隐式缓存&lt;/p&gt;&lt;p&gt;现在：补齐 Chat Completions、Responses、Anthropic Messages 的显式缓存与 5m/1h TTL。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是 12-05 的文档补核，不声称今天才首次支持缓存；Batch 的地域差异仍保留原有已核范围。&lt;/p&gt;&lt;p&gt;影响：qwen-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://help.aliyun.com/zh/model-studio/qwen4-max&quot;&gt;阿里云百炼 · Qwen4-Max&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude Fable 5.2 补齐缓存、Batch 与云平台型号：补核当前 5.2 缓存和 Batch；更新四处平台型号，并记录数据保留限制。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#claude-cache-batch-refresh20261205</link>
+      <guid isPermaLink="false">claude-cache-batch-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>claude</category>
+      <description>&lt;p&gt;&lt;b&gt;Claude Fable 5.2 补齐缓存、Batch 与云平台型号&lt;/b&gt; · 能力面变化（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：缓存与批量仍待重核，云平台入口停留 Fable 5&lt;/p&gt;&lt;p&gt;现在：补核当前 5.2 缓存和 Batch；更新四处平台型号，并记录数据保留限制。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;将旧版能力与供给逐项重核，避免误认为拿旧型号就能得到当前旗舰。&lt;/p&gt;&lt;p&gt;影响：claude&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.claude.com/docs/en/models/fable-5-2/overview&quot;&gt;Anthropic · Claude Fable 5.2 规格与供给&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude Sonnet 4.5 已于 11 月 30 日退役：官方生命周期表现已标 Retired，建议迁移 Sonnet 5.5；Opus 4.5 仍是计划 2027-01-22 退役。</title>
+      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#claude-sonnet45-retired-refresh20261205</link>
+      <guid isPermaLink="false">claude-sonnet45-retired-refresh20261205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>claude</category>
+      <description>&lt;p&gt;&lt;b&gt;Claude Sonnet 4.5 已于 11 月 30 日退役&lt;/b&gt; · 生命周期（停服 / 非主力）（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：此前记录为即将退役&lt;/p&gt;&lt;p&gt;现在：官方生命周期表现已标 Retired，建议迁移 Sonnet 5.5；Opus 4.5 仍是计划 2027-01-22 退役。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;只将已发生的 Sonnet 4.5 退役更新为完成，不把其他未来退役安排提前写成停服；其他平台日期须单独核对。&lt;/p&gt;&lt;p&gt;影响：claude&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.claude.com/docs/en/about-claude/model-deprecations&quot;&gt;Anthropic · Model deprecations&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>今日补核：GPT-6.2 Astra / Sol：主力更新为 GPT-6.2 Astra，重核上下文、工具、视觉、缓存和批量支持。</title>
       <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gpt-版本更迭-2026-11-29-refresh20261129-0</link>
       <guid isPermaLink="false">gpt-版本更迭-2026-11-29-refresh20261129-0</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>快讯</category>
       <category>gpt</category>
-      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-06）：今日补核：GPT-6.2 Astra / Sol&lt;/p&gt;&lt;p&gt;&lt;b&gt;今日补核：GPT-6.2 Astra / Sol&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：GPT-6 Astra&lt;/p&gt;&lt;p&gt;现在：主力更新为 GPT-6.2 Astra，重核上下文、工具、视觉、缓存和批量支持。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方发布日为 11-17；本站 11-29 写回，清除旧版本能力继承。&lt;/p&gt;&lt;p&gt;影响：gpt&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://developers.openai.com/api/docs/models/gpt-6.2-astra&quot;&gt;OpenAI · GPT-6.2 Astra 模型卡&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;今日补核：GPT-6.2 Astra / Sol&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：GPT-6 Astra&lt;/p&gt;&lt;p&gt;现在：主力更新为 GPT-6.2 Astra，重核上下文、工具、视觉、缓存和批量支持。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方发布日为 11-17；本站 11-29 写回，清除旧版本能力继承。&lt;/p&gt;&lt;p&gt;影响：gpt&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://developers.openai.com/api/docs/models/gpt-6.2-astra&quot;&gt;OpenAI · GPT-6.2 Astra 模型卡&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>【快讯】今日补核：Qwen4-Max：更新为 Qwen4-Max，补齐最大输出和地域差异。</title>
+      <title>今日补核：Qwen4-Max：更新为 Qwen4-Max，补齐最大输出和地域差异。</title>
       <link>https://cherler.github.io/xiamimate-ai-atlas/changes#qwen-text-版本更迭-2026-11-29-refresh20261129-1</link>
       <guid isPermaLink="false">qwen-text-版本更迭-2026-11-29-refresh20261129-1</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>快讯</category>
       <category>qwen-text</category>
-      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-06）：今日补核：Qwen4-Max&lt;/p&gt;&lt;p&gt;&lt;b&gt;今日补核：Qwen4-Max&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：3.8-max&lt;/p&gt;&lt;p&gt;现在：更新为 Qwen4-Max，补齐最大输出和地域差异。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;核验日为 11-29，所读官方型号页未标发布日期；不把旧开源支线当作当前 Max 权重。&lt;/p&gt;&lt;p&gt;影响：qwen-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://help.aliyun.com/zh/model-studio/qwen4-max&quot;&gt;阿里云百炼 · Qwen4-Max&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;今日补核：Qwen4-Max&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：3.8-max&lt;/p&gt;&lt;p&gt;现在：更新为 Qwen4-Max，补齐最大输出和地域差异。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;核验日为 11-29，所读官方型号页未标发布日期；不把旧开源支线当作当前 Max 权重。&lt;/p&gt;&lt;p&gt;影响：qwen-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://help.aliyun.com/zh/model-studio/qwen4-max&quot;&gt;阿里云百炼 · Qwen4-Max&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>【快讯】今日补核：Gemini 4 Carbon、Neon、Hydrogen：当前主力记 Carbon，同时补齐 Neon / Hydrogen 分支和供给说明。</title>
+      <title>今日补核：Gemini 4 Carbon、Neon、Hydrogen：当前主力记 Carbon，同时补齐 Neon / Hydrogen 分支和供给说明。</title>
       <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-text-版本更迭-2026-11-29-refresh20261129-2</link>
       <guid isPermaLink="false">gemini-text-版本更迭-2026-11-29-refresh20261129-2</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>快讯</category>
       <category>gemini-text</category>
-      <description>&lt;p&gt;&lt;b&gt;快讯&lt;/b&gt;（挂到 2026-12-06）：今日补核：Gemini 4 Carbon、Neon、Hydrogen&lt;/p&gt;&lt;p&gt;&lt;b&gt;今日补核：Gemini 4 Carbon、Neon、Hydrogen&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Gemini 4 Argon&lt;/p&gt;&lt;p&gt;现在：当前主力记 Carbon，同时补齐 Neon / Hydrogen 分支和供给说明。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方分别于 11-10、11-12、11-18 发布；依据厂商型号定位选择主力，避免把不同档位混成同一模型。&lt;/p&gt;&lt;p&gt;影响：gemini-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/choosing-a-model&quot;&gt;Google · Gemini 4 型号选择&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;b&gt;今日补核：Gemini 4 Carbon、Neon、Hydrogen&lt;/b&gt; · 版本更迭（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：Gemini 4 Argon&lt;/p&gt;&lt;p&gt;现在：当前主力记 Carbon，同时补齐 Neon / Hydrogen 分支和供给说明。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;官方分别于 11-10、11-12、11-18 发布；依据厂商型号定位选择主力，避免把不同档位混成同一模型。&lt;/p&gt;&lt;p&gt;影响：gemini-text&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://aistudio.google.com/docs/choosing-a-model&quot;&gt;Google · Gemini 4 型号选择&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>今日补核：GLM-5.4 已进入 Coding Plan：更新旗舰版本、视觉与推理规格，明确通用 API 尚待开放。</title>
@@ -289,126 +409,6 @@
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
       <category>hallo2</category>
       <description>&lt;p&gt;&lt;b&gt;Hallo-Live&lt;/b&gt; · capability（这一条是我们记错了）&lt;/p&gt;&lt;p&gt;此前：文本驱动和实时生成仍引用旧版 Hallo2 的未核实说明。&lt;/p&gt;&lt;p&gt;现在：今天按 Hallo-Live 官方模型卡补齐文本驱动与流式音视频生成；官方报告在两张 H200 上达到 20.38 FPS、0.94 秒延迟。&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;可据此确认输入与输出方式；性能数字保留硬件条件，不外推到普通显卡。&lt;/p&gt;&lt;p&gt;影响：hallo2&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/fudan-generative-ai/Hallo-Live&quot;&gt;HF · 复旦 Hallo-Live&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sora：OpenAI 公告 API 于 2026-09-24 停止</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#sora-2026-09-24</link>
-      <guid isPermaLink="false">sora-2026-09-24</guid>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
-      <category>sora</category>
-      <description>&lt;p&gt;&lt;b&gt;Sora&lt;/b&gt; · 生命周期&lt;/p&gt;&lt;p&gt;此前：Sora 2 API 可用，Replicate 与 APIYI 都在转售&lt;/p&gt;&lt;p&gt;现在：OpenAI 公告 API 于 2026-09-24 停止&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;上游停了，平台不一定同步下架&lt;/b&gt; —— 现在两家仍挂着，买了会踩空&lt;/p&gt;&lt;p&gt;影响：sora&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://replicate.com/collections/text-to-video&quot;&gt;Replicate · text-to-video 集合页&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Eleven Music v2.5：官方模型页 Music 一节上新 v2.5：「Our most advanced music model」，质量与提示词跟随改善；**并明写「Same workflows and support: composition plans, audio reference, and inpainting」**，v2 仍并列在页上</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#eleven-music-v2.5-2026-09-23</link>
-      <guid isPermaLink="false">eleven-music-v2.5-2026-09-23</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-      <category>eleven-music</category>
-      <description>&lt;p&gt;&lt;b&gt;Eleven Music v2.5&lt;/b&gt; · 版本更迭&lt;/p&gt;&lt;p&gt;此前：atlas 记 Eleven Music v2（核于 2026-08-12）&lt;/p&gt;&lt;p&gt;现在：官方模型页 Music 一节上新 v2.5：「Our most advanced music model」，质量与提示词跟随改善；&lt;b&gt;并明写「Same workflows and support: composition plans, audio reference, and inpainting」&lt;/b&gt;，v2 仍并列在页上&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;这是提质不是加能力&lt;/b&gt; —— 官方自己说工作流照旧，所以 8 个能力格里只有 3 个（提示词作曲 / 作曲方案 / 分段改写）能按 v2.5 重核，纯器乐与多语种那两条原文只印在 v2 名下，进待重核。&lt;/p&gt;&lt;p&gt;影响：eleven-music&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://elevenlabs.io/docs/overview/models&quot;&gt;ElevenLabs · Models&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>SeedRealtime（字节 Seed 的原生音视频全双工模型）：官方模型页列出 SeedRealtime：「原生音视频全双工大模型，联合理解声音、画面与时序信息，带来边看、边听、边说的自然交互体验」</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#seedrealtime-2026-09-23</link>
-      <guid isPermaLink="false">seedrealtime-2026-09-23</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-      <category>seedrealtime</category>
-      <description>&lt;p&gt;&lt;b&gt;SeedRealtime（字节 Seed 的原生音视频全双工模型）&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：实时语音轨只有 glm-voice / gpt-realtime / grok-voice 三家，没有字节&lt;/p&gt;&lt;p&gt;现在：官方模型页列出 SeedRealtime：「原生音视频全双工大模型，联合理解声音、画面与时序信息，带来边看、边听、边说的自然交互体验」&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;实时语音这条轨第一次出现&lt;b&gt;明说「音 + 画一起理解」&lt;/b&gt;的一支 —— 轨的定义是「语音进、语音出、可打断」，它比这个宽一层。收进扩展层，能力未逐格核。&lt;/p&gt;&lt;p&gt;影响：seedrealtime&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://seed.bytedance.com/en/models&quot;&gt;ByteDance Seed · 模型页&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Seed GR-3（字节 Seed 的 VLA）：官方模型页：「Seed GR-3 A robust vision-language-action model designed to be generalizable and capable of executing long-horizon and dexterous tasks.」</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#seed-gr3-2026-09-23</link>
-      <guid isPermaLink="false">seed-gr3-2026-09-23</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-      <category>seed-gr3</category>
-      <description>&lt;p&gt;&lt;b&gt;Seed GR-3（字节 Seed 的 VLA）&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：动作策略轨九家里没有字节&lt;/p&gt;&lt;p&gt;现在：官方模型页：「Seed GR-3 A robust vision-language-action model designed to be generalizable and capable of executing long-horizon and dexterous tasks.」&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;字节第一次在 VLA 这条轨上露面。⚠️ 同页另有 Seed GR-RL，自述是&lt;b&gt;强化学习框架&lt;/b&gt;——框架不是模型，按 ontology 规则一没收。收进扩展层。&lt;/p&gt;&lt;p&gt;影响：seed-gr3&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://seed.bytedance.com/en/models&quot;&gt;ByteDance Seed · 模型页&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Protenix（字节 Seed 的生物分子基础模型）：官方模型页：「Protenix —— 生物分子基础模型，支持高精度复合物结构预测和高成功率的蛋白质生成式设计」</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#protenix-2026-09-23</link>
-      <guid isPermaLink="false">protenix-2026-09-23</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-      <category>protenix</category>
-      <description>&lt;p&gt;&lt;b&gt;Protenix（字节 Seed 的生物分子基础模型）&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：科学卷生物轨是 AlphaFold / Boltz / ESM 三家，没有中国厂商&lt;/p&gt;&lt;p&gt;现在：官方模型页：「Protenix —— 生物分子基础模型，支持高精度复合物结构预测和高成功率的蛋白质生成式设计」&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;生物轨第一个中国厂商。⚠️ 它自述同时做&lt;b&gt;结构预测&lt;/b&gt;与&lt;b&gt;生成式设计&lt;/b&gt;两件事，后者这条轨的能力轴里没有对应项。收进扩展层。&lt;/p&gt;&lt;p&gt;影响：protenix&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://seed.bytedance.com/models?view_from=homepage_tab&quot;&gt;ByteDance Seed · Models（首页 tab）&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Vidu S2（实时线换代，兼修一处来源错配）：官方 API 更新日志 09-15 上新 Vidu S2-Avatar（实时语音交互 + 复杂动作控制）与 Vidu S2-Editing（拿参考图实时改进来的视频流）；版本来源改署官方更新日志</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#vidu-s2-2026-09-15</link>
-      <guid isPermaLink="false">vidu-s2-2026-09-15</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
-      <category>vidu-s</category>
-      <description>&lt;p&gt;&lt;b&gt;Vidu S2（实时线换代，兼修一处来源错配）&lt;/b&gt; · 版本更迭&lt;/p&gt;&lt;p&gt;此前：atlas 记 S1，且这一格署的是 arXiv 上的 S1 论文&lt;/p&gt;&lt;p&gt;现在：官方 API 更新日志 09-15 上新 Vidu S2-Avatar（实时语音交互 + 复杂动作控制）与 Vidu S2-Editing（拿参考图实时改进来的视频流）；版本来源改署官方更新日志&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;生数的实时线换代了。&lt;b&gt;顺带修的那处更要紧&lt;/b&gt;：换代只在更新日志上宣布，论文页永远停在 S1 —— 署在论文上等于这条线以后换代我们也看不见。&lt;/p&gt;&lt;p&gt;影响：vidu-s&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.vidu.com/docs/api-reference/updates&quot;&gt;Vidu 平台 · 更新日志&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DeepSeek V4.1（新架构家族，先出 Flash 档）：官方更新日志正式发布 DeepSeek-V4.1-Flash，称其为「the smallest model in our new architecture family」，原生多模态视觉理解；V4 Flash / V4 Flash Vision Exp 下线并路由到 V4.1 Flash；**Pro 档仍是 V4-Pro-0813 且继续提供服务**</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#deepseek-v4.1-flash-2026-09-10</link>
-      <guid isPermaLink="false">deepseek-v4.1-flash-2026-09-10</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
-      <category>deepseek</category>
-      <description>&lt;p&gt;&lt;b&gt;DeepSeek V4.1（新架构家族，先出 Flash 档）&lt;/b&gt; · 版本更迭&lt;/p&gt;&lt;p&gt;此前：atlas 记 V4；官方在售两档是 V4-Flash-0731 与 V4-Pro-0813&lt;/p&gt;&lt;p&gt;现在：官方更新日志正式发布 DeepSeek-V4.1-Flash，称其为「the smallest model in our new architecture family」，原生多模态视觉理解；V4 Flash / V4 Flash Vision Exp 下线并路由到 V4.1 Flash；&lt;b&gt;Pro 档仍是 V4-Pro-0813 且继续提供服务&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这一格记的是谱系最新一代，所以升 V4.1。&lt;b&gt;但别把它当成旗舰换代&lt;/b&gt; —— 新一代目前只有最小档，Pro 还在上一代。权重口径没变，V4.1-Flash 在官方 HF 组织上可下载。&lt;/p&gt;&lt;p&gt;影响：deepseek&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://api-docs.deepseek.com/updates/&quot;&gt;DeepSeek 官方文档 · 更新日志&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kimi：官方价格页写明「预计 8 月 31 日全平台下线」</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#kimi-moonshot-v1-eol-2026-08-31</link>
-      <guid isPermaLink="false">kimi-moonshot-v1-eol-2026-08-31</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-      <category>kimi</category>
-      <description>&lt;p&gt;&lt;b&gt;Kimi&lt;/b&gt; · status&lt;/p&gt;&lt;p&gt;此前：Moonshot V1 系列（8k / 32k / 128k 及其 vision 版）在售&lt;/p&gt;&lt;p&gt;现在：官方价格页写明「预计 8 月 31 日全平台下线」&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;这是这条产品线的第一代，下线之后 Kimi 的可用型号只剩 K2.x / K3。&lt;b&gt;在用旧接口的要提前迁&lt;/b&gt;。&lt;/p&gt;&lt;p&gt;影响：kimi&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://platform.kimi.com/docs/pricing/chat&quot;&gt;Kimi 开放平台 · 模型推理价格&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini Robotics ER 1.6 关停：官方文档写明「the Gemini Robotics ER 1.6 model will be shut down at the end of August」——只剩 ER 2 的两个端点（gemini-robotics-er-2-preview / -2-streaming-preview），且仍是 preview</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#gemini-robotics-er16-eol-2026-08-31</link>
-      <guid isPermaLink="false">gemini-robotics-er16-eol-2026-08-31</guid>
-      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-      <category>gemini-robotics-er</category>
-      <description>&lt;p&gt;&lt;b&gt;Gemini Robotics ER 1.6 关停&lt;/b&gt; · 生命周期&lt;/p&gt;&lt;p&gt;此前：具身推理这条线在 Gemini API 上有 ER 1.6 与 ER 2 两代并存&lt;/p&gt;&lt;p&gt;现在：官方文档写明「the Gemini Robotics ER 1.6 model will be shut down at the end of August」——只剩 ER 2 的两个端点（gemini-robotics-er-2-preview / -2-streaming-preview），且仍是 preview&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;在用 ER 1.6 的要迁。&lt;/b&gt; 这一卷只有这一支有公开 API 和定价，关停一代等于这条线上唯一能调的接口换了签名；而它整支还挂着 preview，随时可能再动。&lt;/p&gt;&lt;p&gt;影响：gemini-robotics-er&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://ai.google.dev/gemini-api/docs/robotics-overview&quot;&gt;Google 官方文档 · Gemini Robotics ER&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lux3D：群核放出自研 3D 生成模型 Lux3D（图生 3D，带几何 + PBR 材质，可导 GLB / API / ComfyUI），作 LuxReal 内容创作产品的底座</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#lux3d-2026-08-27</link>
-      <guid isPermaLink="false">lux3d-2026-08-27</guid>
-      <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
-      <category>lux3d</category>
-      <description>&lt;p&gt;&lt;b&gt;Lux3D&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：3D 卷里没有群核科技这条线&lt;/p&gt;&lt;p&gt;现在：群核放出自研 3D 生成模型 Lux3D（图生 3D，带几何 + PBR 材质，可导 GLB / API / ComfyUI），作 LuxReal 内容创作产品的底座&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;发布日期存疑&lt;/b&gt;：用户口径 08-27，但核到的公开亮相是 2025-12 群核战略发布会；当天官方消息未核到。收进 extended，能力未逐格核。&lt;/p&gt;&lt;p&gt;影响：lux3d&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://lux3d.aholo3d.cn/lux3d/home&quot;&gt;Lux3D 官网（群核 Aholo）&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LocateAnything-3B：英伟达放出 LocateAnything-3B：3B 视觉-语言 grounding 模型，出框 / 点 / OCR / GUI 定位，Parallel Box Decoding 一步并行出框（官方称对既有方法 up to 2.5× 吞吐）</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#locateanything-2026-08-27</link>
-      <guid isPermaLink="false">locateanything-2026-08-27</guid>
-      <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
-      <category>locateanything</category>
-      <description>&lt;p&gt;&lt;b&gt;LocateAnything-3B&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：具身推理轨（er）只有 gemini-robotics-er 与 rynnbrain&lt;/p&gt;&lt;p&gt;现在：英伟达放出 LocateAnything-3B：3B 视觉-语言 grounding 模型，出框 / 点 / OCR / GUI 定位，Parallel Box Decoding 一步并行出框（官方称对既有方法 up to 2.5× 吞吐）&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;按产出物归 er 轨，但它是&lt;b&gt;通用视觉 grounding 非机器人专用&lt;/b&gt;。⚠️「英伟达开源」要打折：权重可下，许可 NVIDIA non-commercial 仅限学术/非营利研究，商用不允许 —— 不是可商用开源。&lt;/p&gt;&lt;p&gt;影响：locateanything&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/nvidia/LocateAnything-3B&quot;&gt;HuggingFace · nvidia/LocateAnything-3B 模型卡&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Luma Ray3.2：Luma 的 Ray3.2（2026-06 发）：单条 clip 内最多 16 个关键帧逐帧控运动，20 秒@1080p，原生 HDR + 16-bit EXR 导出，追踪最多 8 张脸表情；首次开放 API</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#luma-ray32-2026-08-27</link>
-      <guid isPermaLink="false">luma-ray32-2026-08-27</guid>
-      <pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
-      <category>luma-ray</category>
-      <description>&lt;p&gt;&lt;b&gt;Luma Ray3.2&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：视频卷没收 Luma 这家&lt;/p&gt;&lt;p&gt;现在：Luma 的 Ray3.2（2026-06 发）：单条 clip 内最多 16 个关键帧逐帧控运动，20 秒@1080p，原生 HDR + 16-bit EXR 导出，追踪最多 8 张脸表情；首次开放 API&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;逐帧关键帧控制是这卷少见的控制轴。新建 org luma。收 extended，未逐格核。&lt;/p&gt;&lt;p&gt;影响：luma-ray&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://lumalabs.ai/news/introducing-ray-3-2&quot;&gt;Luma · Ray3.2 发布页&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GLM-5.3（atlas 暂不改版本号）：Z.ai 发 GLM-5.3：旗舰 GLM-5.3 **API-only**（HF 上没有开源权重），开源的只有变体 **GLM-5.3-Flash**（zai-org/GLM-5.3-Flash，320B-A18B，MIT，刚发 34 次下载）</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#glm-5.3-2026-08-26</link>
-      <guid isPermaLink="false">glm-5.3-2026-08-26</guid>
-      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
-      <category>glm</category>
-      <description>&lt;p&gt;&lt;b&gt;GLM-5.3（atlas 暂不改版本号）&lt;/b&gt; · 新模型&lt;/p&gt;&lt;p&gt;此前：atlas 的 glm 记 GLM-5.2（HF 开源旗舰，200 万下载）&lt;/p&gt;&lt;p&gt;现在：Z.ai 发 GLM-5.3：旗舰 GLM-5.3 &lt;b&gt;API-only&lt;/b&gt;（HF 上没有开源权重），开源的只有变体 &lt;b&gt;GLM-5.3-Flash&lt;/b&gt;（zai-org/GLM-5.3-Flash，320B-A18B，MIT，刚发 34 次下载）&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;没有直接把版本号更到 5.3&lt;/b&gt;：这条记的是开源旗舰口径，而 5.3 旗舰不开源、HF 上只有 Flash 变体，硬改会和 weights:open + HF 来源打架。要不要改成追真旗舰（API-only）是口径决定，待拍板；14 个能力格若升版要走 recheck 重核。&lt;/p&gt;&lt;p&gt;影响：glm&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/zai-org/GLM-5.3-Flash&quot;&gt;HuggingFace · zai-org/GLM-5.3-Flash&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GLM-5.3(旗舰权重开放,口径了结)：zai-org 放出完整开源权重 GLM-5.3 / GLM-5.3-BF16(HF,08-25)——旗舰不再是 API-only,升到 5.3</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#glm-5.3-flagship-2026-08-25</link>
-      <guid isPermaLink="false">glm-5.3-flagship-2026-08-25</guid>
-      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
-      <category>glm</category>
-      <description>&lt;p&gt;&lt;b&gt;GLM-5.3(旗舰权重开放,口径了结)&lt;/b&gt; · 版本更迭&lt;/p&gt;&lt;p&gt;此前：atlas 记 GLM-5.2(上次 08-27 因 5.3 旗舰 API-only 未升)&lt;/p&gt;&lt;p&gt;现在：zai-org 放出完整开源权重 GLM-5.3 / GLM-5.3-BF16(HF,08-25)——旗舰不再是 API-only,升到 5.3&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;上次那个「追开源旗舰 vs 追真旗舰」的待拍板口径,随旗舰权重开放自然了结。14 个能力格标 recheck。&lt;/p&gt;&lt;p&gt;影响：glm&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://huggingface.co/api/models&quot;&gt;Hugging Face 官方组织目录（模型接口）&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>白模预演：空间调度成了可交付的控制信号：Seedance 2.5 官方支持 clay render referencing：「users can build a scene's spatial structure, character poses, motion paths, and camera angles using textureless 3D models」；B 站 updream 于 8-17 上线「预演台」，一张参考图自动生成 3D 白模场景，在里面摆人、画相机轨迹、调关键帧，录成白模视频直接送进模型</title>
-      <link>https://cherler.github.io/xiamimate-ai-atlas/changes#clay-previz-2026-08-17</link>
-      <guid isPermaLink="false">clay-previz-2026-08-17</guid>
-      <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
-      <category>seedance</category>
-      <description>&lt;p&gt;&lt;b&gt;白模预演：空间调度成了可交付的控制信号&lt;/b&gt; · capability&lt;/p&gt;&lt;p&gt;此前：镜头路径、人物走位、切点只能写进提示词，由模型自己解释 —— 不合意就重抽&lt;/p&gt;&lt;p&gt;现在：Seedance 2.5 官方支持 clay render referencing：「users can build a scene's spatial structure, character poses, motion paths, and camera angles using textureless 3D models」；B 站 updream 于 8-17 上线「预演台」，一张参考图自动生成 3D 白模场景，在里面摆人、画相机轨迹、调关键帧，录成白模视频直接送进模型&lt;/p&gt;&lt;p&gt;&lt;b&gt;为什么重要：&lt;/b&gt;&lt;b&gt;这是一条新的控制轴，不是运镜控制的加强版。&lt;/b&gt; 运镜控制给的是参数（推 / 拉 / 摇 / 移），白模给的是一整段空间信号 —— 多人的相对位置、朝向、动作先后、切在第几拍，一次全给。它把「抽卡」换成「排完再生成」，而抽卡正是多人复杂场景一直做不出来的原因。&lt;b&gt;限度也要记住&lt;/b&gt;：白模只锁空间调度，出拳打法、防守姿态这类细动作仍归视频模型管。&lt;/p&gt;&lt;p&gt;影响：seedance&lt;/p&gt;&lt;p&gt;来源：&lt;a href=&quot;https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5&quot;&gt;ByteDance Seed 官方博客 · Seedance 2.5（2026-07-31）&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

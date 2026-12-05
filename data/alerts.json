@@ -1,47 +1,47 @@
 {
- "at": "2026-11-29",
+ "at": "2026-12-05",
  "label": "快讯",
- "more": 6,
+ "more": 10,
  "items": [
   {
-   "id": "gpt-版本更迭-2026-11-29-refresh20261129-0",
-   "date": "2026-11-29",
-   "until": "2026-12-06",
-   "headline": "今日补核：GPT-6.2 Astra / Sol",
+   "id": "minimax-text-m4-refresh20261205",
+   "date": "2026-12-05",
+   "until": "2026-12-12",
+   "headline": "MiniMax M4 已提供 API，权重仍待发布",
    "auto": true,
-   "why": "官方发布日为 11-17；本站 11-29 写回，清除旧版本能力继承。",
+   "why": "官方 12-03 发布；将已可用 API 与尚未交付的权重分开，避免误导自部署选择。",
    "domain": "text",
    "src": {
-    "name": "OpenAI · GPT-6.2 Astra 模型卡",
-    "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "name": "MiniMax · M4 模型与调用指南",
+    "url": "https://platform.minimax.io/docs/guides/text-generation",
     "tier": "official"
    }
   },
   {
-   "id": "qwen-text-版本更迭-2026-11-29-refresh20261129-1",
-   "date": "2026-11-29",
-   "until": "2026-12-06",
-   "headline": "今日补核：Qwen4-Max",
+   "id": "flux-31-refresh20261205",
+   "date": "2026-12-05",
+   "until": "2026-12-12",
+   "headline": "FLUX 3.1 Image：4K 编辑与原生蒙版",
    "auto": true,
-   "why": "核验日为 11-29，所读官方型号页未标发布日期；不把旧开源支线当作当前 Max 权重。",
-   "domain": "text",
+   "why": "官方 12-03 发布。能否保留未修改区域与可编辑尺寸，会直接影响图像工作流选择。",
+   "domain": "image",
    "src": {
-    "name": "阿里云百炼 · Qwen4-Max",
-    "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+    "name": "Black Forest Labs · 发布说明",
+    "url": "https://docs.bfl.ai/release-notes",
     "tier": "official"
    }
   },
   {
-   "id": "gemini-text-版本更迭-2026-11-29-refresh20261129-2",
-   "date": "2026-11-29",
-   "until": "2026-12-06",
-   "headline": "今日补核：Gemini 4 Carbon、Neon、Hydrogen",
+   "id": "meshy-75-refresh20261205",
+   "date": "2026-12-05",
+   "until": "2026-12-12",
+   "headline": "Meshy 7.5 成为默认，增加低模与多图 4K",
    "auto": true,
-   "why": "官方分别于 11-10、11-12、11-18 发布；依据厂商型号定位选择主力，避免把不同档位混成同一模型。",
-   "domain": "text",
+   "why": "官方 12-04 发布。要固定旧结果需明确指定 7.1；更大的网格不代表绑定接口面数上限同步放宽。",
+   "domain": "threed",
    "src": {
-    "name": "Google · Gemini 4 型号选择",
-    "url": "https://aistudio.google.com/docs/choosing-a-model",
+    "name": "Meshy · API 更新日志",
+    "url": "https://docs.meshy.ai/en/api/changelog",
     "tier": "official"
    }
   }

@@ -6832,6 +6832,231 @@
     "capability",
     "lineage"
    ]
+  },
+  {
+   "id": "review-claude-fable52",
+   "vendor": "claude",
+   "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+   "kind": "spa",
+   "name": "Anthropic · Claude Fable 5.2 规格与供给",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-flux31-api",
+   "vendor": "flux",
+   "url": "https://docs.bfl.ai/api-reference/utility/generate-an-image-with-flux-3-1",
+   "kind": "spa",
+   "name": "BFL · FLUX 3.1 Image API",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-flux31",
+   "vendor": "flux",
+   "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview",
+   "kind": "spa",
+   "name": "BFL · FLUX 3.1 Image 概览",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-gemini-cache",
+   "vendor": "gemini-text",
+   "url": "https://aistudio.google.com/docs/caching",
+   "kind": "spa",
+   "name": "Google · Gemini 上下文缓存规则",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-gemini-dec2026",
+   "vendor": "gemini-text,gemini-live",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "kind": "html",
+   "name": "Google · Gemini API 更新日志（AI Studio）",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-gemini4-live-api",
+   "vendor": "gemini-live",
+   "url": "https://aistudio.google.com/docs/live-api",
+   "kind": "spa",
+   "name": "Google · Gemini Live API 总览",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-gemini4-live",
+   "vendor": "gemini-live",
+   "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+   "kind": "spa",
+   "name": "Google · Gemini 4 Live 模型卡",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-gpt-live-guide",
+   "vendor": "gpt-live",
+   "url": "https://developers.openai.com/api/docs/guides/live",
+   "kind": "spa",
+   "name": "OpenAI · GPT-Live 与后端委派指南",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-gpt-live11",
+   "vendor": "gpt-live",
+   "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+   "kind": "spa",
+   "name": "OpenAI · GPT-Live-1.1 模型卡",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-meshy75",
+   "vendor": "meshy",
+   "url": "https://docs.meshy.ai/en/api/models",
+   "kind": "spa",
+   "name": "Meshy · 几何与贴图型号选择",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-minimax4-guide",
+   "vendor": "minimax-text",
+   "url": "https://platform.minimax.io/docs/guides/text-generation",
+   "kind": "spa",
+   "name": "MiniMax · M4 模型与调用指南",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-minimax4-pricing",
+   "vendor": "minimax-text",
+   "url": "https://platform.minimax.io/docs/pricing/overview",
+   "kind": "spa",
+   "name": "MiniMax · API 定价与缓存",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-minimax4",
+   "vendor": "minimax-text",
+   "url": "https://www.minimax.io/blog/m4",
+   "kind": "spa",
+   "name": "MiniMax · M4 发布与权重计划",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-tripo-changelog",
+   "vendor": "tripo",
+   "url": "https://developers.tripo3d.ai/en/docs/changelog",
+   "kind": "spa",
+   "name": "Tripo · API 更新日志",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
+  },
+  {
+   "id": "review-tripo-h35",
+   "vendor": "tripo",
+   "url": "https://developers.tripo3d.ai/en/models/v3-5",
+   "kind": "spa",
+   "name": "Tripo · H3.5 Preview 模型卡",
+   "tier": "S",
+   "refresh_days": 7,
+   "good_for": [
+    "version",
+    "capability",
+    "api"
+   ],
+   "note": "2026-12-05 一次性核验登记；不启用本地定时任务。"
   }
  ],
  "$missing": [

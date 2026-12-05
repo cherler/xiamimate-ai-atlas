@@ -1,7 +1,7 @@
 {
   "url": "https://legal.mistral.ai/ai-governance/models/mistral-large-4/",
   "kind": "spa",
-  "fetched_at": "2026-11-29",
+  "fetched_at": "2026-12-05",
   "digest": "831cd73d00d9414d",
   "items": [],
   "text": "Model Lifecycle Technical Documentation Model Lifecycle Release dates, types and retirement status for all models in this family. Model Type Classification Release Date Retirement Date Status Mistral Large 4 - Preview Version BASE General Purpose Ai Model October 6, 2026 N/A RETIRED Mistral Large 4 MODEL VERSION General Purpose Ai Model October 29, 2026 N/A ACTIVE Frequently asked questions. What is a model version ? [图标] What is an update ? [图标] What is a base model ? [图标] [Cat Gif]",

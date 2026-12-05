@@ -11,6 +11,276 @@
  "$alert_label": "快讯",
  "events": [
   {
+   "id": "minimax-text-m4-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "text",
+   "subject": "MiniMax M4 已提供 API，权重仍待发布",
+   "models": [
+    "minimax-text"
+   ],
+   "impact": [
+    "minimax-text"
+   ],
+   "src": "review-minimax4-guide",
+   "before": "主力记录仍为 M3.1 Flash",
+   "after": "更新为 M4，重核思考、1M 上下文、视觉、工具与缓存；官方及百炼入口同步更新。",
+   "why": "官方 12-03 发布；将已可用 API 与尚未交付的权重分开，避免误导自部署选择。"
+  },
+  {
+   "id": "flux-31-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "image",
+   "subject": "FLUX 3.1 Image：4K 编辑与原生蒙版",
+   "models": [
+    "flux"
+   ],
+   "impact": [
+    "flux"
+   ],
+   "src": "review-bfl-releases",
+   "before": "3 Image 带图编辑上限 4MP，局部控制主要依赖边界框",
+   "after": "3.1 支持 4K 编辑、二值蒙版、32 个边界框和 quality/fast 两档；Klein 权重另列。",
+   "why": "官方 12-03 发布。能否保留未修改区域与可编辑尺寸，会直接影响图像工作流选择。"
+  },
+  {
+   "id": "meshy-75-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "threed",
+   "subject": "Meshy 7.5 成为默认，增加低模与多图 4K",
+   "models": [
+    "meshy"
+   ],
+   "impact": [
+    "meshy"
+   ],
+   "src": "meshy-changelog",
+   "before": "主力记录 7.1",
+   "after": "更新为 7.5；latest 已切换，附加低模含 UV 与法线图，输出文件可能明显变大。",
+   "why": "官方 12-04 发布。要固定旧结果需明确指定 7.1；更大的网格不代表绑定接口面数上限同步放宽。"
+  },
+  {
+   "id": "meshy-edit-motion-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "threed",
+   "subject": "Meshy 新增网格编辑与视频动作提取接口",
+   "models": [
+    "meshy"
+   ],
+   "impact": [
+    "meshy"
+   ],
+   "src": "meshy-changelog",
+   "before": "未记录本周新增的平台后处理接口",
+   "after": "12-03 Model Edit 可按提示词与选中面修改无纹理模型；12-04 Video to Motion 将动作视频转为 GLB 动作片段，再交给 Animation。",
+   "why": "这是平台独立任务，分别按任务或视频秒数计费，不填成 Meshy 7.5 单次生成的原生编辑或动画能力。"
+  },
+  {
+   "id": "meshy-api-v2-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "生命周期（停服 / 非主力）",
+   "domain": "threed",
+   "subject": "Meshy API v2 正式上线，v1 迁移日期明确",
+   "models": [
+    "meshy"
+   ],
+   "impact": [
+    "meshy"
+   ],
+   "src": "meshy-changelog",
+   "before": "旧接口与 preview/refine 工作流仍被使用",
+   "after": "v1 自 2027-01-15 起停止新增功能；有 v2 对应的 v1 端点及旧 Text to 3D preview/refine 将于 2027-03-15 停用。",
+   "why": "12-02 公告。另需区分：meshy-7 几何型号在 2026-12-31 退役，meshy-7 贴图型号继续可用；截至今天不能把这些未来日期写成已停服。"
+  },
+  {
+   "id": "tripo-h35-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "版本更迭",
+   "domain": "threed",
+   "subject": "补核 Tripo H3.5：旗舰仍为 Preview",
+   "models": [
+    "tripo"
+   ],
+   "impact": [
+    "tripo"
+   ],
+   "src": "review-tripo-h35",
+   "before": "当前行追踪 P2，H 系列记录落后",
+   "after": "按官网当前旗舰定位更新为 H3.5 Preview，重核输入、面数、PBR 和 UV；其他支线保留明确标注。",
+   "why": "这是今天的补录，未将型号快照日期当作官方发布日；预览状态会影响生产接入判断。"
+  },
+  {
+   "id": "gemini-live-live-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "收录范围变化",
+   "domain": "sound",
+   "subject": "新增 Gemini 4 Live 与独立翻译分支",
+   "models": [
+    "gemini-live"
+   ],
+   "impact": [
+    "gemini-live"
+   ],
+   "src": "review-gemini-dec2026",
+   "before": "尚未单列 Gemini 实时语音产品线",
+   "after": "新增实时语音扩展行，记录工具调用模式、WSS 与 4 Live Translate 的适用范围。",
+   "why": "官方 12-02 发布；实时语音、TTS 与纯文本模型分开，避免把同门能力混用。"
+  },
+  {
+   "id": "gpt-live-live11-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "收录范围变化",
+   "domain": "sound",
+   "subject": "补收 GPT-Live-1.1，全双工与后端委派分开说明",
+   "models": [
+    "gpt-live"
+   ],
+   "impact": [
+    "gpt-live"
+   ],
+   "src": "review-gpt-live11",
+   "before": "未单列 GPT-Live；旧 Realtime 行混有翻译与全双工描述",
+   "after": "新增 GPT-Live-1.1；同步校正 GPT Realtime 2.1 的证据边界。",
+   "why": "11-19 已发布，今天补录。两套 API 的会话、计费与后端结构不同，不能将工具或翻译能力互相套用。"
+  },
+  {
+   "id": "gemini-text-durable-cache-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "Gemini 4 缓存新增最长 12 小时加密 SSD",
+   "models": [
+    "gemini-text"
+   ],
+   "impact": [
+    "gemini-text"
+   ],
+   "src": "review-gemini-dec2026",
+   "before": "只记录隐式缓存支持，未说明持久保存规则",
+   "after": "12-04 起可持久缓存逐出前缀，无额外存储费；ZDR 例外维持仅内存。",
+   "why": "这会影响数据保留判断。Interactions 的 store=False 只关闭会话保存，不关闭包括 SSD 在内的隐式缓存。"
+  },
+  {
+   "id": "gemini-text-mid-conversation-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "Gemini Interactions 可在会话中更新指令与工具",
+   "models": [
+    "gemini-text"
+   ],
+   "impact": [
+    "gemini-text"
+   ],
+   "src": "review-gemini-dec2026",
+   "before": "未记录中途更新系统指令的接口能力",
+   "after": "12-03 Public Preview：Carbon/Neon/Hydrogen 可通过 v1beta 中途更新系统指令与函数工具，保留提示缓存。",
+   "why": "这是 API 层能力更新，不记成新模型；新增/移除工具与对话步骤需遵守 Interactions 的约束。"
+  },
+  {
+   "id": "gemini-text-argon-migration-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "生命周期（停服 / 非主力）",
+   "domain": "text",
+   "subject": "Gemini Argon 将于 12 月 15 日自动路由至 Carbon",
+   "models": [
+    "gemini-text"
+   ],
+   "impact": [
+    "gemini-text"
+   ],
+   "src": "review-gemini-dec2026",
+   "before": "Argon 退役与旧版自动路由提示未更新",
+   "after": "Argon 已弃用，12-15 起不可在 AI Studio 选择，API 自动路由 Carbon；2.5 Pro/Flash 自 12-01 起分别路由 3.8 Flash/3.5 Flash-Lite。",
+   "why": "不能把未来的 Argon 切换写成已经停服。Carbon 单价相同但可能使用更多思考 token，需复查输出预算、延迟和超时。"
+  },
+  {
+   "id": "glm-api-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "去哪用变化",
+   "domain": "text",
+   "subject": "GLM-5.4 通用 Model API 已有正式接入说明",
+   "models": [
+    "glm"
+   ],
+   "impact": [
+    "glm"
+   ],
+   "src": "review-glm54",
+   "before": "仅确认 Coding Plan，通用 API 标记 coming-soon",
+   "after": "通用 API 改为 available，补核型号与调用限制。",
+   "why": "12-05 核验了当前模型页；页面未给该接入变更的确切上线日，不将核验日当作发布日。"
+  },
+  {
+   "id": "qwen-text-cache-ttl-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "Qwen4-Max 缓存补齐协议与 TTL 范围",
+   "models": [
+    "qwen-text"
+   ],
+   "impact": [
+    "qwen-text"
+   ],
+   "src": "review-qwen4",
+   "before": "仅记录支持显式/隐式缓存",
+   "after": "补齐 Chat Completions、Responses、Anthropic Messages 的显式缓存与 5m/1h TTL。",
+   "why": "这是 12-05 的文档补核，不声称今天才首次支持缓存；Batch 的地域差异仍保留原有已核范围。"
+  },
+  {
+   "id": "claude-cache-batch-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "能力面变化",
+   "domain": "text",
+   "subject": "Claude Fable 5.2 补齐缓存、Batch 与云平台型号",
+   "models": [
+    "claude"
+   ],
+   "impact": [
+    "claude"
+   ],
+   "src": "review-claude-fable52",
+   "before": "缓存与批量仍待重核，云平台入口停留 Fable 5",
+   "after": "补核当前 5.2 缓存和 Batch；更新四处平台型号，并记录数据保留限制。",
+   "why": "将旧版能力与供给逐项重核，避免误认为拿旧型号就能得到当前旗舰。"
+  },
+  {
+   "id": "claude-sonnet45-retired-refresh20261205",
+   "date": "2026-12-05",
+   "side": "ours",
+   "kind": "生命周期（停服 / 非主力）",
+   "domain": "text",
+   "subject": "Claude Sonnet 4.5 已于 11 月 30 日退役",
+   "models": [
+    "claude"
+   ],
+   "impact": [
+    "claude"
+   ],
+   "src": "claude-deprecations",
+   "before": "此前记录为即将退役",
+   "after": "官方生命周期表现已标 Retired，建议迁移 Sonnet 5.5；Opus 4.5 仍是计划 2027-01-22 退役。",
+   "why": "只将已发生的 Sonnet 4.5 退役更新为完成，不把其他未来退役安排提前写成停服；其他平台日期须单独核对。"
+  },
+  {
    "id": "gpt-版本更迭-2026-11-29-refresh20261129-0",
    "date": "2026-11-29",
    "side": "ours",

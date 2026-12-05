@@ -1,8 +1,9 @@
 {
-  "version": "1.8.4",
-  "generated_at": "2026-11-29",
+  "version": "1.8.5",
+  "generated_at": "2026-12-05",
   "note": "2026-11-29 完成本轮官方资料核验：更新文本、图像与语音主力版本，补收图像模型，核实视频、世界模型、搜索与生命周期变化。每个格子的 as_of 表示各自核验日期；未核到新版证据的格子保留未知。由 Agent 根据用户授权整理，非本站实测成绩。",
   "changelog": [
+    "v1.8.5（2026-12-05）官方信息更新：MiniMax M4、FLUX 3.1 Image、Meshy 7.5 与 Tripo H3.5 Preview；新增 Gemini 4 Live/Translate、GPT-Live-1.1，修正 Realtime 证据范围。同步 GLM-5.4 API、Claude/Qwen 缓存与平台型号、Gemini SSD 缓存和迁移日期、Meshy API v2。未核实的能力仍为未知，核验日与发布日期分开。",
     "v1.8.4（2026-11-29）官方资料更新：GPT-6.2 Astra、Qwen4-Max、Gemini 4 Carbon/Neon/Hydrogen、GLM-5.4、Seedream 5.5、Ideogram 4.6、FLUX 3 Image/Klein、Scribe v3/Live、Mistral Large 4；新增 MiniMax H3-Image 与 Kling Image 4.0，补核 Genie 4 API、Kling 4K/HDR、DeepSeek 搜索和 GPT-4o mini TTS 迁移提示。发布日期与本站核验日分开记录。",
     "v1.8.3 字节 Seed 三条收进扩展层：SeedRealtime（实时语音轨第 4 家）、Seed GR-3（动作策略轨此前九家无字节）、Protenix（生物轨此前无中国厂商）。**Seed Audio 1.0 没收** —— 它自述「面向完整声音场景 / 影视级音频创作」，比音乐生成轨的定义（给定描述或歌词产出音乐）宽一层，硬塞进 music 是错档、另开一条轨又会造出一整列假的 ⬜，所以留在候选单上等口径。",
     "v1.8.2 Eleven Music v2 → v2.5。**官方自己写了「same workflows and support」**，所以只有提示词作曲 / 作曲方案 / 分段改写三格能按 v2.5 重核，纯器乐与多语种那两条原文只印在 v2 名下，不拿那句话替它们背书。",
@@ -3713,22 +3714,22 @@
       "family": "FLUX",
       "zh": "FLUX",
       "org": "bfl",
-      "version": "3 Image",
-      "version_as_of": "2026-11-29",
+      "version": "3.1 Image",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "core",
       "domain": "image",
       "weights": "mixed",
-      "weights_note": "FLUX 3 Image 主型号与开放权重的 FLUX 3 Image Klein 分开；Klein 使用 FLUX Kommunity License。",
+      "weights_note": "本行当前 API 为 FLUX 3.1 Image；已核实开放权重属于较早的 FLUX 3 Image Klein，不能将其当作 3.1 权重。",
       "lineage_note": "FLUX.1-dev/schnell → FLUX.1-Kontext-dev（2025-05-28）→ FLUX.2 系列",
-      "version_src": "review-flux3-image",
-      "version_quote": "FLUX 3 Image",
-      "status_note": "图像主力更新到 FLUX 3 Image；10-01 API 发布，10-22 新增自定义尺寸。文生图至 4K，带参考图编辑上限 4MP。Klein 为独立开放权重分支。",
+      "version_src": "review-flux31-api",
+      "version_quote": "FLUX 3.1 Image:",
+      "status_note": "12-03 FLUX 3.1 Image API 正式可用；生成与编辑均可达 4K，支持二值蒙版、最多 10 张参考图（带蒙版时 9 张）、32 个边界框与可选联网参考。quality/fast 两档；开放权重仍指独立的 3 Image Klein。",
       "reach_cn": "ok",
       "reach_note": "blackforestlabs.ai 直连 301；⚠️ 但**权重在 huggingface.co，该域直连不可达** —— 想自部署得先解决可达性（本机实测 08-11）",
       "version_aliases": [
-        "FLUX 3 Image",
-        "flux-3-image"
+        "FLUX 3.1 Image",
+        "flux-3.1-image"
       ]
     },
     {
@@ -4121,18 +4122,18 @@
       "zh": "Claude",
       "org": "anthropic",
       "version": "Fable 5.2",
-      "version_as_of": "2026-11-15",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "core",
       "domain": "text",
       "weights": "closed",
       "team": "Anthropic",
-      "version_src": "anthropic-models",
-      "version_quote": "Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work",
+      "version_src": "review-claude-fable52",
+      "version_quote": "Claude Fable 5.2",
       "reach_cn": "blocked",
       "reach_note": "platform.claude.com 直连不通（连接失败）（本机实测 08-11）",
-      "note": "官方于 2026-11-09 发布；核验日为 11-15。1M 上下文、128K 输出，Adaptive thinking 常开。",
-      "status_note": "官方于 2026-11-09 发布；核验日为 11-15。1M 上下文、128K 输出，Adaptive thinking 常开。"
+      "note": "11-09 发布；12-05 补核当前 1M 上下文、128K 输出、常开 Adaptive thinking、缓存与 Batch。API/Bedrock/Google Cloud/Foundry 型号已统一到 5.2。默认需 30 天数据保留，Legacy ZDR 需明确授权。",
+      "status_note": "11-09 发布；12-05 补核当前 1M 上下文、128K 输出、常开 Adaptive thinking、缓存与 Batch。API/Bedrock/Google Cloud/Foundry 型号已统一到 5.2。默认需 30 天数据保留，Legacy ZDR 需明确授权。"
     },
     {
       "id": "gpt",
@@ -4173,7 +4174,7 @@
       "version_quote": "gemini-4-carbon",
       "reach_cn": "blocked",
       "reach_note": "ai.google.dev 直连不通（连接失败）—— 读官方文档要出境（本机实测 08-11）",
-      "status_note": "官方当前定位：Carbon 负责最复杂的长程推理，Neon 兼顾复杂任务与速度，Hydrogen 面向日常编码与 Agent。此行选择 Carbon；Neon/Hydrogen 单独记入谱系。仅隐式缓存。",
+      "status_note": "官方当前定位：Carbon 负责最复杂的长程推理，Neon 兼顾复杂任务与速度，Hydrogen 面向日常编码与 Agent。此行选择 Carbon；Neon/Hydrogen 单独记入谱系。仅隐式缓存。 12-04 起隐式缓存可使用最长 12 小时的加密 SSD；已获批 ZDR 例外不使用该持久存储。",
       "version_aliases": [
         "gemini-4-carbon"
       ]
@@ -4251,21 +4252,21 @@
       "zh": "智谱 GLM",
       "org": "zhipu",
       "version": "GLM-5.4",
-      "version_as_of": "2026-11-29",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "core",
       "domain": "text",
       "weights": "mixed",
       "team": "Z.ai",
       "version_src": "review-glm54",
-      "version_quote": "GLM-5.4 is now available to all GLM Coding Plan users.",
+      "version_quote": "Model Code：`glm-5.4`",
       "reach_cn": "ok",
       "reach_note": "docs.bigmodel.cn 直连 308（本机实测 08-11）",
-      "status_note": "已开放给 GLM Coding Plan 用户；通用 Model API 尚待安全评估完成后开放。1M 上下文、128K 最大输出，支持视觉与函数调用；5.3/5.2 权重不等于 5.4 权重。",
+      "status_note": "截至 12-05，官方已提供 glm-5.4 通用 Model API 调用说明，Coding Plan 也可用。1M 上下文、128K 最大输出，支持视觉、工具、缓存与 JSON；思考只能 enabled，旧 GLM 开放权重不证明 5.4 已开放。",
       "version_aliases": [
         "glm-5.4"
       ],
-      "weights_note": "GLM 家族存在历史开放权重；本次未核到 GLM-5.4 权重下载证据，当前新版仅确认 Coding Plan 供给。"
+      "weights_note": "GLM 家族有历史开放权重；本次确认 5.4 API 与 Coding Plan，仍未核到该版本权重下载。"
     },
     {
       "id": "minimax-text",
@@ -4273,21 +4274,22 @@
       "family": "MiniMax",
       "zh": "MiniMax 文本",
       "org": "minimax",
-      "version": "M3.1 Flash",
-      "version_as_of": "2026-10-19",
+      "version": "M4",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "core",
       "domain": "text",
-      "weights": "unknown",
+      "weights": "closed",
       "team": "MiniMax",
-      "version_src": "minimax-m31-guide",
-      "version_quote": "MiniMax-M3.1-Flash** 是最新 M 系列语言模型",
+      "version_src": "review-minimax4-guide",
+      "version_quote": "Use the model ID MiniMax-M4",
       "reach_cn": "ok",
       "reach_note": "platform.minimaxi.com 直连 307（本机实测 08-11）",
-      "status_note": "2026-10-19 官方支持列表与调用示例已使用 M3.1-Flash，不再沿用此前 Preview 的限定渠道描述。M3 仍正常提供；新版权重开放情况未确认。思考默认 max 且不能关闭。",
+      "status_note": "12-03 发布 M4：2.74T 总参数、66B 激活、1M 上下文，支持原生图像与视频理解。API、M Plan 与 MiniMax Code 已提供；模型权重仍待安全评估后发布。思考常开、默认 max，可降低 effort。",
       "version_aliases": [
-        "MiniMax-M3.1-Flash"
-      ]
+        "MiniMax-M4"
+      ],
+      "weights_note": "截至 12-05，M4 权重仍待发布；官网的开源旗舰定位与未来开放计划不等于已经可以下载。"
     },
     {
       "id": "doubao",
@@ -4545,17 +4547,18 @@
       "family": "GPT Realtime",
       "org": "openai",
       "version": "2.1",
-      "version_as_of": "2026-08-12",
+      "version_as_of": "2026-12-05",
       "status": "active",
       "tier": "core",
       "domain": "sound",
       "weights": "closed",
       "version_src": "openai-realtime",
-      "version_quote": "Realtime 指南列出 gpt-realtime-2.1、gpt-realtime-translate、gpt-live-transcribe 三支；会话分 voice-agent / translation / transcription",
+      "version_quote": "model: \"gpt-realtime-2.1\"",
       "lineage_note": "声音卷 2026-08-12 才立项，谱系还没采 —— 这是「没采到」，不是「它没有历史」",
       "reach_cn": "blocked",
       "reach_note": "developers.openai.com 返回 403（是拒绝不是不通）（本机实测 08-12）",
-      "zh_none": true
+      "zh_none": true,
+      "status_note": "当前 Realtime 指南确认 2.1 的语音对话、工具、打断与 WebRTC/WebSocket；官方另指 GPT-Live 处理全双工与独立后端委派，翻译型号也须单独核验。"
     },
     {
       "id": "grok-voice",
@@ -4690,12 +4693,12 @@
       "id": "tripo",
       "family": "Tripo",
       "org": "vast",
-      "version": "P2-20260801",
-      "version_as_of": "2026-11-15",
+      "version": "H3.5 Preview",
+      "version_as_of": "2026-12-05",
       "weights": "closed",
-      "version_src": "review-tripo-p2",
-      "version_quote": "P2-20260801",
-      "lineage_note": "官方 P2 页面将 P1 列为上一稳定版。当前型号与历史发布时间分开记录。",
+      "version_src": "review-tripo-h35",
+      "version_quote": "Tripo H3.5 is our newest flagship model",
+      "lineage_note": "P 系列与 H 系列为并行产品线。本次依据官网旗舰定位追踪 H3.5 Preview，不将快照后缀直接当作发布日期。",
       "reach_cn": "unknown",
       "reach_note": "还没测",
       "class": "asset",
@@ -4703,18 +4706,22 @@
       "tier": "core",
       "domain": "threed",
       "zh_none": true,
-      "status_note": "当前追踪 P 系列 P2；H3.1 为并行高精度产品线。v3 API 的 model 为必填，不再沿用旧接口默认 v2.5 的说明。"
+      "status_note": "官方当前旗舰为 H3.5，快照 v3.5-20261108 仍标 Preview。支持文本、单图、多视图和 PBR；最多 200 万面，detailed 几何最多 500 万面。几何与贴图版本分开；P2 与 TripoSplat 为其他分支。",
+      "version_aliases": [
+        "Tripo H3.5",
+        "v3.5-20261108"
+      ]
     },
     {
       "id": "meshy",
       "family": "Meshy",
       "org": "meshy",
-      "version": "7.1",
-      "version_as_of": "2026-10-10",
+      "version": "7.5",
+      "version_as_of": "2026-12-05",
       "weights": "closed",
-      "version_src": "meshy-docs-api",
-      "version_quote": "meshy-7 (deprecated): use meshy-7.1 instead.",
-      "lineage_note": "官网只给当前代号，历史版本要去 changelog 捞 —— 下一轮做",
+      "version_src": "meshy-changelog",
+      "version_quote": "Added Meshy 7.5 to Image to 3D, Multi-Image to 3D, and Text to 3D",
+      "lineage_note": "7.1 → 7.5（12-04）；几何代号与贴图代号分开记录。",
       "reach_cn": "unknown",
       "reach_note": "还没测",
       "class": "asset",
@@ -4723,9 +4730,10 @@
       "domain": "threed",
       "zh_none": true,
       "version_aliases": [
-        "meshy-7.1",
-        "Meshy 7.1"
-      ]
+        "meshy-7.5",
+        "Meshy 7.5"
+      ],
+      "status_note": "12-04 发布 Meshy 7.5，latest/省略型号已切到 7.5；基础计费与 7.1 相同。新增低模附加输出与多图 4K 几何细节，GLB 常增大到原来的 2–3 倍。7.5 是几何型号，贴图型号需另选；API v2 已正式可用。"
     },
     {
       "id": "rodin",
@@ -5792,6 +5800,50 @@
       "reach_cn": "unknown",
       "reach_note": "本次未做大陆独立网络测试。",
       "status_note": "11-17 开放 Kling Image 4.0 API，文生图/图生图、单图与组图最高原生 8K。长图是另一端点，仅 1K/2K；不属于 Kling 4.0 视频模型。"
+    },
+    {
+      "id": "gemini-live",
+      "class": "voice-rt",
+      "family": "Gemini Live",
+      "org": "google",
+      "version": "4 Live",
+      "version_as_of": "2026-12-05",
+      "status": "active",
+      "tier": "extended",
+      "domain": "sound",
+      "version_src": "review-gemini4-live",
+      "version_quote": "gemini-4-live",
+      "version_aliases": [
+        "gemini-4-live"
+      ],
+      "status_note": "12-02 发布。统一低延迟对话与后台深度思考；支持 2000 多种预设声音、Tier 3 声音复刻及主动视频感知，暂不支持设计声音。4 Live Translate 是独立翻译分支。",
+      "note": "12-02 发布。统一低延迟对话与后台深度思考；支持 2000 多种预设声音、Tier 3 声音复刻及主动视频感知，暂不支持设计声音。4 Live Translate 是独立翻译分支。",
+      "zh_none": true,
+      "reach_cn": "unknown",
+      "reach_note": "本次未做独立的大陆网络可达性测试。",
+      "lineage_note": "2026-12-05 新收扩展层；当前型号与旧实时 API 分开核验。"
+    },
+    {
+      "id": "gpt-live",
+      "class": "voice-rt",
+      "family": "GPT-Live",
+      "org": "openai",
+      "version": "1.1",
+      "version_as_of": "2026-12-05",
+      "status": "active",
+      "tier": "extended",
+      "domain": "sound",
+      "version_src": "review-gpt-live11",
+      "version_quote": "GPT-Live-1.1",
+      "version_aliases": [
+        "gpt-live-1.1"
+      ],
+      "status_note": "11-19 发布的全双工语音模型。语音侧可边说边听，复杂推理与工具工作委派给独立后端。按会话时长计费，后端模型和工具另计；与 GPT Realtime 2.1 分开。",
+      "note": "11-19 发布的全双工语音模型。语音侧可边说边听，复杂推理与工具工作委派给独立后端。按会话时长计费，后端模型和工具另计；与 GPT Realtime 2.1 分开。",
+      "zh_none": true,
+      "reach_cn": "unknown",
+      "reach_note": "本次未做独立的大陆网络可达性测试。",
+      "lineage_note": "2026-12-05 新收扩展层；当前型号与旧实时 API 分开核验。"
     }
   ],
   "sources": {
@@ -8179,6 +8231,81 @@
       "name": "Mistral · Large 4 官方生命周期",
       "url": "https://legal.mistral.ai/ai-governance/models/mistral-large-4/",
       "tier": "official"
+    },
+    "review-claude-fable52": {
+      "name": "Anthropic · Claude Fable 5.2 规格与供给",
+      "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
+      "tier": "official"
+    },
+    "review-flux31-api": {
+      "name": "BFL · FLUX 3.1 Image API",
+      "url": "https://docs.bfl.ai/api-reference/utility/generate-an-image-with-flux-3-1",
+      "tier": "official"
+    },
+    "review-flux31": {
+      "name": "BFL · FLUX 3.1 Image 概览",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview",
+      "tier": "official"
+    },
+    "review-gemini-cache": {
+      "name": "Google · Gemini 上下文缓存规则",
+      "url": "https://aistudio.google.com/docs/caching",
+      "tier": "official"
+    },
+    "review-gemini-dec2026": {
+      "name": "Google · Gemini API 更新日志（AI Studio）",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "tier": "official"
+    },
+    "review-gemini4-live-api": {
+      "name": "Google · Gemini Live API 总览",
+      "url": "https://aistudio.google.com/docs/live-api",
+      "tier": "official"
+    },
+    "review-gemini4-live": {
+      "name": "Google · Gemini 4 Live 模型卡",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "tier": "official"
+    },
+    "review-gpt-live-guide": {
+      "name": "OpenAI · GPT-Live 与后端委派指南",
+      "url": "https://developers.openai.com/api/docs/guides/live",
+      "tier": "official"
+    },
+    "review-gpt-live11": {
+      "name": "OpenAI · GPT-Live-1.1 模型卡",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
+      "tier": "official"
+    },
+    "review-meshy75": {
+      "name": "Meshy · 几何与贴图型号选择",
+      "url": "https://docs.meshy.ai/en/api/models",
+      "tier": "official"
+    },
+    "review-minimax4-guide": {
+      "name": "MiniMax · M4 模型与调用指南",
+      "url": "https://platform.minimax.io/docs/guides/text-generation",
+      "tier": "official"
+    },
+    "review-minimax4-pricing": {
+      "name": "MiniMax · API 定价与缓存",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "tier": "official"
+    },
+    "review-minimax4": {
+      "name": "MiniMax · M4 发布与权重计划",
+      "url": "https://www.minimax.io/blog/m4",
+      "tier": "official"
+    },
+    "review-tripo-changelog": {
+      "name": "Tripo · API 更新日志",
+      "url": "https://developers.tripo3d.ai/en/docs/changelog",
+      "tier": "official"
+    },
+    "review-tripo-h35": {
+      "name": "Tripo · H3.5 Preview 模型卡",
+      "url": "https://developers.tripo3d.ai/en/models/v3-5",
+      "tier": "official"
     }
   },
   "support": [
@@ -9921,127 +10048,129 @@
       "m": "flux",
       "c": "i-t2i",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "支持文生图。",
-      "quote": "Text to image"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31-api",
+      "quote": "text-to-image, or editing with up to 10 images.",
+      "note": "3.1 图像端点支持文生图。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-i2i",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "同一端点接收参考图。",
-      "quote": "Edit an image"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31-api",
+      "quote": "Input image(s), up to 10 (9 with mask)",
+      "note": "同一端点接收输入图。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-edit",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "通过提示词修改指定内容。",
-      "quote": "Write the change as an instruction"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31",
+      "quote": "Steer edits with written instructions",
+      "note": "通过文字指令修改内容，可结合蒙版和参考图。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-multiturn",
       "state": "unknown",
-      "verified_for": "3 Image",
-      "as_of": "2026-11-29",
-      "src": "review-flux3-image",
-      "note": "已核当前型号官方说明，尚未取得这一项的直接证据；不沿用旧版本结论。"
+      "verified_for": "3.1 Image",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "flux",
       "c": "i-inpaint",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "通过 bounding boxes 定位局部编辑；不是传统二值蒙版参数。",
-      "quote": "edit only part of an image"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31-api",
+      "quote": "white may change, black is kept.",
+      "note": "原生二值蒙版：白色可改、黑色保留；蒙版占用第 10 个图像输入位置。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-outpaint",
       "state": "unknown",
-      "verified_for": "3 Image",
-      "as_of": "2026-11-29",
-      "src": "review-flux3-image",
-      "note": "已核当前型号官方说明，尚未取得这一项的直接证据；不沿用旧版本结论。"
+      "verified_for": "3.1 Image",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "flux",
       "c": "i-canvas",
       "state": "unknown",
-      "verified_for": "3 Image",
-      "as_of": "2026-11-29",
-      "src": "review-flux3-image",
-      "note": "已核当前型号官方说明，尚未取得这一项的直接证据；不沿用旧版本结论。"
+      "verified_for": "3.1 Image",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "flux",
       "c": "i-multiref",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "最多 10 张参考图。",
-      "quote": "up to ten references"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31-api",
+      "quote": "Input image(s), up to 10 (9 with mask)",
+      "note": "最多 10 张参考图；使用独立 mask 时最多 9 张。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-styleref",
-      "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "可用参考图和提示词指定风格，不要求独立 style_reference 字段。",
-      "quote": "change the style"
+      "state": "unknown",
+      "verified_for": "3.1 Image",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "flux",
       "c": "i-fidelity",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-flux3-image",
-      "as_of": "2026-11-29",
-      "note": "局部编辑声明保留周边区域；按厂商直接描述记录。",
-      "quote": "while the rest stays unchanged"
+      "verified_for": "3.1 Image",
+      "src": "review-bfl-releases",
+      "quote": "Local unmasked edits at match_first_image preserve untouched pixels automatically",
+      "note": "局部无蒙版编辑在 match_first_image 设置下保留未改区域；蒙版可限制修改范围。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-textrender",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-bfl-releases",
-      "as_of": "2026-11-29",
-      "note": "10-22 更新明确改进文字编辑；未引用视频模型的文字能力。",
-      "quote": "text edits"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31",
+      "quote": "Typography, fine detail, multi-reference consistency, and 4K outputs",
+      "note": "quality 模式面向文字排版、精细细节与 4K 输出。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
       "c": "i-upscale",
       "state": "unknown",
-      "verified_for": "3 Image",
-      "as_of": "2026-11-29",
-      "src": "review-flux3-image",
-      "note": "已核当前型号官方说明，尚未取得这一项的直接证据；不沿用旧版本结论。"
+      "verified_for": "3.1 Image",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "flux",
       "c": "i-4k",
       "state": "yes",
-      "verified_for": "3 Image",
-      "src": "review-bfl-releases",
-      "as_of": "2026-11-29",
-      "note": "文生图上限约 16.8MP（4K）；带参考图的编辑上限 4MP，不能混淆。",
-      "quote": "16.8MP"
+      "verified_for": "3.1 Image",
+      "src": "review-flux31",
+      "quote": "Generate and edit high-resolution images up to 4K",
+      "note": "文生图和带图编辑均支持约 16.8MP（4K）；不再沿用 3 Image 的编辑 4MP 限制。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "flux",
@@ -10668,24 +10797,24 @@
     {
       "m": "claude",
       "c": "t-cache",
-      "state": "unknown",
-      "verified_for": "Fable 5.1",
-      "note": "2026-11-15 已升级 Fable 5.2，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "src": "anthropic-models",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "Fable 5.2"
+      "state": "yes",
+      "verified_for": "Fable 5.2",
+      "src": "review-claude-fable52",
+      "quote": "5m cache write $10 / MTok 1h cache write $16 / MTok Cache read $0.20 / MTok",
+      "note": "5m/1h 缓存写入分别 $10/$16 每百万 token，读 $0.20；属于当前 Fable 5.2。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "claude",
       "c": "t-batch",
-      "state": "unknown",
-      "verified_for": "Fable 5.1",
-      "note": "2026-11-15 已升级 Fable 5.2，此项尚未核到新版直接证据；旧结论仅存于审阅记录。",
-      "src": "anthropic-models",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "Fable 5.2"
+      "state": "yes",
+      "verified_for": "Fable 5.2",
+      "src": "review-claude-fable52",
+      "quote": "Batch API 50% discount on input and output",
+      "note": "当前 5.2 支持 Batch，输入与输出价格减半。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "claude",
@@ -10948,10 +11077,11 @@
       "c": "t-cache",
       "state": "yes",
       "verified_for": "Gemini 4 Carbon",
-      "src": "review-gemini-carbon",
-      "as_of": "2026-11-29",
-      "note": "仅隐式缓存，不支持显式缓存。",
-      "quote": "Note: Explicit caching is not supported."
+      "src": "review-gemini-cache",
+      "quote": "encrypted durable storage (SSD) for up to 12 hours",
+      "note": "Gemini 4 仅隐式缓存；12-04 起可将逐出前缀保存在加密 SSD 最长 12 小时，无额外存储费，命中输入减免 95%。已获批 ZDR 例外仍限内存；store=False 不关闭隐式缓存。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "gemini-text",
@@ -11085,9 +11215,10 @@
       "state": "yes",
       "verified_for": "Qwen4-Max",
       "src": "review-qwen4",
-      "as_of": "2026-11-29",
-      "note": "显式与隐式缓存均支持。",
-      "quote": "显式缓存、隐式缓存 支持"
+      "quote": "TTL 支持 5m 和 1h",
+      "note": "支持显式与隐式缓存；显式缓存可用于 OpenAI Chat Completions、Responses 和 Anthropic Messages，TTL 为 5m/1h。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "qwen-text",
@@ -11409,9 +11540,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "支持思考模式；Loop Transformer 的隐式循环深度不等同于可见思维链长度。",
-      "quote": "Thinking Mode"
+      "quote": "`thinking.type` only supports `enabled`",
+      "note": "思考常开，推荐 reasoning_effort=max；避免使用关闭思考的参数。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11419,9 +11551,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "官方规格为 1M 上下文。",
-      "quote": "Context Length 1M"
+      "quote": "## Context Length 1M",
+      "note": "当前 5.4 上下文 1M token。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11429,9 +11562,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "最大输出 128K。",
-      "quote": "Maximum Output Tokens 128K"
+      "quote": "## Maximum Output Tokens 128K",
+      "note": "当前 5.4 最大输出 128K token。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11439,9 +11573,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "官方能力表明确工具调用；当前供给限 Coding Plan。",
-      "quote": "Function Calling"
+      "quote": "Function Calling：Provides powerful tool-calling capabilities",
+      "note": "支持函数工具调用；不把可编写代码直接当成内置代码沙箱。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11449,9 +11584,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "官方能力表列出结构化输出，包括 JSON。",
-      "quote": "Structured Output"
+      "quote": "Structured Output：Supports structured output formats such as JSON",
+      "note": "官方确认 JSON 等结构化输出；未进一步声称全部 JSON Schema 特性。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11487,9 +11623,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "新版明确支持视频、图像、文本及文件输入；输出文本。",
-      "quote": "Video / Image / Text / File"
+      "quote": "## Input Modality Video / Image / Text / File",
+      "note": "支持图片、视频等输入，图像通过 image_url 内容块传入。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11508,9 +11645,10 @@
       "state": "yes",
       "verified_for": "GLM-5.4",
       "src": "review-glm54",
-      "as_of": "2026-11-29",
-      "note": "官方能力表直接列出上下文缓存。",
-      "quote": "Context Caching"
+      "quote": "Context Caching：Uses an intelligent caching mechanism",
+      "note": "5.4 模型页直接确认上下文缓存，具体缓存命中与计费按 API 规则。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "glm",
@@ -11544,152 +11682,131 @@
       "m": "minimax-text",
       "c": "t-think",
       "state": "yes",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "支持 low / medium / high / xhigh / max；默认 max，不能关闭。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": "深度思考不支持关闭。"
+      "verified_for": "M4",
+      "src": "review-minimax4-guide",
+      "quote": "Thinking cannot be turned off.",
+      "note": "思考常开；low/medium/high/xhigh/max，默认 max，disabled/none 返回 400。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "minimax-text",
       "c": "t-long",
       "state": "yes",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前型号最大上下文 1M token。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": "MiniMax-M3.1-Flash 支持最高 1,000,000 token 上下文"
+      "verified_for": "M4",
+      "src": "review-minimax4-guide",
+      "quote": "MiniMax-M4 1,000,000",
+      "note": "当前 M4 上下文为 1M token。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "minimax-text",
       "c": "t-maxout",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": ""
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-tools",
       "state": "yes",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "支持工具调用，不等于内置代码执行。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": "MiniMax-M3.1-Flash 面向 Agent 推理、工具调用、代码和结构化任务执行优化。"
+      "verified_for": "M4",
+      "src": "minimax-anthropic-api",
+      "quote": "`tools` | 支持 | 工具定义",
+      "note": "兼容 Anthropic 工具定义；tool_choice 仅支持 auto。工具调用本身不等于内置代码执行。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "minimax-text",
       "c": "t-json",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": ""
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-search",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": ""
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-code",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": ""
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-computer",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "quote": "",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "as_of": "2026-10-19"
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-vision",
       "state": "yes",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "支持图片与视频输入。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": "支持文本、图片和视频等多模态输入"
+      "verified_for": "M4",
+      "src": "minimax-anthropic-api",
+      "quote": "支持文本、图片、视频",
+      "note": "支持图像与视频输入；视频抽帧限制按输入文档核对。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "minimax-text",
       "c": "t-audio",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": ""
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-cache",
-      "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "via": "native",
-      "as_of": "2026-10-19",
-      "quote": ""
+      "state": "yes",
+      "verified_for": "M4",
+      "src": "review-minimax4-pricing",
+      "quote": "MiniMax-M4 $0.80 $3.10 $0.05",
+      "note": "M4 价格表单列缓存读取：每百万 token 输入 $0.80、输出 $3.10、缓存读 $0.05；不套用 M Plan 订阅价格。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "minimax-text",
       "c": "t-batch",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "quote": "",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "as_of": "2026-10-19"
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-fim",
       "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "quote": "",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "as_of": "2026-10-19"
+      "verified_for": "M4",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "minimax-text",
       "c": "t-openweights",
-      "state": "unknown",
-      "verified_for": "M3.1 Flash",
-      "src": "minimax-m31-guide",
-      "via": "native",
-      "note": "当前 M3.1-Flash 模型调用文档未足以确认此项；不继承 M3 的接口限制、缓存或开放权重结论。",
-      "quote": "",
-      "as_of": "2026-10-19"
+      "state": "no",
+      "verified_for": "M4",
+      "src": "review-minimax4-guide",
+      "quote": "with model weights to follow",
+      "note": "截至核验日权重仍待发布；博客说明需先完成内部与第三方安全评估。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "doubao",
@@ -12736,39 +12853,40 @@
     {
       "m": "gpt-realtime",
       "c": "s-rt-duplex",
-      "state": "yes",
+      "state": "unknown",
       "verified_for": "2.1",
-      "src": "openai-realtime",
-      "note": "Realtime 指南的会话类型含「Voice-agent sessions」，响应事件有 `response.output_audio.delta`",
-      "via": "native",
-      "as_of": "2026-08-12"
+      "as_of": "2026-12-05",
+      "note": "2.1 指南直接证实语音轮次与打断，但将全双工场景另指 GPT-Live；不再仅凭 voice-agent 描述标为全双工。"
     },
     {
       "m": "gpt-realtime",
       "c": "s-rt-tools",
-      "state": "unknown",
-      "verified_for": "2.1"
+      "state": "yes",
+      "verified_for": "2.1",
+      "src": "openai-realtime",
+      "quote": "The agent handles audio turns, tools, interruptions, and handoffs inside that session.",
+      "note": "同一 Realtime 会话可调用工具并处理打断。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "gpt-realtime",
       "c": "s-rt-translate",
-      "state": "yes",
+      "state": "unknown",
       "verified_for": "2.1",
-      "src": "openai-realtime",
-      "note": "专门的「Translation sessions」与 `gpt-realtime-translate` 模型，端点 `/v1/realtime/translations`",
-      "via": "native",
-      "as_of": "2026-08-12"
+      "as_of": "2026-12-05",
+      "note": "专用翻译型号不等于 2.1 的原生翻译能力；旧引用不足以确认当前 2.1。"
     },
     {
       "m": "gpt-realtime",
       "c": "s-rt-transport",
-      "state": "unknown",
+      "state": "yes",
       "verified_for": "2.1",
       "src": "openai-realtime",
-      "note": "2026-10-10 回查：当前总览主要指向新一代语音接口；导航栏的 WebRTC/WebSockets/SIP 标签不足以核定 2.1 型号的完整接入组合。 原记录留在审阅档案。",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "quote": ""
+      "quote": "The session connects over WebRTC in the browser or WebSocket on the server.",
+      "note": "已核 WebRTC 与 WebSocket；不从导航栏或 GPT-Live 文档推断 2.1 支持 SIP。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "grok-voice",
@@ -13304,12 +13422,10 @@
     {
       "m": "gpt-realtime",
       "c": "s-openweights",
-      "state": "no",
+      "state": "unknown",
       "verified_for": "2.1",
-      "as_of": "2026-08-12",
-      "note": "和 TTS 那格同一条依据。",
-      "src": "hf-org-openai",
-      "quote": "同上：openai 组织下没有实时语音模型的权重，只有 Whisper（ASR）与 gpt-oss（文本）"
+      "as_of": "2026-12-05",
+      "note": "当前资料未提供 2.1 开放权重依据；不以某个模型组织目录未出现为不开放的证明。"
     },
     {
       "m": "grok-voice",
@@ -13393,10 +13509,9 @@
       "m": "flux",
       "c": "i-layered",
       "state": "unknown",
-      "verified_for": "3 Image",
-      "as_of": "2026-11-29",
-      "src": "review-flux3-image",
-      "note": "已核当前型号官方说明，尚未取得这一项的直接证据；不沿用旧版本结论。"
+      "verified_for": "3.1 Image",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "z-image",
@@ -13646,298 +13761,248 @@
       "m": "tripo",
       "c": "d-t23d",
       "state": "yes",
-      "verified_for": "P2-20260801",
-      "src": "review-tripo-p2",
-      "note": "官方 P2 型号页明确列出三种输入；P2 与 H 系列参数不混用。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "quote": "Text, single-image, and multiview inputs are supported."
+      "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "It supports text prompts, single images, and multiview inputs natively.",
+      "note": "H3.5 原生接收文字、单图或多视图；v3 API 显式指定 v3.5-20261108。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "tripo",
       "c": "d-i23d",
       "state": "yes",
-      "verified_for": "P2-20260801",
-      "src": "review-tripo-p2",
-      "note": "官方 P2 型号页明确列出三种输入；P2 与 H 系列参数不混用。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "quote": "Text, single-image, and multiview inputs are supported."
+      "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "It supports text prompts, single images, and multiview inputs natively.",
+      "note": "H3.5 原生接收文字、单图或多视图；v3 API 显式指定 v3.5-20261108。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "tripo",
       "c": "d-multiview",
       "state": "yes",
-      "verified_for": "P2-20260801",
-      "src": "review-tripo-p2",
-      "note": "官方 P2 型号页明确列出三种输入；P2 与 H 系列参数不混用。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "quote": "Text, single-image, and multiview inputs are supported."
+      "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "It supports text prompts, single images, and multiview inputs natively.",
+      "note": "H3.5 原生接收文字、单图或多视图；v3 API 显式指定 v3.5-20261108。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "tripo",
       "c": "d-pbr",
       "state": "yes",
-      "verified_for": "P2-20260801",
-      "src": "review-tripo-p2",
-      "note": "官方 P2 参数表明确 pbr 开关。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "quote": "Enable PBR materials (default: true); forces texture to true"
+      "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "Enable PBR materials (default: true)",
+      "note": "默认提供 PBR，pbr=true 会开启 texture；纹理版本 v3.5-20260815 与几何快照不是同一代号。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "tripo",
       "c": "d-uv",
-      "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-generation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "as_of": "2026-11-15",
-      "via": "native",
-      "recheck": "P2-20260801"
+      "state": "yes",
+      "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "UV unwrapping (default: true)",
+      "note": "export_uv 默认开启；关闭可加速并减小文件。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "tripo",
       "c": "d-remesh",
-      "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-generation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "P2-20260801"
+      "state": "yes",
+      "verified_for": "H3.5 Preview",
+      "src": "review-tripo-h35",
+      "quote": "Up to 2,000,000, or 5,000,000 with geometry_quality=detailed",
+      "note": "face_limit 控制生成面数，上限 200 万；详细几何档 500 万。H3.1 的四边面/智能低模能力不继承到此行。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "tripo",
       "c": "d-edit",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-animation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "tripo",
       "c": "d-rig",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-animation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "as_of": "2026-11-15",
-      "via": "native",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "tripo",
       "c": "d-anim",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-animation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "tripo",
       "c": "d-scene",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-generation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "as_of": "2026-11-15",
-      "via": "native",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "tripo",
       "c": "d-format",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-animation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "tripo",
       "c": "d-print",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-generation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "as_of": "2026-11-15",
-      "via": "native",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "tripo",
       "c": "d-openweights",
       "state": "unknown",
-      "verified_for": "P1-20260311",
-      "src": "tripo-docs-generation",
-      "note": "2026-11-15：旧文档地址已迁移，P2 的此项直接适用证据尚未核全；保留旧结论于审阅记录。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "recheck": "P2-20260801"
+      "verified_for": "H3.5 Preview",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "meshy",
       "c": "d-t23d",
       "state": "yes",
-      "verified_for": "7.1",
-      "src": "meshy-docs-api",
-      "note": "Text to 3D preview/refine 端点支持 meshy-7.1，文档示例指定该模型。",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "by": "agent",
-      "reviewed_by": "Codex（用户授权）",
-      "reviewed_at": "2026-10-10"
+      "verified_for": "7.5",
+      "src": "meshy-changelog",
+      "quote": "Added Meshy 7.5 to Image to 3D, Multi-Image to 3D, and Text to 3D",
+      "note": "v1/v2 均支持 7.5；多图任务可选 geometry_resolution=4k，额外 5 credits。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-i23d",
       "state": "yes",
-      "verified_for": "7.1",
-      "src": "review-meshy-image",
-      "note": "当前图生 3D 端点示例明确使用 7.1；原变更日志旧句已失效。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "quote": "\"ai_model\": \"meshy-7.1\"",
-      "by": "agent",
-      "reviewed_by": "Codex · 用户授权自动审阅",
-      "reviewed_at": "2026-10-10T02:25:04.130Z"
+      "verified_for": "7.5",
+      "src": "meshy-changelog",
+      "quote": "Added Meshy 7.5 to Image to 3D, Multi-Image to 3D, and Text to 3D",
+      "note": "v1/v2 均支持 7.5；多图任务可选 geometry_resolution=4k，额外 5 credits。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-multiview",
       "state": "yes",
-      "verified_for": "7.1",
-      "src": "review-meshy-multi",
-      "note": "当前多图端点支持 7.1，最多四张同物体不同角度图片。",
-      "via": "native",
-      "as_of": "2026-11-15",
-      "quote": "Generate a 3D model from one to four images of the same object, taken from different angles."
+      "verified_for": "7.5",
+      "src": "meshy-changelog",
+      "quote": "Added Meshy 7.5 to Image to 3D, Multi-Image to 3D, and Text to 3D",
+      "note": "v1/v2 均支持 7.5；多图任务可选 geometry_resolution=4k，额外 5 credits。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-pbr",
       "state": "yes",
-      "verified_for": "7.1",
+      "verified_for": "7.5",
       "src": "meshy-docs-api",
-      "note": "7.1 refine 支持 enable_pbr 的金属度、粗糙度、法线；不输出 emission map。",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "by": "agent",
-      "reviewed_by": "Codex（用户授权）",
-      "reviewed_at": "2026-10-10"
+      "quote": "meshy-7: Meshy 7, with PBR maps",
+      "note": "单次生成可搭配 texture_model=meshy-7 与 enable_pbr；7.5 是几何型号，不能把贴图也写成 7.5。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-uv",
-      "state": "unknown",
-      "verified_for": "7",
+      "state": "yes",
+      "verified_for": "7.5",
       "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：API 端点表列「UV Unwrap」；Web App 文档写作「Unwrap UV」",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "quote": "The low-poly model has UVs and a normal map, but no color textures.",
+      "note": "7.5 的 add_low_poly 附加输出含 UV 与法线图，额外 10 credits；颜色贴图需再调用 Retexture。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-remesh",
       "state": "yes",
-      "verified_for": "7.1",
+      "verified_for": "7.5",
       "src": "meshy-docs-api",
-      "note": "standard 模式可开启 should_remesh；7.1 示例展示 target_polycount，不能混用 T2 的 smart-topology 规则。",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "by": "agent",
-      "reviewed_by": "Codex（用户授权）",
-      "reviewed_at": "2026-10-10"
+      "quote": "Whether to remesh the model after generation.",
+      "note": "7.5 标准模型可用 should_remesh 开启生成后重拓扑，再设置面数；不套用 T2.5 Smart Topology 的规则。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-edit",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：Web App 文档「3D Model — Post-Processing」下有「Auto Split」",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "meshy",
       "c": "d-rig",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：API 端点表列「Rigging」；文档另有指南「When to Remesh / Retexture / Rig」",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "meshy",
       "c": "d-anim",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：API 端点表列「Animation」；Web App 文档写作「Animate」",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "meshy",
       "c": "d-scene",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：Web App 文档「Scene & Video」一节下有「Scene Compose」",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "meshy",
       "c": "d-format",
       "state": "yes",
-      "verified_for": "7.1",
+      "verified_for": "7.5",
       "src": "meshy-docs-api",
-      "note": "该端点支持 glb、obj、fbx、stl、usdz、3mf；3mf 必须显式请求。",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "by": "agent",
-      "reviewed_by": "Codex（用户授权）",
-      "reviewed_at": "2026-10-10"
+      "quote": "Available values: glb obj fbx stl usdz 3mf",
+      "note": "支持 GLB/OBJ/FBX/STL/USDZ/3MF；3MF 必须显式指定。",
+      "as_of": "2026-12-05",
+      "via": "native"
     },
     {
       "m": "meshy",
       "c": "d-print",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：文档单列「3D Printing API」，端点含「Analyze Printability」「Repair Printability」「Multi-Color Print」",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "meshy",
       "c": "d-openweights",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：⚠️ 记 ❌ 的依据是**文档通篇只有 API 与 Web App 两种用法**（含 Rate Limits、Asset Retention、Pricing），没有任何权重或自部署入口",
-      "via": "native",
-      "as_of": "2026-10-10",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "rodin",
@@ -14284,9 +14349,10 @@
       "state": "yes",
       "verified_for": "2.0",
       "src": "arxiv-seed3d-20",
-      "note": "2.0 摘要：「a simulation-ready model suite comprising **scene layout planning** … enabling coherent scene construction」；1.0 摘要也写「the system scales to complete scene generation through assembling objects into coherent environments」",
+      "note": "2.0 论文摘要直接说明场景布局规划、部件分解和关节生成，可构建连贯场景；不再将 1.0 原文混入 2.0 引用。",
       "via": "native",
-      "as_of": "2026-08-14"
+      "as_of": "2026-12-05",
+      "quote": "a simulation-ready model suite comprising scene layout planning"
     },
     {
       "m": "seed3d",
@@ -14467,12 +14533,9 @@
       "m": "meshy",
       "c": "d-splat",
       "state": "unknown",
-      "verified_for": "7",
-      "src": "meshy-docs-api",
-      "note": "⚠️ 2026-10-10 已更新到 7.1，此格尚未核到新版的直接证据，显示未知；原核验版本 7。旧记录：API 文档里检索 splat / gaussian —— **零命中**（搜到的 `ply` 都是 `apply` 里的字母）。target_formats 与 3D 打印那条线都围绕网格",
-      "as_of": "2026-10-10",
-      "via": "native",
-      "recheck": "7.1"
+      "verified_for": "7.5",
+      "as_of": "2026-12-05",
+      "note": "已核当前型号官方资料，尚无这一项的直接证据；不继承旧版本结论。"
     },
     {
       "m": "hunyuan3d",
@@ -17828,6 +17891,105 @@
       "as_of": "2026-11-29",
       "note": "单图和组图支持 2K/4K/原生 8K；长图只支持 1K/2K。",
       "quote": "2K, 4K, and native 8K resolutions"
+    },
+    {
+      "m": "gemini-live",
+      "c": "s-rt-duplex",
+      "state": "unknown",
+      "verified_for": "4 Live",
+      "as_of": "2026-12-05",
+      "note": "已证实持续语音输入和随时打断；所核资料未直接界定同时听说，严格的全双工判定暂留未知。"
+    },
+    {
+      "m": "gemini-live",
+      "c": "s-rt-tools",
+      "state": "yes",
+      "verified_for": "4 Live",
+      "src": "review-gemini4-live",
+      "quote": "Supports both asynchronous (`NON_BLOCKING`) and synchronous (`BLOCKING`) function calls",
+      "note": "默认 MINIMAL 模式支持同步/异步工具；LOW/MEDIUM/HIGH 深度思考仅支持 NON_BLOCKING，需跟踪后台交互状态。",
+      "as_of": "2026-12-05",
+      "via": "native"
+    },
+    {
+      "m": "gemini-live",
+      "c": "s-rt-translate",
+      "state": "yes",
+      "verified_for": "4 Live Translate",
+      "src": "review-gemini-dec2026",
+      "quote": "real-time speech-to-speech translation across more than 70 languages",
+      "note": "专用 gemini-4-live-translate 分支支持 70 多种语言、4900 多语言对；不是通用 4 Live 同一型号。",
+      "as_of": "2026-12-05",
+      "via": "native",
+      "sibling": "4 Live Translate"
+    },
+    {
+      "m": "gemini-live",
+      "c": "s-rt-transport",
+      "state": "yes",
+      "verified_for": "4 Live",
+      "src": "review-gemini4-live-api",
+      "quote": "Stateful WebSocket connection (WSS)",
+      "note": "官方原生连接是 WSS；第三方 WebRTC 集成不当作原生协议。",
+      "as_of": "2026-12-05",
+      "via": "native"
+    },
+    {
+      "m": "gemini-live",
+      "c": "s-openweights",
+      "state": "unknown",
+      "verified_for": "4 Live",
+      "as_of": "2026-12-05",
+      "note": "尚未取得当前型号在这一项的直接证据。"
+    },
+    {
+      "m": "gpt-live",
+      "c": "s-rt-duplex",
+      "state": "yes",
+      "verified_for": "1.1",
+      "src": "review-gpt-live11",
+      "quote": "GPT-Live-1.1 can listen while it speaks.",
+      "note": "官方明确可在说话同时继续听取用户输入。",
+      "as_of": "2026-12-05",
+      "via": "native"
+    },
+    {
+      "m": "gpt-live",
+      "c": "s-rt-tools",
+      "state": "yes",
+      "verified_for": "1.1",
+      "src": "review-gpt-live-guide",
+      "quote": "The backend reasons, uses tools, and returns results for GPT-Live to communicate.",
+      "note": "会话中委派独立后端执行推理和工具；后端可自行选择，工具调用和后端费用另计。",
+      "as_of": "2026-12-05",
+      "via": "separate-task"
+    },
+    {
+      "m": "gpt-live",
+      "c": "s-rt-translate",
+      "state": "unknown",
+      "verified_for": "1.1",
+      "as_of": "2026-12-05",
+      "note": "尚未取得当前型号在这一项的直接证据。"
+    },
+    {
+      "m": "gpt-live",
+      "c": "s-rt-transport",
+      "state": "yes",
+      "verified_for": "1.1",
+      "src": "review-gpt-live-guide",
+      "quote": "Telephony and SIP for connecting phone calls.",
+      "note": "支持 WebRTC、WebSocket 和 SIP；浏览器/移动端语音推荐 WebRTC。",
+      "as_of": "2026-12-05",
+      "via": "native"
+    },
+    {
+      "m": "gpt-live",
+      "c": "s-openweights",
+      "state": "unknown",
+      "verified_for": "1.1",
+      "as_of": "2026-12-05",
+      "note": "尚未取得当前型号在这一项的直接证据。"
     }
   ],
   "$aliases_why": "各家给同一个能力起不同的名字。**Kling 管角色参考叫 Element，我按 Character Reference 去找，找不到就标了「官方没说」—— 假阴性。** 采集时必须用整组别名去匹配，不能只用我们自己的叫法。这是原方案 §36 Entity Resolution 在能力维度上的对应物。\n\n`alias_bit_us` 标在**真把我们坑过的那一项**上（角色参考）。别名多不等于叫法分歧大：「首尾帧」也有 8 条别名，但全是 start/end frame 的描述性变体，谁都猜得到；而 Element / Ingredients / cameo 是厂商自造词，**不知道就永远搜不到**。选例子要选后者，靠数别名条数是挑不出来的 —— 所以标在数据里，不用启发式猜。",
@@ -18680,58 +18842,66 @@
     {
       "p": "anthropic-api",
       "m": "claude",
-      "listed": "claude-fable-5",
-      "src": "anthropic-models",
-      "quote": "「Claude Fable 5 is generally available on the Claude API … beginning June 9, 2026」",
+      "listed": "claude-fable-5-2",
+      "src": "review-claude-fable52",
+      "quote": "claude-fable-5-2",
       "region": "全球",
       "status": "available",
       "match": "same",
       "access_type": "api",
       "plan": "unknown",
       "valid_from": "unknown",
-      "valid_to": "unknown"
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "当前 5.2 型号已在官方模型卡列出；不再以旧 Fable 5 型号标成 same。"
     },
     {
       "p": "bedrock",
       "m": "claude",
-      "listed": "anthropic.claude-fable-5",
-      "src": "anthropic-models",
-      "quote": "模型总览表 AWS Bedrock ID 一行：`anthropic.claude-fable-5`",
+      "listed": "global.anthropic.claude-fable-5-2",
+      "src": "review-claude-fable52",
+      "quote": "global.anthropic.claude-fable-5-2",
       "region": "全球",
       "status": "available",
       "match": "same",
       "access_type": "api",
       "plan": "unknown",
       "valid_from": "unknown",
-      "valid_to": "unknown"
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "当前 5.2 型号已在官方模型卡列出；不再以旧 Fable 5 型号标成 same。"
     },
     {
       "p": "vertex",
       "m": "claude",
-      "listed": "claude-fable-5",
-      "src": "anthropic-models",
-      "quote": "模型总览表 Google Cloud ID 一行：`claude-fable-5`",
+      "listed": "claude-fable-5-2",
+      "src": "review-claude-fable52",
+      "quote": "claude-fable-5-2",
       "region": "全球",
       "status": "available",
       "match": "same",
       "access_type": "api",
       "plan": "unknown",
       "valid_from": "unknown",
-      "valid_to": "unknown"
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "当前 5.2 型号已在官方模型卡列出；不再以旧 Fable 5 型号标成 same。"
     },
     {
       "p": "ms-foundry",
       "m": "claude",
-      "listed": "claude-fable-5",
-      "src": "anthropic-models",
-      "quote": "「Models are available through the Claude API, Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry」",
+      "listed": "claude-fable-5-2",
+      "src": "review-claude-fable52",
+      "quote": "claude-fable-5-2",
       "region": "全球",
       "status": "available",
       "match": "same",
       "access_type": "api",
       "plan": "unknown",
       "valid_from": "unknown",
-      "valid_to": "unknown"
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "当前 5.2 型号已在官方模型卡列出；不再以旧 Fable 5 型号标成 same。"
     },
     {
       "p": "openai-api",
@@ -18811,32 +18981,34 @@
     {
       "p": "zhipu-api",
       "m": "glm",
-      "listed": "GLM-5.4 Model API",
+      "listed": "glm-5.4",
       "src": "review-glm54",
-      "quote": "The Model API will be made available upon completion of the security assessment.",
-      "region": "中国大陆",
-      "status": "coming-soon",
-      "match": "same",
-      "access_type": "api",
-      "plan": "unknown",
-      "valid_from": "unknown",
-      "valid_to": "unknown",
-      "note": "当前已经可用的是 GLM Coding Plan；本条平台记录指通用 Model API，尚待开放。",
-      "as_of": "2026-11-29"
-    },
-    {
-      "p": "minimax-api",
-      "m": "minimax-text",
-      "listed": "MiniMax-M3",
-      "src": "minimax-openai-api",
-      "quote": "支持模型表：MiniMax-M3，上下文窗口 1,000,000",
+      "quote": "Model Code：`glm-5.4`",
       "region": "中国大陆",
       "status": "available",
       "match": "same",
       "access_type": "api",
       "plan": "unknown",
       "valid_from": "unknown",
-      "valid_to": "unknown"
+      "valid_to": "unknown",
+      "note": "模型页已给出通用 Model API 的调用型号、图像参数和推荐设置；不再标为等待开放。",
+      "as_of": "2026-12-05"
+    },
+    {
+      "p": "minimax-api",
+      "m": "minimax-text",
+      "listed": "MiniMax-M4",
+      "src": "review-minimax4-guide",
+      "quote": "M4 is available on the MiniMax API, M Plan, and MiniMax Code",
+      "region": "中国大陆",
+      "status": "available",
+      "match": "same",
+      "access_type": "api",
+      "plan": "unknown",
+      "valid_from": "2026-12-03",
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "已提供官方 M4 API；与 M3/M3.1 并存。"
     },
     {
       "p": "ark",
@@ -18916,16 +19088,18 @@
     {
       "p": "bailian",
       "m": "minimax-text",
-      "listed": "MiniMax/MiniMax-M3",
+      "listed": "MiniMax/MiniMax-M4",
       "src": "bailian-models-zh",
-      "quote": "阿里云百炼提供千问及第三方模型服务，覆盖文本、图像、音频、视频等多种模态。清单里 `MiniMax/MiniMax-M3` **标着「三方直供」**",
+      "quote": "MiniMax/MiniMax-M4",
       "region": "中国大陆",
       "status": "available",
       "match": "same",
       "access_type": "api",
       "plan": "unknown",
       "valid_from": "unknown",
-      "valid_to": "unknown"
+      "valid_to": "unknown",
+      "as_of": "2026-12-05",
+      "note": "12-05 百炼模型目录已列出第三方 M4；地区、权限与计费以百炼页面为准。"
     },
     {
       "p": "bailian",
@@ -19089,6 +19263,38 @@
       "valid_from": "2026-11-19",
       "valid_to": "unknown",
       "as_of": "2026-11-29"
+    },
+    {
+      "p": "google-ai",
+      "m": "gemini-live",
+      "access_type": "api",
+      "region": "以官方支持地域为准",
+      "plan": "unknown",
+      "valid_from": "2026-12-02",
+      "valid_to": "unknown",
+      "listed": "gemini-4-live",
+      "status": "available",
+      "match": "same",
+      "src": "review-gemini4-live",
+      "quote": "gemini-4-live",
+      "as_of": "2026-12-05",
+      "note": "Gemini Live API；声音复刻要求 Tier 3，功能限制以具体模型与模式为准。"
+    },
+    {
+      "p": "openai-api",
+      "m": "gpt-live",
+      "access_type": "api",
+      "region": "以官方支持地域为准",
+      "plan": "paid",
+      "valid_from": "2026-11-19",
+      "valid_to": "unknown",
+      "listed": "gpt-live-1.1",
+      "status": "available",
+      "match": "same",
+      "src": "review-gpt-live11",
+      "quote": "Use gpt-live-1.1 in your API requests.",
+      "as_of": "2026-12-05",
+      "note": "Live 会话模型；按时长计费，后端调用独立计费。"
     }
   ],
   "$availability": "§9.3 明确要求「✓ 不能只是布尔值」。这里每格带：上架的**具体版本名**、状态、原文引用、来源。**最有用的一列是 match** —— 平台上架的常常不是当前主力版本（Replicate 上是 Hailuo 2.3 与初代 ltx-video，APIYI 上是 Seedance 2.0）。只答「有没有」会让人以为能用上当前版本的能力，那是错的。另外两类要标出来：coming-soon（还不能用）与上游已停服（平台还挂着不代表还能用多久）。\n\n补齐 §9.3 要求的五个字段。**能从平台属性推出来的才推**（access_type 由 platform.kind2、region 由 platform.region），**推不出来的一律 unknown，不许猜** —— plan / valid_from / valid_to 三项目前全是 unknown，那是事实不是遗漏。",
@@ -25005,6 +25211,85 @@
       "src": "review-mistral4-lifecycle",
       "quote": "Mistral Large 4 MODEL VERSION General Purpose Ai Model October 29, 2026 N/A ACTIVE",
       "parent": "mistral-text-Large 3-675B 总参 / 41B 激活的多模态细粒度 MoE"
+    },
+    {
+      "id": "minimax-text-M4-review20261205",
+      "m": "minimax-text",
+      "version": "M4",
+      "date": "2026-12-03",
+      "src": "minimax-release",
+      "quote": "2026 年 12 月 3 日",
+      "added": "M4 原生多模态旗舰与 1M 上下文；权重尚待发布。",
+      "note": "12-03 为官方发布日志日期，12-05 为本站核验日。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。",
+      "parent": "minimax-text-M3.1-Flash-20261019"
+    },
+    {
+      "id": "flux-3.1-Image-review20261205",
+      "m": "flux",
+      "version": "3.1 Image",
+      "date": "2026-12-03",
+      "src": "review-bfl-releases",
+      "quote": "December 3, 2026 FLUX 3.1 Image",
+      "added": "4K 生成与编辑、蒙版、结构化边界框和联网参考。",
+      "note": "quality 与 fast 两档；12 月限时折扣不当作长期价格。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。",
+      "parent": "flux-3-Image-review20261129"
+    },
+    {
+      "id": "meshy-7.5-review20261205",
+      "m": "meshy",
+      "version": "7.5",
+      "date": "2026-12-04",
+      "src": "meshy-changelog",
+      "quote": "Added Meshy 7.5",
+      "added": "基础高模与多视图质量更新，新增低模附加输出和多图 4K 几何。",
+      "note": "latest 已切换；基础价格不变，低模附加输出另收费。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
+    },
+    {
+      "id": "tripo-H3.5-Preview-review20261205",
+      "m": "tripo",
+      "version": "H3.5 Preview",
+      "date": "2026-12-05",
+      "src": "review-tripo-h35",
+      "quote": "v3.5-20261108 Preview release",
+      "added": "当前旗舰预览型号，支持更高面数、多视图和 PBR。",
+      "note": "日期为本站核验日，官方模型卡未给独立发布日期；不从快照后缀推断发布日期。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
+    },
+    {
+      "id": "gemini-live-4-Live-review20261205",
+      "m": "gemini-live",
+      "version": "4 Live",
+      "date": "2026-12-02",
+      "src": "review-gemini-dec2026",
+      "quote": "Gemini 4 Live (`gemini-4-live`)",
+      "added": "统一实时对话、背景思考与工具调用。",
+      "note": "12-02 为官方更新日志发布日期。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
+    },
+    {
+      "id": "gemini-live-4-Live-Translate-review20261205",
+      "m": "gemini-live",
+      "version": "4 Live Translate",
+      "date": "2026-12-02",
+      "src": "review-gemini-dec2026",
+      "quote": "Gemini 4 Live Translate (`gemini-4-live-translate`)",
+      "added": "专用语音翻译，覆盖 70 多种语言。",
+      "note": "与普通 Gemini 4 Live 为独立型号。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
+    },
+    {
+      "id": "gpt-live-1.1-review20261205",
+      "m": "gpt-live",
+      "version": "1.1",
+      "date": "2026-11-19",
+      "src": "openai-changelog",
+      "quote": "GPT-Live-1.1 improves pronunciation",
+      "added": "改善多语发音、口音一致性与转写；支持后端委派。",
+      "note": "12-05 补录，发布日为 11-19。",
+      "cap_skip": "记录官方型号、供给与参数变化；不将所有能力视为该版本首次出现。"
     }
   ],
   "$versions": "版本谱系（演进图的数据）。**演进的主体是模型，不是能力。**\n\n原来那张演进图每行是一项能力、横轴是「我们能证明的最早时间」、粗细是几家支持。\n读者看完只得到「动作复刻 2025-12 出现、6/9 支持」—— 那是一次数据库查询的可视化，不涨知识。\n而且它得靠图注免责（「不是业界首次出现」）：**一张需要图注免责的图，说明它量错了东西。**\n\n这份数据画的是**厂商自己发布的版本和日期**，所以不需要免责。每条必须回答：\n**这一代新增了什么。** 只有版本号没有 added 的节点没有价值，不收。\n\n两个最好的来源，都不是「新闻」：\n  · **官方 Hugging Face 组织** —— 模型名本身就编码了能力与代际\n    （Wan2.1-FLF2V＝首尾帧、Wan2.2-S2V＝语音驱动、LTX 的 IC-LoRA-Ingredients＝角色参考），\n    发布时间由 HF API 给出，比任何新闻稿都准。\n  · **官方 API 更新日志** —— 可灵那份 31k 字符里有 170 条带日期的条目。\n\n覆盖不全是事实：万相和可灵能画出完整谱系，Runway/Vidu/Seedance 只有近期几个点，\nVeo/Sora/海螺/LTX 还没有。**图上要标出哪几条线是完整的、哪几条只是片段** ——\n画一条只有两个点的线却不说明，读者会以为这家两年只更新过两次。\n\n`cap` 把版本节点挂到能力 id 上，图上「点一项能力，看各家谁先谁后」靠它。\n**对不上的一律留空并写明理由（cap_skip），不硬凑** —— 硬凑一个 id，纵向那一刀就切错了。\n典型：Wan 的 S2V 是「语音驱动」，不等于我们轴上的「对口型」，两件事不合并；\n「换代」节点本身也不是新增单项能力。\n\n`id` + `parent` 把平铺记录变成**真的树**。分叉是真实存在的：\nWan2.1 底座上同时长出 FLF2V（首尾帧）和 VACE（统一编辑）两个变体，\nWan2.2 是换代接在 2.1 后面，Animate-2 又接在 Animate 后面。\n\n**没有父节点的就让它当根，不许为了让树好看硬接一条边** ——\nRunway 的 Aleph 是编辑线，不是 Gen 的后代，它自己是一棵树。\n\n⚠️ **日期必须取 HF 的 `createdAt`，不能取 `lastModified`。**\n第一版取错了字段，把「最后修改」当成了发布日期：Wan2.2 记成 2025-08-07（实际 2025-07-18）、\nAnimate 记成 2025-11-05（实际 2025-09-11）——**差了两个月**。\n仓库发布后还会被反复更新，两个字段根本不是一回事。\n这类错最阴：日期看着合理、图也画得出来，但整条时间线是歪的。\n\n覆盖不足要**写在数据里**，不是靠图上一句话糊过去：\n模型的 `lineage_note` 解释为什么它的节点少（太新 / 官方记录只回溯到某时）。\n校验 R58 强制：**核心模型少于 3 个节点却没写理由，就是错**。\n「我们没采到」和「它本来就没有」是两回事，读者有权知道是哪一种。",
@@ -34590,10 +34875,10 @@
           "id": "gen-media-skills",
           "zh": "Generative Media Skills",
           "url": "https://github.com/SamurAIGPT/Generative-Media-Skills",
-          "stars": 42,
+          "stars": 64,
           "created_at": "2026-09-29",
           "pushed_at": "2026-09-29",
-          "stars_per_month": 27,
+          "stars_per_month": 29,
           "stale_months": 2,
           "license": "MIT",
           "license_class": "permissive",
@@ -34623,7 +34908,7 @@
           ],
           "unfit": "想直连某一家官方 API 的人 —— 它的价值在统一中间层，只用一家就是多套一层。",
           "src": "github README + GitHub API + DeepWiki 架构页",
-          "verified_at": "2026-11-15",
+          "verified_at": "2026-12-05",
           "autonomy": {
             "weights": "api",
             "seed": "partial",
