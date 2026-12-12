@@ -1,56 +1,67 @@
-/** Build only the artwork referenced by the public catalogue. Keep local studies out of Pages. */
-import assert from "node:assert/strict";
-import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { dirname } from "node:path";
-import { runInNewContext } from "node:vm";
-import { BASE_PATH } from "../site.config.mjs";
+// Publish only approved, signed prints. CI must not re-typeset them with different fonts.
+import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
+import { readFile, writeFile, readdir, rm, mkdir } from 'node:fs/promises'
+import { dirname, join } from 'node:path'
+import { BASE_PATH } from '../site.config.mjs'
+import { all, renderAlbum, inspector } from '../anthology/book.mjs'
+import { creator, detect } from '../anthology/signature.mjs'
 
-const mode = process.argv[2];
-assert(["build", "check"].includes(mode), "Expected build or check");
-const catalog = readFileSync("public/model-giants/catalog.js", "utf8");
-const families = runInNewContext(catalog + "\ngiantFamilies");
-const cards = families.flatMap(f => f.releases);
-assert.equal(families.length, 6);
-assert.equal(new Set(cards.map(c => c.id)).size, 12);
-assert.equal(cards.length, 12);
-
-const assets = new Set([
-  "assets/brand/mark-on-dark.svg", "assets/brand/apple-touch-icon.png",
-  "assets/brand/favicon-32.png", "favicon.svg", "model-giants/album.css",
-  "model-giants/album.js", "model-giants/catalog.js", "model-giants/motion.js"
-]);
-for (const card of cards) {
-  assert.match(card.id, /^[a-z0-9-]+$/);
-  assert(card.profile && card.example && card.alt && card.source.startsWith("https://"), card.id);
-  const art = card.art || "./model-giants/art/" + card.id + ".webp";
-  assert.match(art, /^\.\/(model-rivals|model-giants\/art)\/[\w.-]+\.webp$/);
-  assets.add(art.slice(2));
-  for (const face of ["front", "back"]) assets.add("model-giants/cards/" + card.id + "-" + face + ".jpg");
+const mode = process.argv[2]
+assert(['build','check'].includes(mode), 'Expected build or check')
+assert.match(BASE_PATH, /^(\/[\w-]+)*$/)
+const expected = new Set()
+async function publish(path, content) {
+  const bytes = Buffer.from(content)
+  const output = join('out', path)
+  if (mode === 'build') {
+    await mkdir(dirname(output), {recursive:true})
+    await writeFile(output, bytes)
+  }
+  assert(bytes.length && bytes.equals(await readFile(output)), 'Mismatched ' + path)
+  expected.add(path)
 }
-const landing = readFileSync("public/model-giants.html", "utf8");
-assert(!/atlas-library|home-album" src=|资料 Atlas/.test(landing));
-assert.match(BASE_PATH, /^(\/[\w-]+)*$/);
-const fallback = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>AI 诸神</title>' +
-  '<meta http-equiv="refresh" content="0;url=' + BASE_PATH + '/"><a href="' + BASE_PATH + '/">打开 AI 诸神卡册</a></html>';
-const pages = new Map([["index.html", landing], ["model-giants.html", landing], ["404.html", fallback]]);
-if (mode === "build") {
-  rmSync("out", {recursive: true, force: true});
-  mkdirSync("out");
-  for (const [path, source] of pages) writeFileSync("out/" + path, source);
-  for (const path of assets) {
-    mkdirSync(dirname("out/" + path), {recursive: true});
-    copyFileSync("public/" + path, "out/" + path);
+
+if (mode === 'build') await rm('out', {recursive:true, force:true})
+const files = {}
+const hashes = new Set()
+for (const {key} of all) {
+  files[key] = {}
+  for (const side of ['front', 'back']) {
+    const name = key + '-' + side + '.jpg'
+    const path = 'model-giants/cards/' + name
+    const bytes = await readFile('anthology/prints/' + name)
+    const hash = createHash('sha256').update(bytes).digest('hex')
+    assert.equal((await detect(bytes)).label, creator, 'Missing attribution on ' + name)
+    assert(!hashes.has(hash), 'Repeated card image ' + name)
+    hashes.add(hash)
+    await publish(path, bytes)
+    files[key][side] = path + '?v=' + hash.slice(0,12)
   }
 }
-for (const [path, source] of pages) assert.equal(readFileSync("out/" + path, "utf8"), source, path);
-for (const path of assets) {
-  const file = readFileSync("out/" + path);
-  assert(file.length && file.equals(readFileSync("public/" + path)), path);
+assert.equal(hashes.size, 60)
+const head = [
+  '<link rel="icon" href="./favicon.svg" type="image/svg+xml">',
+  '<link rel="icon" href="./assets/brand/favicon-32.png" sizes="32x32">',
+  '<link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">',
+  '<link rel="preload" as="image" href="' + files.seedance.front + '">'
+].join('\n')
+const landing = renderAlbum(files).replace('</head>', head + '\n</head>')
+assert(landing.includes('纸鹤东飞') && landing.includes('Seedance') && landing.includes(creator))
+assert(!/atlas-library|资料 Atlas|data:image\/jpeg|file:\/\/|\/Users\//.test(landing))
+await publish('index.html', landing)
+await publish('model-giants.html', landing)
+await publish('404.html', '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>AI 诸神</title>' +
+  '<meta http-equiv="refresh" content="0;url=' + BASE_PATH + '/"><a href="' + BASE_PATH + '/">打开 AI 诸神卡册</a></html>')
+await publish('verify.html', await inspector())
+await publish('card-license.md', await readFile('anthology/卡图授权说明.md'))
+for (const path of ['assets/brand/apple-touch-icon.png','assets/brand/favicon-32.png','favicon.svg']) {
+  await publish(path, await readFile('public/' + path))
 }
-const legal = new Set([".nojekyll", "NOTICE", "LICENSE", "LICENSING.md"]);
-for (const entry of readdirSync("out", {recursive: true, withFileTypes: true})) {
-  if (entry.isDirectory()) continue;
-  const path = (entry.parentPath + "/" + entry.name).replaceAll("\\", "/").replace(/^out\//, "");
-  assert(assets.has(path) || pages.has(path) || legal.has(path), "Unexpected file " + path);
+for (const path of ['LICENSE','NOTICE','LICENSING.md']) await publish(path, await readFile(path))
+for (const entry of await readdir('out', {recursive:true,withFileTypes:true})) {
+  if (entry.isDirectory()) continue
+  const path = join(entry.parentPath, entry.name).replaceAll('\\','/').replace(/^out\//,'')
+  assert(entry.isFile() && (expected.has(path) || path === '.nojekyll'), 'Unexpected file ' + path)
 }
-console.log("Album checked: 6 families, 12 illustrations, 24 printable faces and legacy entry.");
+console.log('Verified 30 cards, 60 distinct signed prints, permission notice, inspector and legacy entry.')

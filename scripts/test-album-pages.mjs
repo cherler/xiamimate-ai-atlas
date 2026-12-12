@@ -29,32 +29,83 @@ try {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
   page.on("response", response => { if (!response.ok()) errors.push(response.url()); });
-  page.setDefaultTimeout(6000);
-  for (const [width, height] of [[1440, 900], [390, 844]]) {
-    await page.setViewportSize({width, height});
-    await page.goto(origin + BASE_PATH + "/");
-    await page.locator(".piece[data-slot=current][data-face=front]").waitFor();
-    assert.equal(await page.locator("iframe, #library-link, #ask-card:visible").count(), 0);
-    assert.equal(await page.locator(".intro h1").innerText(), "AI 诸神");
-    await page.locator("#selector [data-family=kimi]").click();
-    await page.locator("#editions [data-card=kimi-k2-5]").click();
-    await page.locator("#flip").click();
-    await page.locator('.piece[data-card="kimi-k2-5"][data-face=back]').waitFor();
-    assert(await page.locator("#ask-card").isVisible());
-    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
-    assert.match(await page.locator("#save").getAttribute("href"), /kimi-k2-5-back\.jpg$/);
-    const [download] = await Promise.all([page.waitForEvent("download"), page.click("#save")]);
-    assert.equal(await download.failure(), null);
-    await page.locator("#view-link").click();
-    await page.locator("#wall .wall-card").first().waitFor();
-    assert.equal(await page.locator("#wall .wall-card").count(), 12);
-    await page.locator("#wall .wall-card").last().click();
-    await page.locator('.piece[data-card="qwen25-coder"][data-slot=current]').waitFor();
-    await page.goto(origin + BASE_PATH + "/model-giants.html#kimi-k2-5/back");
-    await page.locator('.piece[data-card="kimi-k2-5"][data-face=back]').waitFor();
+  page.setDefaultTimeout(10000);
+  const start = origin + BASE_PATH + "/";
+  // No network, credentials or inference quota required to verify this integration.
+  let requests = 0;
+  await page.route("https://api.xiamimate.com/api/llm/atlas/panel", route => {
+    requests++;
+    return route.fulfill({contentType: "text/html",body: '<script>onmessage=e=>{document.body.textContent=JSON.stringify(e.data)}</script><body></body>'});
+  });
+  async function ask(button, title) {
+    const before = requests;
+    await page.locator(button).click();
+    const panel = page.frameLocator("#card-dialog iframe");
+    await panel.locator("body:not(:empty)").waitFor();
+    const context = JSON.parse(await panel.locator("body").innerText());
+    assert.equal(context.type, "xiamimate:context");
+    assert.equal(context.project, "atlas");
+    assert.equal(context.title, title);
+    assert.match(context.material, /https:\/\//);
+    assert.equal(requests, before + 1);
+    await page.locator("#card-dialog button").click();
+    await page.locator("iframe").waitFor({state:"detached"});
   }
+  async function download(selector, file) {
+    const [dl] = await Promise.all([page.waitForEvent("download"), page.locator(selector).click()]);
+    assert.equal(await dl.failure(), null);
+    assert(readFileSync(await dl.path()).equals(readFileSync("anthology/prints/" + file)), file);
+  }
+  for (const [width, height] of [[1440, 900], [390, 844], [320, 640]]) {
+    const before = requests;
+    await page.setViewportSize({width, height});
+    await page.goto(start);
+    assert.equal(await page.locator("#title").innerText(), "纸鹤东飞");
+    assert.equal(await page.locator("#total").textContent(), "30");
+    assert.equal(await page.locator("#chapters button").count(), 6);
+    assert.equal(await page.locator("iframe, #library-link, .ask:visible").count(), 0);
+    assert.equal(await page.locator(".piece").count(), 3);
+    await page.locator(".piece[data-key=seedance]").click();
+    assert.equal(await page.locator(".piece.backup").count(), 1);
+    assert.equal(requests, before);
+    await ask(".entry:first-child .ask", "Seedance 2.5");
+    await download(".entry:first-child .save", "seedance-back.jpg");
+    await page.click("#flip");
+    assert.equal(await page.locator(".piece.backup").count(), 3);
+    await page.click(".credits .rightsLink");
+    assert.match(await page.locator("#rights").innerText(), /cherler（虾米伙伴）的书面授权/);
+    await page.keyboard.press("Escape");
+    await page.click("#openShelf");
+    assert.equal(await page.locator("#library button").count(), 30);
+    await page.fill("#search", "智谱");
+    await page.click("#library button:only-child");
+    assert.equal(await page.locator("#enlarged").getAttribute("data-key"), "glm");
+    await page.click("#enlarged");
+    await ask("#askLarge", "GLM-5.4");
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1 &&
+      document.querySelector("#shelf").scrollWidth <= innerWidth + 1));
+    await page.click("#toStage");
+    assert.equal(await page.locator("#title").textContent(), "星图之夜");
+    await page.goto(start + "model-giants.html#kimi-k2-5/back");
+    await page.locator('#enlarged.backup[data-key="kimi-k2-5"]').waitFor();
+    await ask("#askLarge", "Kimi K2.5");
+    await download("#getFile", "kimi-k2-5-back.jpg");
+    await page.goto(start + "#gpt-6-2-astra");
+    await page.locator('#enlarged[data-key="gpt"][aria-pressed=false]').waitFor();
+    await page.goto(start + "#gallery");
+    await page.locator("#library").waitFor();
+    assert.equal(await page.locator("#library button").count(), 30);
+    await page.goto(start + "#lucy/back");
+    await page.locator('.piece.backup[data-key="lucy"]').waitFor();
+    assert.equal(await page.locator("#title").textContent(), "海市蜃楼");
+    assert.equal(requests, before + 3);
+  }
+  await page.goto(start + "verify.html");
+  await page.setInputFiles("#files", ["out/model-giants/cards/seedance-front.jpg", "out/model-giants/cards/kimi-k2-5-back.jpg"]);
+  await page.locator("#items li:nth-child(2)").waitFor();
+  assert.deepEqual(await page.locator("#items b").allTextContents(), ["cherler（虾米伙伴）", "cherler（虾米伙伴）"]);
   assert.deepEqual(errors, []);
-  console.log("Album passed on desktop and mobile.");
+  console.log("Pages passed on desktop and mobile: 30 cards, search, legacy links, on-demand Q&A, downloads and signatures.");
 } finally {
   await browser.close();
   server.close();

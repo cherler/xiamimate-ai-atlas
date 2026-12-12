@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'">
+<title>AI 诸神 · 水印检测</title>
+<style>
+*{box-sizing:border-box}
+body{color:#f8efd8;background:radial-gradient(ellipse at top,#30484e,#0d1d26);margin:0;min-height:100svh;font:16px/1.75 system-ui,sans-serif}
+main{margin:auto;width:min(94vw,680px);padding:9vh 18px}h1{font:700 36px Georgia,"Songti SC",serif;letter-spacing:.1em;margin:0 0 22px}
+small{font:14px Georgia,serif;letter-spacing:.14em;color:#d3b580}
+#drop{cursor:pointer;padding:38px 12px;font-size:18px;border:1px dashed #cdb68d;color:#f4ddb0;text-align:center;border-radius:8px;display:block;background:#1d3239}
+#drop:focus-within,#drop.on{outline:2px solid #f4ddb0}
+input{position:absolute;opacity:0;height:1px;width:1px}
+p{font-size:14px;color:#c1cdca}ul{list-style:none;margin:0;padding:0}li{border-top:1px solid #eee2;font-size:14px;padding:.6em;overflow-wrap:anywhere}
+b{display:block;color:#f2c2a4;font-size:16px}.ok{color:#9ee5c4}#out{margin-top:30px}
+</style>
+<main><small>PANTHEON　 /　AI 诸神</small>
+<h1>水印检测</h1>
+<label id="drop">选择图片或拖放到这里<input type="file" id="files" accept="image/png,image/jpeg,image/webp" multiple></label>
+<p>仅在本机检测画面中的隐形标记，无需联网。支持批量选择 JPEG、PNG 和 WebP。缩放、裁切、截图或过度压缩可能让标记失效。检测结果仅作来源线索。</p>
+<div id="out" aria-live="polite"></div><ul id="items"></ul></main>
+<script>
+@@CODEC@@
+const decoder=codec()
+const $=id=>document.getElementById(id)
+let task=0
+async function scan(batch){
+ const id=++task
+ const files=Array.from(batch)
+ let valid=0,done=0
+ $('items').replaceChildren()
+ $('out').textContent='正在检测…'
+ for(const file of files){
+   if(id!==task)return
+   const li=document.createElement('li'), result=document.createElement('b')
+   li.append(file.name,result)
+   let image
+   try{
+     image=await createImageBitmap(file)
+     if(image.width*image.height>36000000)throw Error()
+     const canvas=document.createElement('canvas')
+     const w=canvas.width=image.width,h=canvas.height=image.height
+     const context=canvas.getContext('2d',{willReadFrequently:true})
+     context.drawImage(image,0,0)
+     const readout=decoder.read(context.getImageData(0,0,w,h).data,w,h)
+     if(readout.label){valid++;result.className='ok';result.textContent=readout.label}
+     else result.textContent='未检出有效标记'
+     canvas.width=canvas.height=1
+   }catch{result.textContent='图片过大或无法读取'}
+   finally{image?.close()}
+   if(id!==task)return
+   $('items').append(li)
+   $('out').textContent='已检查 '+(++done)+' / '+files.length+' 张，检出 '+valid+' 张。'
+ }
+}
+$('files').onchange=e=>scan(e.target.files)
+const drop=$('drop')
+drop.ondragover=e=>{e.preventDefault();drop.classList.add('on')}
+drop.ondragleave=()=>drop.classList.remove('on')
+drop.ondrop=e=>{e.preventDefault();drop.classList.remove('on');scan(e.dataTransfer.files)}
+</script>
+</html>
