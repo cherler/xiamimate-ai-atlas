@@ -66,7 +66,7 @@ try {
         assert.equal(await album.locator("#wall .wall-card").count(), 12);
         await album.locator("#wall .wall-card").last().click();
         await album.locator('.piece[data-card="qwen25-coder"][data-slot=current]').waitFor();
-        await album.locator("#library-link").click();
+        await page.goto(origin + BASE_PATH + "/#atlas-library");
         await page.waitForURL(url => url.hash === "#atlas-library");
         assert(await page.locator("[data-domain-card]").count() >= 9);
         await page.locator('a[href="#model-giants"]').click();

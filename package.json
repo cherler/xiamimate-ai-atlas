@@ -20,8 +20,10 @@
     "deepwiki": "node scripts/deepwiki.mjs",
     "readme": "node scripts/fetch-readme.mjs",
     "basepath": "node scripts/basepath-check.mjs",
-    "check:static": "node scripts/check-static.mjs",
-    "test:static-ui": "node scripts/test-static-ui.mjs",
+    "check:static": "node scripts/album-pages.mjs check",
+    "research:check:static": "node scripts/check-static.mjs",
+    "test:static-ui": "node scripts/test-album-pages.mjs",
+    "research:test:static-ui": "node scripts/test-static-ui.mjs",
     "repos": "node scripts/refresh-repos.mjs",
     "fresh": "node scripts/fresh.mjs",
     "readme:drift": "node scripts/readme-drift.mjs",
@@ -36,7 +38,8 @@
     "todo": "node scripts/todo.mjs",
     "alert": "node scripts/alert.mjs",
     "test:review": "node scripts/test-review.mjs && node scripts/test-version-probes.mjs",
-    "build:static": "node scripts/validate.mjs && node scripts/alert.mjs && node scripts/make-feed.mjs && next build"
+    "build:static": "node scripts/album-pages.mjs build",
+    "research:build:static": "node scripts/validate.mjs && node scripts/alert.mjs && node scripts/make-feed.mjs && next build"
   },
   "dependencies": {
     "geist": "^1.7.2",

@@ -30,8 +30,6 @@ h1, p { margin: 0; }
 .imprint-type { padding-left: 18px; border-left: 1px solid #8d9d9e77; color: var(--muted); font-size: 13px; }
 .view-link { margin-left: auto; display: inline-flex; gap: 9px; align-items: center; min-height: 42px; text-decoration: none; font-size: 14px; font-weight: 600; }
 .view-link:hover { color: #ffdf98; }
-.library-link { display: inline-flex; align-items: center; gap: 5px; min-height: 42px; color: #c2d1d1; text-decoration: none; font-size: 13px; }
-.library-link:hover { color: var(--cream); text-decoration: underline; }
 .in-site body { min-height: 0; }
 .in-site .exhibit { padding-top: clamp(18px, 2.6vw, 40px); }
 .squares { display: block; width: 12px; height: 12px; }
@@ -152,7 +150,6 @@ h1 { font-family: var(--serif); font-size: clamp(42px, 4.9vw, 72px); line-height
   .exhibit { display: flex; flex-direction: column; gap: 0; padding: 18px 0 22px; align-items: stretch; }
   .intro { display: contents; }.intro h1 { order: 0; font-size: clamp(30px,7.6vw,40px); }
   .stage { order: 1; --card-w: clamp(206px,min(66vw,calc(43 * var(--screen-unit, 1svh))),306px); --spread: clamp(36px,11.8vw,71px); height: calc(var(--card-w) * 1.5 + 38px); margin-top: 2px; }
-  .library-link { font-size: 12px; }
   .edition-set { order: 2; margin: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; }
   .edition-set h2 { margin: 0; font-size: 13px; }.editions { justify-content: center; }
   .editions img { width: 24px; height: 32px; }.editions a { min-height: 42px; gap: 5px; padding-right: 7px; }
@@ -163,7 +160,6 @@ h1 { font-family: var(--serif); font-size: clamp(42px, 4.9vw, 72px); line-height
   .family-pair, .wall.fallback { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; }
 }
 @media (max-width: 480px) {
-  .mast:has(.library-link:not([hidden])) .imprint-type { display: none; }
   .selector { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0 6px; max-width: 350px; align-self: center; width: 100%; }
   .selector a { justify-content: center; min-height: 40px; }
 }

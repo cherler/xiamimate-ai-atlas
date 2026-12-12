@@ -8,16 +8,6 @@ const cards = giantFamilies.flatMap(family => family.releases.map(release => ({
 })));
 const byId = id => document.getElementById(id);
 const embedded = document.documentElement.classList.contains("in-site");
-const libraryLink = byId("library-link");
-if (location.protocol === "http:" || location.protocol === "https:") {
-  libraryLink.hidden = false;
-  if (embedded) {
-    const library = new URL(window.parent.location.href);
-    library.hash = "atlas-library";
-    libraryLink.href = library.href;
-    libraryLink.target = "_parent";
-  }
-}
 const file = (card, face) => "./model-giants/cards/" + card.id + "-" + face + ".jpg";
 const stage = byId("stage");
 const selector = byId("selector");
@@ -161,7 +151,7 @@ function draw() {
   }
   if (overview) {
     motion.show(null);
-    document.title = "整套卡牌 · 模型巨像";
+    document.title = "整套卡牌 · AI 诸神";
     byId("status").textContent = "整套模型拟化卡牌";
     if (!wasOverview) byId("collection-title").focus({preventScroll: true});
     return;
@@ -206,8 +196,9 @@ function draw() {
   updateSave(card, face);
   byId("source").href = card.source;
   byId("source").hidden = !turned;
+  byId("ask-card").hidden = !turned || !["http:", "https:"].includes(location.protocol);
   byId("status").textContent = card.title + (turned ? "，模型概况" : "，卡面");
-  document.title = card.title + " · 模型巨像";
+  document.title = card.title + " · AI 诸神";
   motion.show(turned ? null : stage.children[current].querySelector(".front-window"), card.id);
   if (wasOverview) stage.children[current].focus({preventScroll: true});
 }
@@ -219,7 +210,6 @@ function flip() {
 byId("flip").addEventListener("click", flip);
 
 const cardDialog = byId("card-dialog");
-if (location.protocol === "http:" || location.protocol === "https:") byId("ask-card").hidden = false;
 byId("ask-card").onclick = () => {
   const card = cards[current];
   const frame = document.createElement("iframe");
