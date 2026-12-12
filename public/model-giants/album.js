@@ -218,6 +218,22 @@ function flip() {
 
 byId("flip").addEventListener("click", flip);
 
+const cardDialog = byId("card-dialog");
+if (location.protocol === "http:" || location.protocol === "https:") byId("ask-card").hidden = false;
+byId("ask-card").onclick = () => {
+  const card = cards[current];
+  const frame = document.createElement("iframe");
+  frame.title = "虾米看 AI 模型卡助手";
+  frame.referrerPolicy = "no-referrer";
+  frame.src = "https://api.xiamimate.com/api/llm/atlas/panel";
+  frame.onload = () => frame.contentWindow.postMessage({type: "xiamimate:context", project: "atlas", title: card.title,
+    material: [card.family.maker, card.profile, card.example, card.alt, card.source].filter(Boolean).join("\n")}, "https://api.xiamimate.com");
+  cardDialog.append(frame);
+  cardDialog.showModal();
+};
+cardDialog.addEventListener("close", () => cardDialog.querySelector("iframe")?.remove());
+window.addEventListener("hashchange", () => { if (cardDialog.open) cardDialog.close(); });
+
 let press = null;
 let suppressSwipeClick = false;
 stage.addEventListener("pointerdown", event => {
@@ -250,7 +266,7 @@ stage.addEventListener("click", event => {
 
 document.addEventListener("keydown", event => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-  if (overview || (event.key !== "ArrowLeft" && event.key !== "ArrowRight")) return;
+  if (cardDialog.open || overview || (event.key !== "ArrowLeft" && event.key !== "ArrowRight")) return;
   event.preventDefault();
   const delta = event.key === "ArrowRight" ? 1 : -1;
   const nav = document.activeElement.closest("#editions, #selector");

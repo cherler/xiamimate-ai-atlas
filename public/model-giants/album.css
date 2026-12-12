@@ -170,3 +170,9 @@ h1 { font-family: var(--serif); font-size: clamp(42px, 4.9vw, 72px); line-height
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+#card-dialog { width: min(560px, 94vw); max-height: 92vh; box-sizing: border-box; padding: 0; border: 1px solid #b7c6bb; border-radius: 12px; background: #f9fbf9; color: #203631; }
+#card-dialog::backdrop { background: rgb(12 25 29 / 65%); }
+#card-dialog header { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; border-bottom: 1px solid #ccd6d1; }
+#card-dialog button { cursor: pointer; color: inherit; }
+#card-dialog iframe { display: block; width: 100%; height: min(540px, 67vh); border: 0; }
